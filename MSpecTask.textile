@@ -9,7 +9,7 @@ For example
 <pre><code>desc "MSpec Test Runner Example"
 mspec do |mspec|
 	mspec.path_to_command = "MSpec/Machine.Specifications.ConsoleRunner.exe"
-	mspec.assemblies << "assemblies/TestSolution.MSpecTests.dll"
+	mspec.assemblies "assemblies/TestSolution.MSpecTests.dll"
 end
 </code></pre>
 
@@ -26,12 +26,14 @@ You must provide at least one assembly for mspec to run.
 You can wholesale replace the assemblies list with an array of dlls, or you can append individual dlls to the list. The following examples produce the same results.
 
 Specify an array of assemblies
-<pre><code>mspec.assemblies = ['some.test.dll', 'another.test.dll', 'stillmore.tests.dll']</code></pre>
+<pre><code>mspec.assemblies 'some.test.dll', 'another.test.dll', 'stillmore.tests.dll'</code></pre>
 
-Append assemblies one at a time
-<pre><code>mspec.assemblies << 'some.test.dll'
-mspec.assemblies << 'another.test.dll'
-mspec.assemblies << 'stillmore.tests.dll'
+Split across multiple lines:
+<pre><code>mspec.assemblies(
+  'some.test.dll',
+  'another.test.dll',
+  'stillmore.tests.dll'
+)
 </code></pre>
 
 h3. options (optional)
@@ -40,12 +42,14 @@ You can specify additional parameters for the mspec executable here. If the opti
 
 Like the assemblies setting, options is an array that can be wholesale replaced or appended to.
 
-<pre><code>mspec.options = ['/someoption', '/anotheroption']</pre></code>
+<pre><code>mspec.options '/someoption', '/anotheroption'</pre></code>
 
 or
 
-<pre><code>mspec.options << '/someoption'
-mspec.options << '/anotheroption'
+<pre><code>mspec.options(
+  '/someoption',
+  '/anotheroption'
+)
 </code></pre>
 
 h3. html_output (optional)
