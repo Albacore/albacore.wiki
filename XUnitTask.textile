@@ -49,6 +49,10 @@ or
 xunit.options << '/anotheroption'
 </code></pre>
 
+h3. html_output (optional)
+
+You can specify the folder to write an html report of the tests to.
+
 h3. YAML configuration
 
 The XUnitTask supports configuration via an external YAML file, including auto-configuration with a "xunittestrunner.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
