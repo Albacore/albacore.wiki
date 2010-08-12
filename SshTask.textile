@@ -9,7 +9,8 @@ Albacore::SshTask.new(:ssh) do |ssh|
   ssh.server = "my server"
   ssh.username = "some user"
   ssh.password = "don't tel! it's a secret!"
-  ssh.command = "some command to execute"
+  ssh.commands << "some command to execute"
+  ssh.commands << "another command"
 end
 </code></pre>
 
@@ -29,15 +30,17 @@ h3. password (required)
 
 This is the password used to log in as the user, on the remote machine.
 
-h3. command (required)
+h3. commands (required)
 
-This is the command that you wish to execute on the remote machine. For example, if you wish to run a specific executable with parameters on the remote machine, you may set up a command such as this:
+This is the list of commands that you wish to execute on the remote machine. For example, if you wish to run a specific executable with parameters on the remote machine, you may set up a command such as this:
 
-<pre><code>ssh.command = "./some_software/dosomething.exe --options values"</code></pre>
+<pre><code>ssh.commands << "./some_software/dosomething.exe --options values"</code></pre>
+
+You can append multiple commands to the .commands array and the ssh task will execute each one of them, sequentially.
 
 h3. Logging
 
-The SshTask uses the built in [[logging options|logging options]] to return the output of the remote command. 
+The SshTask uses the built in [[logging options|logging options]] to log the command being executed and log the output of the remote command. 
 
 h3. YAML configuration
 
