@@ -1,0 +1,6 @@
+* TODO: List the current tasks available from NAnt
+* TODO: Mark the tasks in NAnt that are redundant to port.
+* TODO: Mark the tasks in NAnt that already have equivalents in Albacore or Rake
+* TODO: Provide info on how to request a task to be ported to Albacore
+* TODO: Provide a priority on tasks as they are planned to be ported.
+* TODO: Provide comparative examples of common NAnt tasks and how they would be expressed in Rake.
