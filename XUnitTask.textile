@@ -2,7 +2,7 @@ The XUnitTask is designed to run tests written with the xunit test framework.
 
 h2. How to use the XUnitTask
 
-There are only a few pieces of information needed for the XUnitTask to operate correctly. Most notably are the path to the xunit-console executable, and a list of assemblies for xunit to run tests again.
+There are only a few pieces of information needed for the XUnitTask to operate correctly. Most notably are the path to the xunit-console executable, and a list of assemblies for xunit to run tests against.
 
 For example
 
