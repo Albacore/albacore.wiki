@@ -9,7 +9,7 @@ The zip task has a number of properties to find the files to zip and where to sa
 - *output_file* - this is the filename of the zip
 - *output_path* - __[Optional]__ Where you want the final zip to be saved to. In this example, it is the same directory as your build file. If no path provided, the first path provided for directories_to_zip property will be used. 
 
-<pre><code>ziptask do |zip|
+<pre><code>zip do |zip|
      zip.directories_to_zip = ["lib", "spec"]
      zip.additional_files = "README.markdown"
      zip.output_file = 'source.zip'
