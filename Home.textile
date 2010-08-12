@@ -2,11 +2,11 @@ Welcome to the Albacore wiki!
 
 h2. How To Install Albacore:
 
-Step 1:
-  gem source -a http://gems.github.com
+Step 1: Setup github as a gem source
+<pre><code>  gem source -a http://gems.github.com</code></pre>
 
-Step 2:
-  gem install derickbailey-Albacore
+Step 2: Install the Albacore gem
+<pre><code>  gem install derickbailey-Albacore</code></pre>
 
 h2. How To Use Albacore
 
