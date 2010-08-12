@@ -21,13 +21,20 @@ h4. Task Name (optional)
 
 The default rake task name is "MSBuild". You can specify any name you wish, as the rake task name.
 
-h4. MSBuild.exe location
+h4. MSBuild.exe location (optional)
 
 You can specify the location of the MSBuild.exe that you wish to use. If you do not provide a location, then the task will default to using the MSBuild.exe that is included in the .net 3.5 framework.
 
 h3. solution (required)
 
 This is the solution file or msbuild file that you are going to build. This is the one setting for MSBuild that is required. If you don't provide a valid visual studio solution or msbuild file, you will get an error.
+
+If not solution is provided, the MSBuiltTask will fail with an exception stating that the solution cannot be nil.
+
+<pre><code>F, [2009-09-28T09:42:48.405000 #1048] FATAL -- : solution cannot be nil
+rake aborted!
+solution cannot be nil
+</code></pre>
 
 h3. properties (optional)
 
