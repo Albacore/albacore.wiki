@@ -17,7 +17,8 @@ h2. Working Directory
 There are times when the tool that is being called needs to be executed from a specific working directory. For example, NUnit may need to be called from a certain working directory, so that it can correctly find all of the necessary assemblies. In cases like this, you can set the working directory of the commandline task.
 
 <pre><code>nunit :unittests do |nunit|
-  #you can set the working directory using nunit.command_directory - poorly named, i know. will fix that in next release.
+  #you can set the working directory using nunit.command_directory
+  #this is a poorly named option... should be .working_directory... will fix that in next release.
   nunit.command_directory = "src/tests/bin/release/"
 
   #note: the path_to_command is relative to the working directory
