@@ -35,3 +35,9 @@ The following is the complete list of the current tasks that are included in Alb
 * [[xunittask|XUnitTask]] - Run XUnit tests.
 * [[ziptask|ZipTask]] - Package your build artifacts into a .zip for easier distribution
 source data
+
+h2. Migrating to Rake/Albacore
+
+Guides to help with migrating from various build utilities to Rake with Albacore.
+
+* [[Migrating from NAnt]]
