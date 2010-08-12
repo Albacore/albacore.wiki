@@ -122,7 +122,7 @@ h4. custom namespace/using statements
 
 You can specify as many namespaces as you need, using an array
 
-<pre><code>asm.namespaces ['MyCompany.SomeNamespace', 'Another.Namespace.Here']</code></pre>
+<pre><code>asm.namespaces 'MyCompany.SomeNamespace', 'Another.Namespace.Here'</code></pre>
 
 This will turn the supplied namespaces into 'using' statements at the top of the output file.
 
