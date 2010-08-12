@@ -4,7 +4,7 @@ For example, if developers are working on their own local copy of a database, th
 
 h3. Naming Your YAML File, Per Task
 
-Note that _all_ albacore tasks support the YAML auto-configuration. To make use of this feature, you need to name the yaml file appropriately, for the task you are trying to configure. Each task's wiki page should list the name of the yaml file that you need to use, at the bottom of the page. For the example, the YAMLConfig section at the bottom of the [[MSBuildTask]] page lists "msbuild.yml" as the file name to use.
+Note that _all_ albacore tasks support the YAML auto-configuration. To make use of this feature, you need to name the yaml file appropriately, for the task you are trying to configure. Each task's wiki page should list the name of the yaml file that you need to use, at the bottom of the page. For the example, the YAML configuration section at the bottom of the [[MSBuildTask]] page lists "msbuild.yml" as the file name to use.
 
 h2. YAML Auto-Configuration
 
