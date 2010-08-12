@@ -7,7 +7,7 @@ Here is an example of how to use the NCoverConsoleTask to run code coverage anal
 <pre><code>desc "Run a sample NCover Console code coverage"
 Rake::NCoverConsoleTask.new(:ncoverconsole) do |ncc|
   ncc.path_to_exe = "Tools/NCover-v3.2/NCover.Console.exe"
-  ncc.coverage = {:xml => "CodeCoverage/test-coverage.xml"}
+  ncc.output = {:xml => "CodeCoverage/test-coverage.xml"}
   ncc.working_directory = "CodeCoverage/WorkingDir"
 		
   nunit = NUnitTestRunner.new("Tools/NUnit-v2.5/nunit-console.exe")
@@ -24,7 +24,7 @@ h3. path_to_exe (required)
 
 Set the location of the ncover.console executable. This can be an absolute or relative path, and should include the executable name.
 
-h3. coverage (optional)
+h3. output (optional)
 
 Set the coverage output type and location. The valid options are
 <pre><code>:xml - output xml coverage
@@ -35,7 +35,7 @@ To set the options, use a hash and specify the xml and/or html options, with a v
 
 For example, if you wish to output both xml and html, you can do the following
 
-<pre><code>ncc.coverage = {:xml => 'CodeCoverage/coverage.xml', :html => 'CodeCoverage/html/coverage.html'}</code></pre>
+<pre><code>ncc.output = {:xml => 'CodeCoverage/coverage.xml', :html => 'CodeCoverage/html/coverage.html'}</code></pre>
 
 If you do not provide an :xml output setting, a 'coverage.xml' file will be produced in the current folder.
 
