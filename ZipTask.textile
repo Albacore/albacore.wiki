@@ -14,6 +14,6 @@ The zip task has a number of properties to find the files to zip and where to sa
      zip.additional_files = "README.markdown"
      zip.file = 'source.zip'
     zip.output_path = File.dirname(__FILE__)
-   end</code></pre>
+end</code></pre>
 
 Above example can be found in Rakefile.rb
