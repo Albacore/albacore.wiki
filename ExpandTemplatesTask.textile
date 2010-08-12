@@ -58,6 +58,34 @@ As an example of a web.config template:
 
 h2. YAML (.yml) file format
 
+You can specify 'glocal' and 'template specific' key value pairs in the yaml file. 
+
+h3. Global values
+
+To specify a global value, simply provide the <code>name: value</code> pair in the file, directly
+
+<pre><code>connection_string: server='whatever' database='something' etc
+some_setting: i'm a setting!
+another_setting: this is another setting
+</code></pre>
+
+h4. Template specific values
+
+To specify values that are only applied to specifc, named templates, provide the template name as a parent level value in the yml file. You can have as many template specific values for as many templates as you need, in a single data file. This allows you to have the same setting name in multiple templates, and provide different data for each template.
+
+<pre><code>
+web.config.template:
+  some_setting: i'm a specific setting!!!
+  connection_string: the specific connection string
+
+some.other.template:
+  some_setting: this is another template with a different setting
+  connection_string
+</code></pre>
+
+h3. Global and Template specific data
+
+
 h2. Targeting specific environments
 
 Here is an example of how to use the ExpandTemplatesTask to target specific environments, using a single task
