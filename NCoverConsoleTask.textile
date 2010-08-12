@@ -8,6 +8,7 @@ Here is an example of how to use the NCoverConsoleTask to run code coverage anal
 Rake::NCoverConsoleTask.new(:ncoverconsole) do |ncc|
   ncc.path_to_exe = "Tools/NCover-v3.2/NCover.Console.exe"
   ncc.coverage :xml, "CodeCoverage/test-coverage.xml"
+  ncc.working_directory = "CodeCoverage/WorkingDir"
 		
   nunit = NUnitTestRunner.new("Tools/NUnit-v2.5/nunit-console.exe")
   nunit.assemblies << "CodeCoverage/assemblies/TestSolution.Tests.dll"
@@ -34,6 +35,12 @@ The first parameter is the type of coverage report to produce. The valid options
 </code></pre>
 
 The second parameter is the file to write the coverage too. Any valid path, relative or absolute, should work. Be sure to provide the extension (.xml or .html) if you need it.
+
+h3. working_directory (optional)
+
+You can set the working directory that NCover will use, with this option. This will help to ensure that files produced by the running tasks will be placed into the specified folder.
+
+<pre><code>ncc.working_directory = "some/folder/to_work_in"</code></pre>
 
 h3. testrunner (required)
 
