@@ -138,3 +138,7 @@ For more information on how this works, see the NCover "Coverage Metric":http://
 h3. YAML configuration
 
 This task supports configuration via an external YAML file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+
+h3. Command Line Options
+
+This task supports additional command line options, including a <code>.parameters</code> collection for passing in options that are not directly supported. For more information, see the [[commandline task options]] documentation.
