@@ -9,7 +9,7 @@ For example
 <pre><code>desc "XUnit Test Runner Example"
 xunit do |xunit|
 	xunit.path_to_command = "XUnit/xunit.console.exe"
-	xunit.assemblies << "assemblies/TestSolution.XUnitTests.dll"
+	xunit.assemblies "assemblies/TestSolution.XUnitTests.dll"
 end
 </code></pre>
 
@@ -26,13 +26,7 @@ You must provide at least one assembly for xunit to run. This should be the asse
 You can wholesale replace the assemblies list with an array of dlls, or you can append individual dlls to the list. The following examples produce the same results.
 
 Specify an array of assemblies
-<pre><code>xunit.assemblies = ['some.test.dll', 'another.test.dll', 'stillmore.tests.dll']</code></pre>
-
-Append assemblies one at a time
-<pre><code>xunit.assemblies << 'some.test.dll'
-xunit.assemblies << 'another.test.dll'
-xunit.assemblies << 'stillmore.tests.dll'
-</code></pre>
+<pre><code>xunit.assemblies 'some.test.dll', 'another.test.dll', 'stillmore.tests.dll'</code></pre>
 
 h3. options (optional)
 
@@ -40,13 +34,7 @@ You can specify additional parameters for the xunit executable here. If the opti
 
 Like the assemblies setting, options is an array that can be wholesale replaced or appended to.
 
-<pre><code>xunit.options = ['/someoption', '/anotheroption']</pre></code>
-
-or
-
-<pre><code>xunit.options << '/someoption'
-xunit.options << '/anotheroption'
-</code></pre>
+<pre><code>xunit.options '/someoption', '/anotheroption'</pre></code>
 
 h3. html_output (optional)
 
