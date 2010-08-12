@@ -42,3 +42,7 @@ The SshTask uses the built in [[logging options|logging options]] to return the 
 h3. YAML configuration
 
 The SshTask supports configuration via an external YAML file, including auto-configuration with a "ssh.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+
+h2.  Credits for Contribution
+
+The SshTask was originally created by "Ben Hall":http://github.com/benhall
