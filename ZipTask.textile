@@ -1,0 +1,3 @@
+The ZipTask allows you to package local files into a .zip file, making it easier to move a large set of files to another location.
+
+h2. How to use the ZipTask
