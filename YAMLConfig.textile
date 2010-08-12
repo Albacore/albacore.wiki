@@ -56,7 +56,3 @@ database: some_database
 username: some_user
 password: shh!!! it's a secret!
 </code></pre>
-
-h2.  Credits for Contribution
-
-The auto-configuration capability was added by "Ben Hall":http://github.com/benhall
