@@ -153,4 +153,4 @@ D, [2009-09-28T09:01:02.884000 #876] DEBUG -- : Build Assembly Info Attribute: [
 
 h3. YAML configuration
 
-The AssemblyInfoTask supports configuration via an external YAML file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+The AssemblyInfoTask supports configuration via an external YAML file, including auto-configurateion with a "assemblyinfo.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
