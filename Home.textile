@@ -23,6 +23,7 @@ The following is the complete list of the current tasks that are included in Alb
 * [[assemblyinfotask|AssemblyInfoTask]] - Generate an AssemblyInfo.cs file. Currently only supports C#
 * [[commandtask|CommandTask]] - Run any command from the rakefile.
 * [[expandtemplatestask|ExpandTemplatesTask]] - expand template files with #{setting} markers, using YAML configuration files as the data
+* [[nanttask|NAntTask]] - Run targets from a NAnt build file
 * [[ncoverconsoletask|NCoverConsoleTask]] - Run code coverage analysis through NCover 3's NCover.Console
 * [[ncoverreporttask|NCoverReportTask]] - Check code coverage and get detailed reports through NCover 3's NCover.Reporting
 * [[nunittask|NUnitTask]] - Run NUnit tests.
