@@ -1,5 +1,5 @@
 The NDependTask allows you to run static code analysis using NDepend's console application, NDepend.Console.exe.
-See !http://www.ndepend.com/NDependConsole.aspx for a description on how to use NDepend.Console.exe
+See  "How to use NDepend.Console.exe":http://www.ndepend.com/NDependConsole.aspx
 
 h2. How to use the NDependTask
 
@@ -21,7 +21,7 @@ Set the location to the NDepend project file. This can be an absolute or relativ
 
 h3.parameters (optional)
 Other parameters you may want to pass to NDepend.Console.exe.
-Please see !http://www.ndepend.com/NDependConsole.aspx  for other optional paramaters.
+Please see http://www.ndepend.com/NDependConsole.aspx  for other optional paramaters.
 
 h3. YAML configuration
 
