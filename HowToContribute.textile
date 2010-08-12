@@ -20,6 +20,10 @@ h4. AutoCRLF
 
 Before you begin working with Albacore, be sure to set your "AutoCRLF":http://help.github.com/dealing-with-lineendings/ option correctly.
 
+h4. Rebasing / Merging from Master
+
+Before you send in a Pull Request, be sure you have rebased or merged your working branch with alll changes that are in the Master branch of the "master repository":http://github.com/derickbailey/Albacore . If you don't property rebase / merge from the master repository, your pull request may be ignored or rejected.
+
 h4. Albacore Dependencies
 
 If you wish to run the complete suite of specs for Albacore, you will need several gems installed. If you have installed Albacore via the gem, you will have most of the dependencies you need, but not all of them. If you have only forked / cloned Albacore, you may not have any of the required dependencies.
