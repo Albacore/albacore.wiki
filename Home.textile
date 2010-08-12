@@ -19,3 +19,4 @@ h2. The Albacore Tasks
 [[ncoverconsoletask|NCoverConsoleTask]] - Run code coverage analysis through NCover 3's NCover.Console
 [[ncoverreporttask|NCoverReportTask]] - Check code coverage and get detailed reports through NCover 3's NCover.Reporting
 [[sqlcmdtask|SQLCmdTask]] - Run scripts and other commands through SQL Server's "sqlcmd.exe"
+[[sshtask|SshTask]] - Run a command on a remote system, via a secure shell connection
