@@ -25,6 +25,13 @@ h4. MSBuild.exe location (optional)
 
 You can specify the location of the MSBuild.exe that you wish to use. If you do not provide a location, then the task will default to using the MSBuild.exe that is included in the .net 3.5 framework.
 
+If an invalid or incorrect msbuild path is specified (i.e. if the file or folder specified does not exist), the MSBuildTask will fail with an exception stating that the msbuild file was not found:
+
+<pre><code>F, [2009-09-28T09:48:08.036000 #7124] FATAL -- : invalid path to msbuild.exe - file not found: D:/Dev/Derick-GitHub/test/an invalid path/does-not-exist.exe
+rake aborted!
+invalid path to msbuild.exe - file not found: D:/Dev/Derick-GitHub/test/an invalid path/does-not-exist.exe
+</code></pre>
+
 h3. solution (required)
 
 This is the solution file or msbuild file that you are going to build. This is the one setting for MSBuild that is required. If you don't provide a valid visual studio solution or msbuild file, you will get an error.
