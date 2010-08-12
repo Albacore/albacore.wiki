@@ -2,12 +2,11 @@ The NUnitTask is designed to run tests written with the nunit test framework.
 
 h2. How to use the NUnitTask
 
-There are only a few pieces of information needed for the NUnitTask to operate correctly. Most notably are the path to the nunit-console executable, and a list of assemblies for nunit to run tests again.
+There are only a few pieces of information needed for the NUnitTask to operate correctly. Most notably are the path to the nunit-console executable, and a list of assemblies for nunit to run tests against.
 
 For example
 
-<pre><code>
-desc "NUnit Test Runner Example"
+<pre><code>desc "NUnit Test Runner Example"
 nunittask do |nunit|
 	nunit.path_to_command = "NUnit/nunit-console.exe"
 	nunit.assemblies << "assemblies/TestSolution.Tests.dll"
