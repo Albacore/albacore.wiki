@@ -52,3 +52,14 @@ You can specify any valid target for your solution or msbuild file, here, as an 
 You are not required to use :symbols for these values. You can provide string values if you wish. However, if you try to use data types such as "true" or "false", you must specify them as symbols or strings, directly. 
 
 The properties setting is optional. If you don't provide any values for this, the defaults from your solution or msbuild file will be used.
+
+h3. Logging
+
+The MSBuildTask uses the built in [[logging-options|logging options]] to provide some potentially useful information at run-time. By default, no additional information is logged, other than what MSBuild produces.
+
+h4. verbose model
+
+When the log_level is set to :verbose, the full command line call for MSBuild will be logged. This includes the expanded path to the msbuild exe as well as the command line parameters that are passed to it.
+
+<pre><code>D, [2009-09-28T09:18:22.254000 #7152] DEBUG -- : Executing MSBuild: "C:\Windows/Microsoft.NET/Framework/v3.5/MSBuild.exe" "TestSolution/TestSolution.sln" /property:configuration=Debug /target:Clean;Build
+</code></pre>
