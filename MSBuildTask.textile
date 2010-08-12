@@ -13,23 +13,21 @@ Rake::MSBuildTask.new(:msbuild) do |msb|
 end
 </code></pre>
 
-h3. Initializer Parameters
-
-There are two optional initializer parameters for the MSBuildTask. The first is the task name, and the second is the location of the MSBuild.exe
-
-h4. Task Name (optional)
+h3. Initializer Parameter: task name (optional)
 
 The default rake task name is "MSBuild". You can specify any name you wish, as the rake task name.
 
-h4. MSBuild.exe location (optional)
+h2. MSBuild Settings
+
+h3. path_to_command (required)
 
 You can specify the location of the MSBuild.exe that you wish to use. If you do not provide a location, then the task will default to using the MSBuild.exe that is included in the .net 3.5 framework.
 
 If an invalid or incorrect msbuild path is specified (i.e. if the file or folder specified does not exist), the MSBuildTask will fail with an exception stating that the msbuild file was not found:
 
-<pre><code>F, [2009-09-28T09:48:08.036000 #7124] FATAL -- : invalid path to msbuild.exe - file not found: D:/Dev/Derick-GitHub/test/an invalid path/does-not-exist.exe
+<pre><code>F, [2009-10-04T14:01:33.481000 #5436] FATAL -- : Command not found: i don't exist.exe
+F, [2009-10-04T14:01:33.481000 #5436] FATAL -- : MSBuild Failed. See Build Log For Detail
 rake aborted!
-invalid path to msbuild.exe - file not found: D:/Dev/Derick-GitHub/test/an invalid path/does-not-exist.exe
 </code></pre>
 
 h3. solution (required)
