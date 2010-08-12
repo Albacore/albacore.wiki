@@ -6,7 +6,7 @@ Here is an example of how to use the AssemblyInfoTask
 
 <pre><code>
 desc "Run a sample assembly info generator"
-Albacore::AssemblyInfoTask.new(:assemblyinfo) do |asm|
+assemblyinfotask :assemblyinfo do |asm|
   asm.version = "0.1.2.3"
   asm.company_name = "a test company"
   asm.product_name = "a product name goes here"
