@@ -10,14 +10,15 @@ sftp :upload_distribution do |sftp|
   sftp.server = "my server"
   sftp.username = "some user"
   sftp.password = "don't tel! it's a secret!"
-  sftp.upload_files = {"my distribution package.zip" => "./my_files/my distribution package.zip"}
+  sftp.upload_files "my distribution package.zip" => "./my_files/my distribution package.zip"
 end
 </code></pre>
+
 <pre><code>desc "Upload a file to a remote machine"
 sftp :upload_distribution do |sftp|
   sftp.server = "my server"
   sftp.key = ... a rsa key
-  sftp.upload_files = {"my distribution package.zip" => "./my_files/my distribution package.zip"}
+  sftp.upload_files "my distribution package.zip" => "./my_files/my distribution package.zip"
 end
 </code></pre>
 h2. Configuration options
