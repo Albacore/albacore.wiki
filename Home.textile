@@ -1,9 +1,20 @@
 Welcome to the Albacore wiki!
 
-How To Install Albacore:
+h2. How To Install Albacore:
 
 Step 1:
   gem source -a http://gems.github.com
 
 Step 2:
   gem install derickbailey-Albacore
+
+h2. How To Use Albacore
+
+After installing Albacore, you only need to
+<code>require 'albacore'</code>
+in your rakefile. This will allow you to use the tasks that Albacore includes.
+
+h2. The Albacore Tasks
+
+[[msbuildtask|MSBuildTask]] - Build a Visual Studio solution (.sln) or MSBuild file
+[[assemblyinfotask|AssemblyInfoTask]] - Generate an AssemblyInfo.cs file. Currently only supports C#.
