@@ -13,6 +13,18 @@ Rake::MSBuildTask.new(:msbuild) do |msb|
 end
 </code></pre>
 
+h3. Initializer Parameters
+
+There are two optional initializer parameters for the MSBuildTask. The first is the task name, and the second is the location of the MSBuild.exe
+
+h4. Task Name (optional)
+
+The default rake task name is "MSBuild". You can specify any name you wish, as the rake task name.
+
+h4. MSBuild.exe location
+
+You can specify the location of the MSBuild.exe that you wish to use. If you do not provide a location, then the task will default to using the MSBuild.exe that is included in the .net 3.5 framework.
+
 h3. solution (required)
 
 This is the solution file or msbuild file that you are going to build. This is the one setting for MSBuild that is required. If you don't provide a valid visual studio solution or msbuild file, you will get an error.
