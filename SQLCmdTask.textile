@@ -54,3 +54,7 @@ The SQLCmdTask uses the built in [[logging options|logging options]] to provide 
 h3. verbose mode
 
 When the log_level is set to :verbose, the full command line call for sqlcmd will be logged. This includes the path to the sqlcmd exe as well as the command line parameters that are passed to it.
+
+h3. YAML configuration
+
+The SQLCmdTask supports configuration via an external YAML file. For more information, see the [[yamlconfig|YAMLConfig]] page.
