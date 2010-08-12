@@ -30,7 +30,7 @@ You can specify as many tempate/output files as you need. Just separate them by 
 
 h3. data_file (required)
 
-This is where you specify the YAML (.yml) file that contains the key / value pairs for the template expansion. 
+This is where you specify the YAML (.yml) file that contains the key / value pairs for the template expansion. You can only specify one data_file for each instance of an ExpandTemplatesTask. However, the data file itself supports some configuration options that allow you to set specific values for specific templates. For more information on this, see the "Data File (YAML) format" below.
 
 h3. YAML configuration
 
@@ -56,7 +56,7 @@ As an example of a web.config template:
 </configuration>
 </code></pre>
 
-h2. YAML (.yml) file format
+h2. Data file (YAML) format
 
 You can specify 'global' and 'template specific' key value pairs in the yaml file. 
 
