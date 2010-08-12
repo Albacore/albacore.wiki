@@ -6,7 +6,7 @@ To use this task, you will need to have an ssh server set up on the remote machi
 You can connect to an ssh server using a username/password pair or by providing a rsa key.
 
 <pre><code>desc "Run a command against a remote machine using the username/password connection method"
-sshTask do |ssh|
+ssh do |ssh|
   ssh.server = "my server"
   ssh.username = "some user"
   ssh.password = "don't tel! it's a secret!"
@@ -15,7 +15,7 @@ sshTask do |ssh|
 end
 </code></pre>
 <pre><code>desc "Run a command against a remote machine using the rsa key connection method"
-sshtask do |ssh|
+ssh do |ssh|
   ssh.server = "my server"
   ssh.key = ... a rsa key
   ssh.commands << "ls -l"
