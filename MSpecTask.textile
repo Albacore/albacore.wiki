@@ -55,4 +55,4 @@ You can specify the folder to write an html report of the specifications to.
 
 h3. YAML configuration
 
-The NUnitTestRunner supports configuration via an external YAML file, including auto-configuration with a "nunittestrunner.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+The MSpecTask supports configuration via an external YAML file, including auto-configuration with a "mspectestrunner.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
