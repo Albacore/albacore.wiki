@@ -11,7 +11,7 @@ Step 2: Install the Albacore gem
 h2. How To Use Albacore
 
 After installing Albacore, you only need to
-<code>require 'albacore'</code>
+<pre><code>require 'albacore'</code></pre>
 in your rakefile. This will allow you to use the tasks that Albacore includes.
 
 h2. The Albacore Tasks
