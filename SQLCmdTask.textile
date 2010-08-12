@@ -5,7 +5,7 @@ h2. How to use the SQLCmdTask
 Here is an example of how to use the SQLCmdTask
 
 <pre><code>desc "Create the initial R1 database"
-Rake::SQLCmdTask.new(:create_initial_db) do |sql|
+Albacore::SQLCmdTask.new(:create_initial_db) do |sql|
   sql.path_to_command = "sqlcmd.exe"
   sql.server = "some_server"
   sql.database = "some_database"
