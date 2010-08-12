@@ -16,8 +16,11 @@ Verbose mode is probably most useful during the setup and debugging of your rake
 
 h3. log_device
 
-Each task supports a .log_device setting. This allows you to change the output location of the logging messages. The default logging location is "STDOUT". You can change this setting to any valid IO device.
+Each task supports a .log_device setting. This allows you to change the output location of the logging messages. The default logging location is "STDOUT". This will dump all log messages to the console window, where most CI servers will pick it up.
 
-<pre><code>task.log_device = StringIO.new</code></pre>
+You can change this setting to any valid IO device, such as a StringIO object.
+
+<pre><code>strio = StringIO.new
+task.log_device = strio</code></pre>
 
 You will not likely have much use for this, unless your CI build environment wants to have logging information dumped into a very specific place, such as a file. Honestly, the primary reason I included this option was for the functional specification tests that I wrote around the tasks. I needed a way to capture the logged information, to verify it was correct.
