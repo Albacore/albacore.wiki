@@ -1,0 +1,43 @@
+The SftpTask allows you to upload files to a remote server using a "secure FTP":http://en.wikipedia.org/wiki/Sftp connection.
+
+h2. How to use the SftpTask
+
+To use this task, you will need to have an sftp server set up on the remote machine that you wish to connect to and execute commands against. Setting that up is out of the scope of this documentation. You should be able to find plenty of information on how to do this via "Google":http://lmgtfy.com?q=how+to+setup+an+sftp+server or your favorite search engine.
+
+<pre><code>desc "Upload a file to a remote machine"
+Albacore::SftpTask.new(:sftp) do |sftp|
+  sftp.server = "my server"
+  sftp.username = "some user"
+  sftp.password = "don't tel! it's a secret!"
+  sftp.local_file = "my distribution package.zip"
+  sftp.remote_file = "./my_files/my distribution package.zip"
+end
+</code></pre>
+
+h2. Configuration options
+
+The following configuration options are available for the SftpTask.
+
+h3. server (required)
+
+This is the name of the remote machine to connect to. This can be an IP address or other type of connection name that resolves to the computer in question. 
+
+h3. username (required)
+
+This is the user to log in as, on the remote machine. Access to folders and files on the remote machine will be determined by the permissions of this user, in the sftp server settings.
+
+h3. password (required)
+
+This is the password used to log in as the user, on the remote machine.
+
+h3. local_file (required)
+
+This is the file on the machine that is running the SftpTask, that you wish to upload to the remote server. For example, if you packaged up your website with the [[zipdirectorytask|ZipDirectoryTask]], you could upload the .zip file to your web server and extract it using the [[sshtask|SshTask]].
+
+h3. remote_file (required)
+
+This is the name and location of the destination for the file, on the remote server.
+
+h3. YAML configuration
+
+The SftpTask supports configuration via an external YAML file, including auto-configuration with a "sftp.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
