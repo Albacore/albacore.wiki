@@ -99,7 +99,7 @@ Currently, the  AssemblyInfoTask only supports generating assembly info files fo
 
 h3. Logging
 
-The AssemblyInfoTask uses the built in [[logging-options|Albacore logging options]] to provide some potentially useful information at run-time. 
+The AssemblyInfoTask uses the built in logging otpions to provide some potentially useful information at run-time. 
 
 h4. assembly info file location
 
