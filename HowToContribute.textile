@@ -20,9 +20,9 @@ h3. Rebasing / Merging from Master
 
 Before you send in a Pull Request, be sure you have rebased or merged your working branch with alll changes that are in the Master branch of the "master repository":http://github.com/derickbailey/Albacore . If you don't property rebase / merge from the master repository, your pull request may be ignored or rejected.
 
-h3. Albacore Dependencies
+h3. Dependencies
 
-If you wish to run the complete suite of specs for Albacore, you will need several gems installed. If you have installed Albacore via the gem, you will have most of the dependencies you need, but not all of them. If you have only forked / cloned Albacore, you may not have any of the required dependencies.
+If you wish to write / run any of the suite of specs for Albacore, you will need several dependencies installed. If you have installed Albacore via the gem, you will have most of the dependencies you need, but not all of them. If you have only forked / cloned Albacore, you may not have any of the required dependencies.
 
 To install the Albacore dependencies for runtime and development effort, run the following ruby command from the root of your Albacore clone:
 
