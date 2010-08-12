@@ -44,3 +44,20 @@ ncr.coverage_files << "coverage-n.xml"
 Or 
 
 <pre><code>ncr.coverage_files = ["coverage-1.xml", "coverage-2.xml", "coverage-n.xml"]</code></pre>
+
+h2. reports (required)
+
+This is an array of reports that you want to run against the specified coverage files. You can run multiple reports in a single execution of NCover.Reporting, by appending them to the array or replacing the array entirely.
+
+<pre><code>fullcoveragereport = NCover::FullCoverageReport.new
+fullcoveragereport.output_path = "codecoverage/report"
+ncr.reports << fullcoveragereport
+
+summaryreport = NCover::SummaryReport.new
+summaryreport.output_path = "codecoverage/summary/summary-report.html"
+ncr.reports << summaryreport
+</code></pre>
+
+The only reports that are supported at the moment are the *FullCoverageReport* and the *SummaryReport*. Both of these reports are only available in HTML format. 
+
+The *output_path* is assumed to be a folder that will contain all of the needed files for the report. If you specify a .html file as in the SummarReport example above, this specific .html file will be written as the main report file.
