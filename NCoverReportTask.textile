@@ -61,3 +61,26 @@ ncr.reports << summaryreport
 The only reports that are supported at the moment are the *FullCoverageReport* and the *SummaryReport*. Both of these reports are only available in HTML format. 
 
 The *output_path* is assumed to be a folder that will contain all of the needed files for the report. If you specify a .html file as in the SummarReport example above, this specific .html file will be written as the main report file.
+
+h2. required_coverage (optional)
+
+This setting allows you to specify the required level of code coverage for the various metrics that NCover supports. The example above shows all four of the supported metrics: *Symbol*, *Branch*, *Method*, and *CyclomaticComplexity*. 
+
+h3. Symbol, Branch, Method: minimum (optional)
+
+Each of these three coverage types should have a *minimum* level of coverage specified. If none is specified, zero (0) is assumed, which will allow any level of coverage to pass. If a minimum level is specified above zero (0), then any failure to reach this minimum requirement will cause the NCoverReportTask to fail the build.
+
+h3. Symbol, Branch, Method, CyclomaticComplexity: item_type (optional)
+
+Each of the coverage types allows you to specify a specific focus of how the coverage is determined. The default, ":View", aggregates all coverage data into a single value and reports on it directly.
+
+The valid options for *item_type* are:
+
+* :View
+* :Namespace
+* :Module
+* :Class
+
+h3. CyclomaticComplexity: maximum (required)
+
+The CyclomaticComplexity coverage lets you specify the *maximum* complexity allowed in the coverage data (determined by the *item_type*). If a the actual CyclomaticComplexity of any specified *item_type* is greater than the *maximum* specified, the NCoverReportTask will fail.
