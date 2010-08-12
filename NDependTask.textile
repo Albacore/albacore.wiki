@@ -11,15 +11,15 @@ ndepend :analyse do |nd|
     nd.parameters << "/Silent"
 end
 </code></pre>
-h2.NDependTask configuration and execution options
+h2 .NDependTask configuration and execution options
 
-h3.path_to_command (required)
+h3. path_to_command (required)
 Set the location to the NDepend.Console.exe. This can be an absolute or relative path.
 
-h3.project_file (required)
+h3. project_file (required)
 Set the location to the NDepend project file. This can be an absolute or relative path.
 
-h3.parameters (optional)
+h3. parameters (optional)
 Other parameters you may want to pass to NDepend.Console.exe.
 Please see http://www.ndepend.com/NDependConsole.aspx  for other optional paramaters.
 
