@@ -1,0 +1,54 @@
+The XUnitTask is designed to run tests written with the nunit test framework.
+
+h2. How to use the XUnitTask
+
+There are only a few pieces of information needed for the XUnitTask to operate correctly. Most notably are the path to the xunit-console executable, and a list of assemblies for xunit to run tests again.
+
+For example
+
+<pre><code>
+desc "XUnit Test Runner Example"
+xunittask do |xunit|
+	xunit.path_to_command = "XUnit/xunit.console.exe"
+	xunit.assemblies << "assemblies/TestSolution.XUnitTests.dll"
+end
+</code></pre>
+
+h2. Configuration options
+
+h3. path_to_command (required)
+
+You must provide the location of the xunit console executable either through the constructor or via the .path_to_command setting.
+
+h3. assemblies (required)
+
+You must provide at least one assembly for xunit to run. This should be the assembly that contains your [TestFixture]s and [Test]s. 
+
+You can wholesale replace the assemblies list with an array of dlls, or you can append individual dlls to the list. The following examples produce the same results.
+
+Specify an array of assemblies
+<pre><code>xunit.assemblies = ['some.test.dll', 'another.test.dll', 'stillmore.tests.dll']</code></pre>
+
+Append assemblies one at a time
+<pre><code>xunit.assemblies << 'some.test.dll'
+xunit.assemblies << 'another.test.dll'
+xunit.assemblies << 'stillmore.tests.dll'
+</code></pre>
+
+h3. options (optional)
+
+You can specify additional parameters for the xunit executable here. If the options require a "/", "-", or any other special character, be sure to include that in the option.
+
+Like the assemblies setting, options is an array that can be wholesale replaced or appended to.
+
+<pre><code>xunit.options = ['/someoption', '/anotheroption']</pre></code>
+
+or
+
+<pre><code>xunit.options << '/someoption'
+xunit.options << '/anotheroption'
+</code></pre>
+
+h3. YAML configuration
+
+The XUnitTask supports configuration via an external YAML file, including auto-configuration with a "xunittestrunner.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
