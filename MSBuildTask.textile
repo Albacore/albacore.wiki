@@ -81,7 +81,3 @@ When the log_level is set to :verbose, the full command line call for MSBuild wi
 h3. YAML configuration
 
 The MSBuildTask supports configuration via an external YAML file, including auto-configuration with a "msbuild.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
-
-h2.  Credits for Contribution
-
-The MSBuildTask was tested for and updated to work with "Cygwin":http://www.cygwin.com/ by "Kevin Colyar":http://github.com/kevincolyar
