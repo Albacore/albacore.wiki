@@ -150,3 +150,7 @@ D, [2009-09-28T09:01:02.884000 #876] DEBUG -- : Build Assembly Info Attribute: [
 
 D, [2009-09-28T09:01:02.884000 #876] DEBUG -- : Build Assembly Info Attribute: [assembly: AssemblyVersion("1.2.3.4")]
 </code></pre>
+
+h3. YAML configuration
+
+The AssemblyInfoTask supports configuration via an external YAML file. For more information, see the [[yamlconfig|YAMLConfig]] page.
