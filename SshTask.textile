@@ -10,15 +10,14 @@ ssh do |ssh|
   ssh.server = "my server"
   ssh.username = "some user"
   ssh.password = "don't tel! it's a secret!"
-  ssh.commands << "some command to execute"
-  ssh.commands << "another command"
+  ssh.commands "some command to execute", "another command"
 end
 </code></pre>
 <pre><code>desc "Run a command against a remote machine using the rsa key connection method"
 ssh do |ssh|
   ssh.server = "my server"
   ssh.key = ... a rsa key
-  ssh.commands << "ls -l"
+  ssh.commands "ls -l"
 end
 </code></pre>
 h2. Configuration options
@@ -48,7 +47,7 @@ h3. commands (required)
 
 This is the list of commands that you wish to execute on the remote machine. For example, if you wish to run a specific executable with parameters on the remote machine, you may set up a command such as this:
 
-<pre><code>ssh.commands << "./some_software/dosomething.exe --options values"</code></pre>
+<pre><code>ssh.commands "./some_software/dosomething.exe --options values"</code></pre>
 
 You can append multiple commands to the .commands array and the ssh task will execute each one of them, sequentially.
 
