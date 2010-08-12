@@ -101,8 +101,8 @@ a.third.template:
 
 When mixing global and template specific values, the order of precedence is: 
 
-1. template specific values
-2. global values
+1 template specific values
+2 global values
 
 That is, if you have "some_setting" in the global values and you have "some_setting" in a specific template's values, the template specific value will always be used instead of the global value. If you do not have a value for a specific template, the global value will be used.
 
