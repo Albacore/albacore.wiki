@@ -34,4 +34,6 @@ h3. Running The RSpec Tests
 
 If you wish to run the rspec test suite, you can get a list of the available specs by running <code>rake -T</code> in the root of your Albacore clone. The <code>specs:all</code> task will run every spec. Others will run only the stated specs.
 
-h4. Note on NCover SPecs: You must have a valid NCover 3.x license installed on your system, to run the NCover* specs. If you do not have a license installed, you will receive an error while attempting to run these specs.
+h4. Note on NCover SPecs
+
+You must have a valid NCover 3.x license installed on your system, to run the NCover* specs. If you do not have a license installed, you will receive an error while attempting to run these specs.
