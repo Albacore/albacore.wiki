@@ -63,7 +63,7 @@ You are not required to use :symbols for these values. You can provide string va
 
 The properties setting is optional. If you don't provide any values for this, the defaults from your solution or msbuild file will be used.
 
-h4. verbosity (optional)
+h3. verbosity (optional)
 
 Sets the msbuild "/verbosity" parameter to the specified value. 
 
