@@ -1,0 +1,75 @@
+When deploying a build of your application to multiple environments, such as development, test and production, it is often useful to have environment specific configuration stored separate from the configuration files that need the information. The ExpandTemplatesTask allows you to create templates that are 'expanded' with the correct environment's configuration data, easily.
+
+h2 How to use the ExpandTemplatesTask
+
+<pre><code>desc "Expand the web.config template for the correct environment"
+Albacore::ExpandTemplatesTask.new(:templates) do |tmp|
+	tmp.expand_files = {"web.config.template" => "www/web.config"}
+	tmp.data_file = "template.data"
+end
+</code></pre>
+
+h3. Initializer Parameter: task name (optional)
+
+The default rake task name is "expandtemplates". You can specify any name you wish, as the rake task name.
+
+h3. expand_files (required)
+
+This is where you specify the template file to expand and the destination of the expanded version. The format is a standard ruby hash where the key is the template file and the value is the destination.
+
+<code>tmp.expand_files = {"some template file" => "path/to/output file"}</code>
+
+You can specify as many tempate/output files as you need. Just separate them by a comma.
+
+<pre><code>tmp.expand_files = {
+  "some template file" => "path/to/output.file",
+  "another template" => "path/to/another output.file",
+  "etc" => "etc"
+}
+</code></pre>
+
+h3. data_file (required)
+
+This is where you specify the YAML (.yml) file that contains the key / value pairs for the template expansion. 
+
+h3. YAML configuration
+
+The ExpandTemplatesTask supports configuration via an external YAML file, including auto-configuration with a "expandtemplates.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+
+h2. Template file format
+
+There is no specific file extension that you need to use for your template files. They can be named anything you wish. The example above uses the .template extension only as an indicator to say that these are template files.
+
+To specify a value that will be expanded into the output file, use the standard ruby string parsing syntax: <code>#{variable_name}</code>
+
+As an example of a web.config template:
+
+<pre><code><?xml version="1.0"?>
+<configuration>
+  <appSettings>
+    <add key="some app setting goes here" value="#{some_setting}" />
+    <add key="another_setting" value="#{another_setting}" />
+  </appSettings>
+  <connectionStrings>
+    <add name="mydatabase" connectionString="#{connection_string}"/>
+  </connectionStrings>
+</configuration>
+</code></pre>
+
+h2. YAML (.yml) file format
+
+h2. Targeting specific environments
+
+Here is an example of how to use the ExpandTemplatesTask to target specific environments, using a single task
+
+<pre><code>desc "Expand the web.config template for the correct environment"
+Albacore::ExpandTemplatesTask.new(:templates) do |tmp|
+	environment = ENV['env'] || "dev"
+	tmp.expand_files = {"templates/web.config.template" => "www/web.config"}
+	tmp.data_file = "templates/data/#{environment}.template.data"
+end
+</code></pre>
+
+Notice the use of the 'ENV' environment variables. This allows you to specify the environment that you want to target, at runtime, via a command line parameter. You would call this rake task like this:
+
+<code>rake templates env=dev</code> or <code>rake templates env=prod</code> depending on the environment that you want to target.
