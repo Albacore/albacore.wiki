@@ -6,7 +6,7 @@ Here is an example of how to use the MSBuildTask
 
 <pre><code>
 desc "Run a sample build using the MSBuildTask"
-msbuildtask :msbuild do |msb|
+msbuild :msbuild do |msb|
   msb.properties = {:configuration => :Debug}
   msb.targets [:Clean, :Build]
   msb.solution = "lib/spec/support/TestSolution/TestSolution.sln"
