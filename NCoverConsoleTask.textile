@@ -101,7 +101,18 @@ For more information on how this works, see the NCover "Exclude Assemblies":http
 
 h3. exclude_attributes (optional)
 
-You can specify an array of attributes to ignore in the coverage output
+You can specify an array of attributes to ignore in the coverage analysis. Namespaces, Classes, and Methods with an attribute that matches one of the regular expressions will be excluded from coverage
+
+(see NCover documentation "Exclude Attributes":http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#ea)
+
+For example
+
+<pre><code>ncc.exclude_attributes(
+  "CoverageExcludeAttribute",
+  "WorkInProgressAttribute",
+  "System.Runtime.CompilerServices.CompilerGeneratedAttribute"
+)
+</code></pre>
 
 h3. coverage (optional)
 
