@@ -12,7 +12,6 @@ mspectask do |mspec|
 	mspec.path_to_command = "MSpec/Machine.Specifications.ConsoleRunner.exe"
 	mspec.assemblies << "assemblies/TestSolution.MSpecTests.dll"
 end
-
 </code></pre>
 
 h2. Configuration options
