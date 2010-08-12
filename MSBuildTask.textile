@@ -77,3 +77,7 @@ When the log_level is set to :verbose, the full command line call for MSBuild wi
 
 <pre><code>D, [2009-09-28T09:18:22.254000 #7152] DEBUG -- : Executing MSBuild: "C:\Windows/Microsoft.NET/Framework/v3.5/MSBuild.exe" "TestSolution/TestSolution.sln" /property:configuration=Debug /target:Clean;Build
 </code></pre>
+
+h3. YAML configuration
+
+The MSBuildTask supports configuration via an external YAML file, including auto-configurateion with a "msbuild.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
