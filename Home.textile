@@ -1,1 +1,9 @@
 Welcome to the Albacore wiki!
+
+How To Install Albacore:
+
+Step 1:
+  gem source -a http://gems.github.com
+
+Step 2:
+  gem install derickbailey-Albacore
