@@ -13,7 +13,7 @@ The zip task has a number of properties to find the files to zip and where to sa
      zip.directories_to_zip = ["lib", "spec"]
      zip.additional_files = "README.markdown"
      zip.output_file = 'source.zip'
-    zip.output_path = File.dirname(__FILE__)
+     zip.output_path = File.dirname(__FILE__)
 end</code></pre>
 
 Above example can be found in Rakefile.rb
