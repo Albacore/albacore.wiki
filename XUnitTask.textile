@@ -7,7 +7,7 @@ There are only a few pieces of information needed for the XUnitTask to operate c
 For example
 
 <pre><code>desc "XUnit Test Runner Example"
-xunittask do |xunit|
+xunit do |xunit|
 	xunit.path_to_command = "XUnit/xunit.console.exe"
 	xunit.assemblies << "assemblies/TestSolution.XUnitTests.dll"
 end
