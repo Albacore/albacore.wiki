@@ -9,7 +9,7 @@ For example
 <pre><code>desc "XUnit Test Runner Example"
 xunit do |xunit|
 	xunit.path_to_command = "XUnit/xunit.console.exe"
-	xunit.assemblies "assemblies/TestSolution.XUnitTests.dll"
+	xunit.assembly = "assemblies/TestSolution.XUnitTests.dll"
 end
 </code></pre>
 
@@ -19,14 +19,9 @@ h3. path_to_command (required)
 
 You must provide the location of the xunit console executable either through the constructor or via the .path_to_command setting.
 
-h3. assemblies (required)
+h3. assembly (required)
 
-You must provide at least one assembly for xunit to run. This should be the assembly that contains your [TestFixture]s and [Test]s. 
-
-You can wholesale replace the assemblies list with an array of dlls, or you can append individual dlls to the list. The following examples produce the same results.
-
-Specify an array of assemblies
-<pre><code>xunit.assemblies 'some.test.dll', 'another.test.dll', 'stillmore.tests.dll'</code></pre>
+You must provide one assembly for xunit to run. This should be the assembly that contains your [TestFixture]s and [Test]s. xUnit does not allow more than one assembly to be specified.
 
 h3. options (optional)
 
