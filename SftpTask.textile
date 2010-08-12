@@ -32,7 +32,7 @@ This is the password used to log in as the user, on the remote machine.
 
 h3. local_file (required)
 
-This is the file on the machine that is running the SftpTask, that you wish to upload to the remote server. For example, if you packaged up your website with the [[zipdirectorytask|ZipDirectoryTask]], you could upload the .zip file to your web server and extract it using the [[sshtask|SshTask]].
+This is the file on the machine that is running the SftpTask, that you wish to upload to the remote server. For example, if you packaged up your website with the [[ziptask|ZipTask]], you could upload the .zip file to your web server and extract it using the [[sshtask|SshTask]].
 
 h3. remote_file (required)
 
