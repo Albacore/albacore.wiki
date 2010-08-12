@@ -38,4 +38,4 @@ Like the assemblies setting, options is an array that can be wholesale replaced 
 
 h3. YAML configuration
 
-The NUnitTestRunner supports configuration via an external YAML file, including auto-configuration with a "nunittestrunner.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+This task supports configuration via an external YAML file. For more information, see the [[yamlconfig|YAMLConfig]] page.
