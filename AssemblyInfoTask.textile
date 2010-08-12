@@ -110,8 +110,6 @@ will generate this attribute in the output file
 
 h3. Namespaces / using statements
 
-h4. default namespaces / using statements
-
 By default, the following namespace / using statements are included:
 
 <pre><code>using System.Reflection;
@@ -121,8 +119,6 @@ using System.Runtime.InteropServices;
 If you need additional namespace / using statements, you can supply them through the custom '.namespaces' setting.
 
 h4. custom namespace/using statements
-
-It wouldn't be very useful to specify a custom assembly attribute without being able to specify a custom namespace or other using statement, now would it?
 
 You can specify as many namespaces as you need, using an array
 
