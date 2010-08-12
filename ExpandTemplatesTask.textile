@@ -3,7 +3,7 @@ When deploying a build of your application to multiple environments, such as dev
 h2. How to use the ExpandTemplatesTask
 
 <pre><code>desc "Expand the web.config template for the correct environment"
-Albacore::ExpandTemplatesTask.new(:templates) do |tmp|
+expandtemplatestask :templates do |tmp|
 	tmp.expand_files = {"web.config.template" => "www/web.config"}
 	tmp.data_file = "template.data"
 end
@@ -106,12 +106,40 @@ When mixing global and template specific values, the order of precedence is:
 
 That is, if you have "some_setting" in the global values and you have "some_setting" in a specific template's values, the template specific value will always be used instead of the global value. If you do not have a value for a specific template, the global value will be used.
 
+h3. Include Files
+
+This allows you to reference an external yaml file and have the contents of that file included in the data that is used for the expansion.
+
+You can override the external file data by including specific key / value pairs in your regular data file. This works for both simple key / value pairs, and for template specific data.
+
+Here's an extended example:
+
+If you have a template, such as this:
+web.config.template
+<code><pre>
+<appSettings>
+	<add key="name" value="#{value}" />
+	<add key="another" value="#{setting}" />
+</code></pre>
+You can provide some data in a web.config.yml file and some data in an external global.yml file, like this:
+web.config.yml
+<code><pre>
+@include: global.yml
+value: this is goes where the 'name' is
+</code></pre>
+global.yml
+<code><pre>
+another: setting goes here.
+value: you won't see this. it's overriden by the web.config.yml
+</code></pre>
+You can use the global.yml or the web.config.yml file reference from any other .yml file that is being parsed by the expand templates task. The task will recursively read and import the settings – so be careful not to create a circular reference loop!
+
 h2. An example of targeting specific environments
 
 Here is an example of how to use the ExpandTemplatesTask to target specific environments, using a single ExpandTemplatesTask in your rakefile
 
 <pre><code>desc "Expand the web.config template for the correct environment"
-Albacore::ExpandTemplatesTask.new(:templates) do |tmp|
+expandtemplatestask :templates do |tmp|
 	environment = ENV['env'] || "dev"
 	tmp.expand_files = {"templates/web.config.template" => "www/web.config"}
 	tmp.data_file = "templates/data/#{environment}.template.data"
