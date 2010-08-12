@@ -109,8 +109,8 @@ For example
 
 <pre><code>ncc.exclude_attributes(
   "CoverageExcludeAttribute",
-  "WorkInProgressAttribute",
-  "System.Runtime.CompilerServices.CompilerGeneratedAttribute"
+  "System.Runtime.CompilerServices.CompilerGeneratedAttribute",
+  "XamlGeneratedNamespace.*"
 )
 </code></pre>
 
