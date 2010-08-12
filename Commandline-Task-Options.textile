@@ -10,7 +10,7 @@ In order to make these tasks more flexible and capable of running with options t
 end
 </code></pre>
 
-Of course, this example won't actually execute since these are not valid options... the point is that you can now specify any command line parameters you want on any task that has a <code>.path_to_command</code> setting.
+Of course, this example won't actually execute since these are not valid options... the point is that you can now specify any command line parameters you want on any commandline task.
 
 h2. Working Directory
 
