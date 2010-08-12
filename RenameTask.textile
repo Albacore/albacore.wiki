@@ -1,1 +1,14 @@
-...
+The RenameTask is designed to allow you to rename files during the build process, for example renaming web.uat.config to web.config. 
+
+h3. How to use the RenameTask
+
+The RenameTask is one of the similar tasks and takes two properties - the current file name together with the intended target name. 
+
+For example
+
+<pre><code>Albacore::RenameTask.new do |rename|
+   rename.actual_name =  'web.uat.config'
+   rename.target_name = 'web.config'
+end</code></pre>
+
+See Rakefile.rb for executable example.
