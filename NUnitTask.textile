@@ -36,6 +36,10 @@ Like the assemblies setting, options is an array that can be wholesale replaced 
 
 <pre><code>nunit.options '/someoption', '/anotheroption'</pre></code>
 
+A particularly useful way of using the options parameter is to set the name of the xml report NUnit generates.
+
+<pre><code>nunit.options '/xml=MyProject.Tests-results.xml'</code></pre>
+
 h3. YAML configuration
 
 This task supports configuration via an external YAML file. For more information, see the [[yamlconfig|YAMLConfig]] page.
