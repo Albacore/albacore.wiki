@@ -39,7 +39,7 @@ This is an array of .xml coverage files that were produced by running [[ncoverco
 <pre><code>ncr.coverage_files << "coverage-1.xml"
 ncr.coverage_files << "coverage-2.xml"
 ncr.coverage_files << "coverage-n.xml"
-</code</pre>
+</code></pre>
 
 Or 
 
