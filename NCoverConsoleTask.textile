@@ -4,7 +4,7 @@ h2. How to use the NCoverConsoleTask
 
 Here is an example of how to use the NCoverConsoleTask to run code coverage analysis. 
 
-<pre><code>	desc "Run a sample NCover Console code coverage"
+<pre><code>desc "Run a sample NCover Console code coverage"
 Rake::NCoverConsoleTask.new(:ncoverconsole) do |ncc|
   ncc.path_to_exe = "Tools/NCover-v3.2/NCover.Console.exe"
   ncc.coverage :xml, "CodeCoverage/test-coverage.xml"
