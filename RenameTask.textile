@@ -6,7 +6,7 @@ The RenameTask is one of the similar tasks and takes two properties - the curren
 
 For example
 
-<pre><code>renametask do |rename|
+<pre><code>rename do |rename|
    rename.actual_name =  'web.uat.config'
    rename.target_name = 'web.config'
 end</code></pre>
