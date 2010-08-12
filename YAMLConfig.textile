@@ -39,13 +39,13 @@ h3. Example: manually configure SQLCmd via YAMLConfig
 The SQLCmdTask supports configuration via YAML files. To do this, call the .configure method and provide the location of the yml file.
 
 <pre><code>desc "Create the initial R1 database"
-Albacore::SQLCmdTask.new(:create_initial_db) do |sql|
+  sqlcmd :create_initial_db do |sql|
 
   sql.configure("sqlcmd.yml")
 
-  sql.variables = {:New_DB_Name => "Albacore_Test"}
+  sql.variables :New_DB_Name => "Albacore_Test"
   sql.command_directory = "SQLScripts\\Database\\Db_R1_scripts\\CreateDB"
-  sql.scripts << "RunCreateDatabase.sql"
+  sql.scripts "RunCreateDatabase.sql"
 end
 </code></pre>
 
