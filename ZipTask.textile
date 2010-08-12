@@ -9,13 +9,11 @@ The zip task has a number of properties to find the files to zip and where to sa
 - *file* - this is the filename of the zip
 - *output_path* - __[Optional]__ Where you want the final zip to be saved to. In this example, it is the same directory as your build file. If no path provided, the first path provided for directories_to_zip property will be used. 
 
-<pre><code>
-   Albacore::ZipTask.new() do |zip|
+<pre><code>Albacore::ZipTask.new() do |zip|
      zip.directories_to_zip = ["lib", "spec"]
      zip.additional_files = "README.markdown"
      zip.file = 'source.zip'
     zip.output_path = File.dirname(__FILE__)
-   end
-</code></pre>
+   end</code></pre>
 
 Above example can be found in Rakefile.rb
