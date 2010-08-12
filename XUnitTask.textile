@@ -1,4 +1,4 @@
-The XUnitTask is designed to run tests written with the nunit test framework.
+The XUnitTask is designed to run tests written with the xunit test framework.
 
 h2. How to use the XUnitTask
 
