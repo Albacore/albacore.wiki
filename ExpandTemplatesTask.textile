@@ -184,7 +184,7 @@ To call this task with an argument, you would do
 
 where the value in the [ ] brackets is the value that will be passed into the parameter list. You can define as many parameters as you need. For example <code>expandtasktemplatetask :templates, [:p1, :p2, :pN] do |tmp, args| ... end</code>
 
-The second argument to the yielded values ("args") provides access to all of the variables passed into the second parameter of the task call (":env" in this case). You can optionally set default values with a call to <code>args.with_defaults(:name => value, :name2 => value2, ...)</code>. Then you can access the value, whether default or passed in on the call to the task, via <code>args.your_parameter_name<code>
+The second argument to the yielded values ("args") provides access to all of the variables passed into the second parameter of the task call (":env" in this case). You can optionally set default values with a call to <code>args.with_defaults(:name => value, :name2 => value2, ...)</code>. Then you can access the value, whether default or passed in on the call to the task, via <code>args.your_parameter_name</code>
 
 h3. Template Files For The Examples
 
