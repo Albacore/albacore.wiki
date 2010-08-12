@@ -1,6 +1,6 @@
-h2. How to use the MSBuildTask
-
 To simplify the calling of the MSBuild.exe, the MSBuildTask can be used in a rakefile. Be sure to require 'albacore' at the top of your rakefile, after installing the Albacore gem.
+
+h2. How to use the MSBuildTask
 
 Here is an example of how to use the MSBuildTask
 
@@ -15,9 +15,7 @@ end
 
 h3. Initializer Parameter: task name (optional)
 
-The default rake task name is "MSBuild". You can specify any name you wish, as the rake task name.
-
-h2. MSBuild Settings
+The default rake task name is "msbuild". You can specify any name you wish, as the rake task name.
 
 h3. path_to_command (required)
 
