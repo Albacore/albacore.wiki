@@ -9,12 +9,12 @@ Here is an example of how to use the NCoverConsoleTask to run code coverage anal
 <pre><code>desc "Run a sample NCover Console code coverage"
 ncoverconsole :coverage do |ncc|
   ncc.path_to_command = "Tools/NCover-v3.2/NCover.Console.exe"
-  ncc.output = {:xml => "CodeCoverage/test-coverage.xml"}
+  ncc.output :xml => "CodeCoverage/test-coverage.xml"
   ncc.working_directory = "CodeCoverage/WorkingDir"
 		
   nunit = NUnitTestRunner.new("Tools/NUnit-v2.5/nunit-console.exe")
-  nunit.assemblies << "CodeCoverage/assemblies/TestSolution.Tests.dll"
-  nunit.options << '/noshadow'
+  nunit.assemblies "CodeCoverage/assemblies/TestSolution.Tests.dll"
+  nunit.options '/noshadow'
 		
   ncc.testrunner = nunit
 end
@@ -37,7 +37,7 @@ To set the options, use a hash and specify the xml and/or html options, with a v
 
 For example, if you wish to output both xml and html, you can do the following
 
-<pre><code>ncc.output = {:xml => 'CodeCoverage/coverage.xml', :html => 'CodeCoverage/html/coverage.html'}</code></pre>
+<pre><code>ncc.output :xml => 'CodeCoverage/coverage.xml', :html => 'CodeCoverage/html/coverage.html'</code></pre>
 
 If you do not provide an :xml output setting, a 'coverage.xml' file will be produced in the current folder.
 
@@ -63,13 +63,15 @@ You can specify an array of assemblies to cover, here, using some basic regular 
 
 For example
 
-<pre><code>ncc.cover_assemblies << "MyProject.*" 
-ncc.cover_assemblies << "MyOtherStuff.*"
+<pre><code>ncc.cover_assemblies(
+  "MyProject.*",
+  "MyOtherStuff.*"
+)
 </code></pre>
 
 Or
 
-<pre><code>ncc.cover_assemblies = ["MyProject.*", "MyOtherStuff.*"]</code></pre>
+<pre><code>ncc.cover_assemblies "MyProject.*", "MyOtherStuff.*"</code></pre>
 
 Both of these will produce the same list of included assemblies, to be covered.
 
@@ -81,13 +83,15 @@ You can specify an array of assemblies to ignore in the coverage output, here, u
 
 For example
 
-<pre><code>ncc.ignore_assemblies << "ThirdParty.*" 
-ncc.ignore_assemblies << "AnotherProject.*"
+<pre><code>ncc.ignore_assemblies(
+  "ThirdParty.*",
+  "AnotherProject.*"
+)
 </code></pre>
 
 Or
 
-<pre><code>ncc.ignore_assemblies = ["ThirdParty.*", "AnotherProject.*"]</code></pre>
+<pre><code>ncc.ignore_assemblies "ThirdParty.*", "AnotherProject.*"</code></pre>
 
 Both of these will produce the same list of ignored assemblies.
 
@@ -99,12 +103,14 @@ h3. coverage (optional)
 
 You can specify the types of coverage analysis that you want NCover.Console to perform. 
 
-<pre><code>ncc.coverage = [:Branch, :Symbol]</code></pre>
+<pre><code>ncc.coverage :Branch, :Symbol</code></pre>
 
 or
 
-<pre><code>ncc.coverage << :Branch
-ncc.coverage << :Symbol
+<pre><code>ncc.coverage(
+  :Branch,
+  :Symbol
+)
 </code></pre>
 
 The valid options are for coverage types are:
