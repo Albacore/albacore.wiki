@@ -4,7 +4,7 @@ h2. How to use the ExpandTemplatesTask
 
 <pre><code>desc "Expand the web.config template for the correct environment"
 expandtemplates :templates do |tmp|
-	tmp.expand_files = {"web.config.template" => "www/web.config"}
+	tmp.expand_files "web.config.template" => "www/web.config"
 	tmp.data_file = "template.data"
 end
 </code></pre>
@@ -17,15 +17,15 @@ h3. expand_files (required)
 
 This is where you specify the template file to expand and the destination of the expanded version. The format is a standard ruby hash where the key is the template file and the value is the destination.
 
-<code>tmp.expand_files = {"some template file" => "path/to/output file"}</code>
+<code>tmp.expand_files "some template file" => "path/to/output file"</code>
 
 You can specify as many tempate/output files as you need. Just separate them by a comma.
 
-<pre><code>tmp.expand_files = {
+<pre><code>tmp.expand_files(
   "some template file" => "path/to/output.file",
   "another template" => "path/to/another output.file",
   "etc" => "etc"
-}
+)
 </code></pre>
 
 h3. data_file (required)
@@ -157,7 +157,7 @@ h3. Example #1
 <pre><code>desc "Expand the web.config template for the correct environment"
 expandtemplates :templates do |tmp|
 	environment = ENV['env'] || "dev"
-	tmp.expand_files = {"templates/web.config.template" => "www/web.config"}
+	tmp.expand_files "templates/web.config.template" => "www/web.config"
 	tmp.data_file = "templates/data/#{environment}.template.data"
 end
 </code></pre>
@@ -173,7 +173,7 @@ You can also take advantage of the full "rake task":http://rake.rubyforge.org/fi
 <pre><code>desc "Expand the web.config template for the correct environment"
 expandtemplates :templates, [:env] do |tmp, args|
 	args.with_defaults(:env => "dev")
-	tmp.expand_files = {"templates/web.config.template" => "www/web.config"}
+	tmp.expand_files "templates/web.config.template" => "www/web.config"
 	tmp.data_file = "templates/data/#{args.env}.template.data"
 end
 </code></pre>
