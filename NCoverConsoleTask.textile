@@ -17,6 +17,8 @@ Here is an example of how to use the NCoverConsoleTask to run code coverage anal
 	end
 </code></pre>
 
-h2. Test Runners for NCoverConsole
+h2. testrunner (required)
 
-NCover does not run the coverage directly, but analyzes code that is being executed through a test runner. With that in mind
+NCover does not run the coverage directly, but analyzes code that is being executed through a test runner. Test runners for NCoverConsole don't need to inherit from a base class or implement a module. They only need to provide a 'get_command_line' method that returns a string. The string returned from this method will be passed directly into the command line for NCover.Console.
+
+The only test runner available, at this time, is for NUnit. For more information, please see the [[nunittestrunner|NUnitTestRunner]] page.
