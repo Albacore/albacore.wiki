@@ -4,7 +4,7 @@ h3. log_level
 
 Each task supports a .log_level setting. The only valid option for this setting is ":verbose". Any other option specified will put the log_level back to non-verbose mode.
 
-<pre><code>task.log_level = :verbose</code></pre>
+<pre><code>obj.log_level = :verbose</code></pre>
 
 The default for log_level is to be in non-verbose mode.
 
@@ -19,6 +19,6 @@ Each task supports a .log_device setting. This allows you to change the output l
 You can change this setting to any valid IO device, such as a StringIO object.
 
 <pre><code>strio = StringIO.new
-task.log_device = strio</code></pre>
+obj.log_device = strio</code></pre>
 
 You will not likely have much use for this, unless your CI build environment wants to have logging information dumped into a very specific place, such as a file. Honestly, the primary reason I included this option was for the functional specification tests that I wrote around the tasks. I needed a way to capture the logged information, to verify it was correct.
