@@ -33,6 +33,8 @@ The first parameter is the type of coverage report to produce. The valid options
 :html - output html coverage
 </code></pre>
 
+The second parameter is the file to write the coverage too. Any valid path, relative or absolute, should work. Be sure to provide the extension (.xml or .html) if you need it.
+
 h3. testrunner (required)
 
 NCover does not run the coverage directly, but analyzes code that is being executed through a test runner. Test runners for NCoverConsole don't need to inherit from a base class or implement a module. They only need to provide a 'get_command_line' method that returns a string. The string returned from this method will be passed directly into the command line for NCover.Console.
