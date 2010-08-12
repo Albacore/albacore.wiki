@@ -7,7 +7,7 @@ Here is an example of how to use the MSBuildTask
 <pre><code>
 desc "Run a sample build using the MSBuildTask"
 Albacore::MSBuildTask.new(:msbuild) do |msb|
-  msb.properties :configuration => :Debug
+  msb.properties = {:configuration => :Debug}
   msb.targets [:Clean, :Build]
   msb.solution = "lib/spec/support/TestSolution/TestSolution.sln"
 end
@@ -43,7 +43,7 @@ h3. properties (optional)
 
 You can specify any valid MSBuild command line property, here, as a hash literal. For example, if you wanted to provide a property called "foo" with a value of "bar", and a property called "widget" with a value of "wombat", you would do so like this:
 
-<pre><code>msb.properties :foo => :bar, :widget => :wombat</code></pre>
+<pre><code>msb.properties = {:foo => :bar, :widget => :wombat</code></pre>}
 
 You are not required to use :symbols for these values. You can provide string values if you wish. However, if you try to use data types such as "true" or "false", you must specify them as symbols or strings, directly. 
 
