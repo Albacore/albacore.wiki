@@ -71,7 +71,7 @@ h3. Logging
 
 The MSBuildTask uses the built in [[logging options|logging options]] to provide some potentially useful information at run-time. By default, no additional information is logged, other than what MSBuild produces.
 
-h4. verbose model
+h4. verbose mode
 
 When the log_level is set to :verbose, the full command line call for MSBuild will be logged. This includes the expanded path to the msbuild exe as well as the command line parameters that are passed to it.
 
