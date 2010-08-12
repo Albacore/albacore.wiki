@@ -115,23 +115,29 @@ You can override the external file data by including specific key / value pairs 
 Here's an extended example:
 
 If you have a template, such as this:
-web.config.template
-<code><pre>
+
+h4. web.config.template
+<pre><code>
 <appSettings>
 	<add key="name" value="#{value}" />
 	<add key="another" value="#{setting}" />
-</code></pre>
+</appSettings>
+</pre></code>
+
 You can provide some data in a web.config.yml file and some data in an external global.yml file, like this:
-web.config.yml
-<code><pre>
+
+h4. web.config.yml
+<pre><code>
 @include: global.yml
 value: this is goes where the 'name' is
-</code></pre>
-global.yml
-<code><pre>
+</pre></code>
+
+h4. global.yml
+<pre><code>
 another: setting goes here.
 value: you won't see this. it's overriden by the web.config.yml
-</code></pre>
+</pre></code>
+
 You can use the global.yml or the web.config.yml file reference from any other .yml file that is being parsed by the expand templates task. The task will recursively read and import the settings – so be careful not to create a circular reference loop!
 
 h2. An example of targeting specific environments
