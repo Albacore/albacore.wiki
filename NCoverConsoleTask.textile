@@ -55,6 +55,8 @@ NCover does not run the coverage directly, but analyzes code that is being execu
 
 The only test runner available, at this time, is for NUnit. For more information, please see the [[nunittestrunner|NUnitTestRunner]] page.
 
+If the test runner returns an error code, this is typically a signal that one or more tests failed. In this case, NCover.Console will also return an error code. When the NCoverConsoleTask sees an error code returned from NCover.Console, it will fail the build.
+
 h3. cover_assemblies (optional)
 
 You can specify an array of assemblies to cover, here, using some basic regular expression syntax. Either append the list, or replace it entirely.
@@ -92,3 +94,22 @@ Both of these will produce the same list of ignored assemblies.
 Note: This feature is only available if you are using NCover Complete. If you are not using NCover Complete, don't specify the ignore_assemblies list at all, and it will not be passed to NCover.Console. 
 
 For more information on how this works, see the NCover "Exclude Assemblies":http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#eas documentation.
+
+h3. coverage (optional)
+
+You can specify the types of coverage analysis that you want NCover.Console to perform. 
+
+<pre><code>ncc.coverage = [:Branch, :Symbol]</code></pre>
+
+or
+
+<pre><code>ncc.coverage << :Branch
+ncc.coverage << :Symbol
+</code></pre>
+
+The valid options are for coverage types are:
+
+<pre><code>:Symbol, :Branch, :MethodVisits, :CyclomaticComplexity</code></pre>
+
+
+For more information on how this works, see the NCover "Coverage Metric":http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#ct documentation.
