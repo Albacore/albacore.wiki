@@ -1,0 +1,25 @@
+The NCoverReportTask allows you to run verify minimum code coverage and get more detailed reports for your Continuous Integration server, through NCover 3's NCover Reporting app. 
+
+!http://derickbailey.github.com/Albacore/i_cover_my_code_promo_badge_white.jpg!:http://ncover.com
+
+h2. How to use the NCoverReportTask
+
+Here is an example of how to use the NCoverReportTask to run a full coverage report and verify symbol, branch, method, and cyclomatic complexity coverage, using a coverage.xml file that was produced by [[ncoverconsoletask|NCover Console]].
+
+<pre><code>	desc "Run a sample NCover Report to check code coverage"
+Albacore::NCoverReportTask.new(:ncoverreport => :ncoverconsole) do |ncr|
+  @xml_coverage = "coverage.xml"
+		
+  ncr.path_to_command = "Tools/NCover-v3.3/NCover.Reporting.exe"
+  ncr.coverage_files << @xml_coverage
+		
+  fullcoveragereport = NCover::FullCoverageReport.new
+  fullcoveragereport.output_path = "codecoverage/report"
+  ncr.reports << fullcoveragereport
+		
+  ncr.required_coverage << NCover::SymbolCoverage.new(:minimum => 90)
+  ncr.required_coverage << NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class)
+  ncr.required_coverage << NCover::MethodCoverage.new(:minimum => 100)
+  ncr.required_coverage << NCover::CyclomaticComplexity.new(:maximum => 30, :item_type => :Class)
+end
+</code></pre>
