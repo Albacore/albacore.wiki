@@ -45,6 +45,10 @@ Or
 
 <pre><code>ncr.coverage_files = ["coverage-1.xml", "coverage-2.xml", "coverage-n.xml"]</code></pre>
 
+h3. YAML configuration
+
+The NCoverReportTask supports configuration via an external YAML file, including auto-configuration with a "ncoverreport.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+
 h2. reports (required)
 
 This is an array of reports that you want to run against the specified coverage files. You can run multiple reports in a single execution of NCover.Reporting, by appending them to the array or replacing the array entirely.
@@ -61,6 +65,10 @@ ncr.reports << summaryreport
 The only reports that are supported at the moment are the *FullCoverageReport* and the *SummaryReport*. Both of these reports are only available in HTML format. 
 
 The *output_path* is assumed to be a folder that will contain all of the needed files for the report. If you specify a .html file as in the SummarReport example above, this specific .html file will be written as the main report file.
+
+h3. YAML configuration
+
+Both of the reports support configuration via an external YAML file, including auto-configuration with a "fullcoveragereport.yml" or "summaryreport.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
 
 h2. required_coverage (optional)
 
@@ -84,3 +92,20 @@ The valid options for *item_type* are:
 h3. CyclomaticComplexity: maximum (required)
 
 The CyclomaticComplexity coverage lets you specify the *maximum* complexity allowed in the coverage data (determined by the *item_type*). If a the actual CyclomaticComplexity of any specified *item_type* is greater than the *maximum* specified, the NCoverReportTask will fail.
+
+h3. Example of required_coverage
+
+The following examples illustrate the different ways of setting up a *required_coverage* option
+
+<pre><code>ncr.required_coverage << NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class)
+ncr.required_coverage << NCover::SymbolCoverage.new(:minimum => 90)
+
+cc = NCover::CyclomaticComplexity.new
+cc.maximum = 30
+cc.item_type = :Class
+ncr.required_coverage << cc
+</code></pre>
+
+h3. YAML configuration
+
+All of the coverage types support configuration via an external YAML file, including auto-configuration with a "symbolcoverage.yml", "branchcoverage.yml", "methodcoverage.yml", or "cyclomaticcomplexity.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
