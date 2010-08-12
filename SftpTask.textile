@@ -9,8 +9,7 @@ Albacore::SftpTask.new(:sftp) do |sftp|
   sftp.server = "my server"
   sftp.username = "some user"
   sftp.password = "don't tel! it's a secret!"
-  sftp.local_file = "my distribution package.zip"
-  sftp.remote_file = "./my_files/my distribution package.zip"
+  sftp.upload_files = {"my distribution package.zip" => "./my_files/my distribution package.zip"}
 end
 </code></pre>
 
@@ -30,13 +29,9 @@ h3. password (required)
 
 This is the password used to log in as the user, on the remote machine.
 
-h3. local_file (required)
+h3. upload_files (required)
 
-This is the file on the machine that is running the SftpTask, that you wish to upload to the remote server. For example, if you packaged up your website with the [[ziptask|ZipTask]], you could upload the .zip file to your web server and extract it using the [[sshtask|SshTask]].
-
-h3. remote_file (required)
-
-This is the name and location of the destination for the file, on the remote server.
+The upload_files setting allows you to specify the <code>"local file" => "remote file"</code> relationship as a hash, making it easy to upload multiple files and easy to see what file from the local machine will be going where on the remote machine.
 
 h3. YAML configuration
 
