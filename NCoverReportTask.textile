@@ -7,7 +7,7 @@ h2. How to use the NCoverReportTask
 Here is an example of how to use the NCoverReportTask to run a full coverage report and verify symbol, branch, method, and cyclomatic complexity coverage, using a coverage.xml file that was produced by [[ncoverconsoletask|NCover Console]].
 
 <pre><code>desc "Run a sample NCover Report to check code coverage"
-Albacore::NCoverReportTask.new(:ncoverreport => :ncoverconsole) do |ncr|
+ncoverreport :coveragereport => :ncoverconsole do |ncr|
   ncr.path_to_command = "Tools/NCover-v3.3/NCover.Reporting.exe"
   ncr.coverage_files << "coverage.xml"
 		
