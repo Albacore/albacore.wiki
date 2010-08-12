@@ -21,3 +21,26 @@ Albacore::NCoverReportTask.new(:ncoverreport => :ncoverconsole) do |ncr|
   ncr.required_coverage << NCover::CyclomaticComplexity.new(:maximum => 30, :item_type => :Class)
 end
 </code></pre>
+
+h2. Configuration Options
+
+The following configuration options can be used to change the report that is produced, and the code coverage metrics that are checked.
+
+h3. path_to_command (required)
+
+This is the location of the NCover.Reporting.exe file that will be executed. If you don't provide this, the task will fail with an error message:
+
+<pre><code>NCoverReport.path_to_command cannot be nil.</code></pre>
+
+h3. coverage_files (required)
+
+This is an array of .xml coverage files that were produced by running [[ncoverconsoletask|NCover Console]]. You can append individual xml files to the list with the '<<' operator, or wholesale replace the list with the '=' operator.
+
+<pre><code>ncr.coverage_files << "coverage-1.xml"
+ncr.coverage_files << "coverage-2.xml"
+ncr.coverage_files << "coverage-n.xml"
+</code</pre>
+
+Or 
+
+<pre><code>ncr.coverage_files = ["coverage-1.xml", "coverage-2.xml", "coverage-n.xml"]</code></pre>
