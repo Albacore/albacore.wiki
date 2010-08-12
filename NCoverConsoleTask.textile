@@ -1,5 +1,7 @@
 The NCoverConsoleTask allows you to run code coverage analysis through NCover 3's NCover Console app. 
 
+!http://derickbailey.github.com/Albacore/i_cover_my_code_promo_badge_white.jpg!
+
 h2. How to use the NCoverConsoleTask
 
 Here is an example of how to use the NCoverConsoleTask to run code coverage analysis. 
