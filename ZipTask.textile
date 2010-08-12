@@ -12,7 +12,7 @@ The zip task has a number of properties to find the files to zip and where to sa
 <pre><code>Albacore::ZipTask.new() do |zip|
      zip.directories_to_zip = ["lib", "spec"]
      zip.additional_files = "README.markdown"
-     zip.file = 'source.zip'
+     zip.output_file = 'source.zip'
     zip.output_path = File.dirname(__FILE__)
 end</code></pre>
 
