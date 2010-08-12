@@ -4,8 +4,7 @@ h2. How to use the SshTask
 
 To use this task, you will need to have an ssh server set up on the remote machine that you wish to connect to and execute commands against. Setting that up is out of the scope of this documentation. You should be able to find plenty of information on how to do this via "Google":http://lmgtfy.com?q=how+to+setup+an+ssh+server or your favorite search engine.
 
-<pre><code>
-desc "Run a command against a remote machine"
+<pre><code>desc "Run a command against a remote machine"
 Albacore::SshTask.new(:ssh) do |ssh|
   ssh.server = "my server"
   ssh.username = "some user"
