@@ -128,13 +128,7 @@ You can specify as many namespaces as you need, using an array
 
 <pre><code>asm.namespaces ['MyCompany.SomeNamespace', 'Another.Namespace.Here']</code></pre>
 
-or by appending the array
-
-<pre><code>asm.namespaces << 'MyCompany.SomeNamespace'
-asm.namespaces << 'Another.Namespace.Here'
-</code></pre>
-
-Both of these will turn the supplied namespaces into 'using' statements at the top of the output file.
+This will turn the supplied namespaces into 'using' statements at the top of the output file.
 
 h3. Supported .NET Languages
 
