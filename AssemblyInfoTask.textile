@@ -35,7 +35,11 @@ To simplify the use of certain attributes, the AssemblyInfoTask includes a set o
 
 h4. version
 
-The assembly version information. This is typically an "#.#.#.#" format, but can be any valid .NET version # format.
+The assembly version information. This is typically a "#.#.#.#" format, but can be any valid .NET version # format.
+
+h4. file_version
+
+The file version for the assembly. This is typically a "#.#.#.#" format, but can be any valid .NET version # format.
 
 h4. company_name
 
@@ -56,6 +60,10 @@ A description of what the assembly in question does. For example, "Builds the Wi
 h4. copyright
 
 The copyright information for the assembly in question. For example, "Copyright ©2009 MyCompany, Inc. All Rights Reserved."
+
+h4. trademark
+
+The trademark information for the assembly in question. For example, "MyProductName (tm)"
 
 h4. com_visible
 
