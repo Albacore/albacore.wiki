@@ -37,7 +37,7 @@ h3. Example: manually configure SQLCmd via YAMLConfig
 The SQLCmdTask supports configuration via YAML files. To do this, call the .configure method and provide the location of the yml file.
 
 <pre><code>desc "Create the initial R1 database"
-Rake::SQLCmdTask.new(:create_initial_db) do |sql|
+Albacore::SQLCmdTask.new(:create_initial_db) do |sql|
 
   sql.configure("sqlcmd.yml")
 
