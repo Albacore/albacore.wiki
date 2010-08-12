@@ -66,10 +66,10 @@ The contents of the yml file should be name: value pairs that represent the sqlc
 
 sqlcmd.yml
 <pre><code>path_to_command: sqlcmd.exe
-server: 192.168.35.129
-database: master
-username: sa
-password: PA$$word14
+server: some_server_name
+database: some_database
+username: some_user
+password: shh!!! it's a secret!
 </code></pre>
 
 h2. Logging
