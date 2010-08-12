@@ -7,7 +7,7 @@ h2. How to use the NCoverConsoleTask
 Here is an example of how to use the NCoverConsoleTask to run code coverage analysis. 
 
 <pre><code>desc "Run a sample NCover Console code coverage"
-Albacore::NCoverConsoleTask.new(:ncoverconsole) do |ncc|
+ncoverconsole :coverage do |ncc|
   ncc.path_to_command = "Tools/NCover-v3.2/NCover.Console.exe"
   ncc.output = {:xml => "CodeCoverage/test-coverage.xml"}
   ncc.working_directory = "CodeCoverage/WorkingDir"
