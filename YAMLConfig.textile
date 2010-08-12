@@ -2,33 +2,14 @@ Many of the rake tasks in Albacore support the ability to configure attributes v
 
 For example, if developers are working on their own local copy of a database, they may want to configure the SQLCmd task with their own local database connection information. However, they will not want their local connection information stored in the master rakefile because that would break the build automation server and/or other developers that pull down the file from source control. To facilitate this situation, call the .configure method on an Albacore task that supports it, and load your configuration from an external yaml file.
 
-h3. Naming Your YAML File, Per Task
-
-Almost all Albacore tasks support the YAML auto-configuration. To make use of this feature, you need to name the yaml file based on the name of the task. For example, if you create a task as <code>mbsuild :compile do ... end</code> then you would name the yaml file <code>compile.yml</code>
 
 h2. YAML Auto-Configuration
 
-The YAMLConfig mixin will automatically search for a lowercase .yml file named after the class that includes or extends YAMLConfig. 
+Albacore will automatically search for a lowercase .yml file named after the task being run, and use the data in that file to configure your task. If the file is not found, it will continue on normally. After the yaml file has been loaded (or skipped), your regular task definition code will be called. You can override anything that the yaml file set during the standard task definition code.
 
-h3. Example: auto-configuration when including YAMLConfig
+h3. Naming Your YAML File, Per Task
 
-As an example example, the following class is set up to include YAMLConfig. YAMLConfig will automatically look for a file called "myclass.yml" in the current working directory.
-
-<pre><code>class MyClass
-  include YAMLConfig
-end
-</code></pre>
-
-h3. Example: auto-configuration when extending with YAMLConfig
-
-YAMLConfig's auto configuration also supports the .extend method of mixins. As an example, the following class is set up to extend YAMLConfig. YAMLConfig will automatically look for a file called "anotherexample.yml" in the current working directory.
-
-<pre><code>class AnotherExample
-end
-
-a = AnotherExample.new
-a.extend YAMLConfig
-</code></pre>
+Almost all Albacore tasks support the YAML auto-configuration. To make use of this feature, you need to name the yaml file based on the name of the task. For example, if you create a task as <code>mbsuild :compile do ... end</code> then you would name the yaml file <code>compile.yml</code>
 
 h2. YAML Manual Configuration
 
