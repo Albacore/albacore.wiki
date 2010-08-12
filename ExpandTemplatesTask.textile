@@ -3,7 +3,7 @@ When deploying a build of your application to multiple environments, such as dev
 h2. How to use the ExpandTemplatesTask
 
 <pre><code>desc "Expand the web.config template for the correct environment"
-expandtemplatestask :templates do |tmp|
+expandtemplates :templates do |tmp|
 	tmp.expand_files = {"web.config.template" => "www/web.config"}
 	tmp.data_file = "template.data"
 end
@@ -155,7 +155,7 @@ Here are a few examples of how to use the ExpandTemplatesTask to target specific
 h3. Example #1
 
 <pre><code>desc "Expand the web.config template for the correct environment"
-expandtemplatestask :templates do |tmp|
+expandtemplates :templates do |tmp|
 	environment = ENV['env'] || "dev"
 	tmp.expand_files = {"templates/web.config.template" => "www/web.config"}
 	tmp.data_file = "templates/data/#{environment}.template.data"
@@ -171,7 +171,7 @@ h3. Example #2
 You can also take advantage of the full "rake task":http://rake.rubyforge.org/files/doc/rakefile_rdoc.html syntax to provide parameters to a task.
 
 <pre><code>desc "Expand the web.config template for the correct environment"
-expandtemplatestask :templates, [:env] do |tmp, args|
+expandtemplates :templates, [:env] do |tmp, args|
 	args.with_defaults(:env => "dev")
 	tmp.expand_files = {"templates/web.config.template" => "www/web.config"}
 	tmp.data_file = "templates/data/#{args.env}.template.data"
