@@ -27,22 +27,71 @@ h3. Built-In Assembly Attributes (optional)
 To simplify the use of certain attributes, the AssemblyInfoTask includes a set of built in attribute settings. Each of these settings are optional. If you do not set them, or if you set them to nil, they will not be written to the output file.
 
 h4. version
+
 The assembly version information. This is typically an "#.#.#.#" format, but can be any valid .NET version # format.
 
 h4. company_name
+
 The name of the company that owns or is creating / maintaining the assembly in question. For example, "My Company, Inc."
 
 h4. product_name
+
 The name of the product that this assembly belongs to. For example, "FooBar Widget Maker"
 
 h4. title
+
 The specific title of the assembly in question. This is used to differentiate the assembly's name from the product's name. For example the "Widget Factory" assembly may be part of the "FooBar Widget Maker" project.
 
 h4. description
+
 A description of what the assembly in question does. For example, "Builds the Widgets from configuration settings".
 
 h4. copyright
+
 The copyright information for the assembly in question. For example, "Copyright ©2009 MyCompany, Inc. All Rights Reserved."
+
+h4. com_visible
+
+Determines whether or not an assembly is visible to the COM system, through COM interop. The only valid options for com_visible are true and false. These values must be specified as actual values, not strings.
+
+<pre><code>asm.com_visible = true</code></pre>
+
+h4. com_guid
+
+Sets the guid, as a string, for the COM interop system to use when making your assembly COM visible.
+
+h3. custom_attributes (optional)
+
+This allows you to specify attributes that are not supported through the built-in attributes, listed above. This also allows you to have more creative control over the data that ends up in the parameters for the attribute - if any data is needed, at all.
+
+You can specify multiple custom attributes through a hash literal. The key of the hash will be used as the attribute's class name. The value of the hash will be used as the parameter that is passed into the attribute constructor. 
+
+The example above will generate the following:
+
+<pre><code>
+[assembly: SomeAttribute("some value goes here")]
+[assembly: AnotherAttribute("with some data")]
+</code></pre>
+
+h4. Empty Constructor Attributes
+
+You can specify a nil value for a custom attribute. This will cause the attribute to be generated with no parameters in the constructor. For example:
+
+<pre><code>asm.custom_attributes :EmptyAttribute => nil</code></pre>
+
+will generate this attribute in the output file
+
+<pre><code>[assembly: EmptyAttribute()]</code></pre>
+
+h4. Literal Value Attributes
+
+You can specify literal values for a custom attribute. This will cause the attribute to be generated with no quotes around the parameter in the constructor. For example:
+
+<pre><code>asm.custom_attributes :BooleanAttribute => true</code></pre>
+
+will generate this attribute in the output file
+
+<pre><code>[assembly: BooleanAttribute(true)]</code></pre>
 
 h3. Supported .NET Languages
 
