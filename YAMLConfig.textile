@@ -2,7 +2,9 @@ Many of the rake tasks in Albacore support the ability to configure attributes v
 
 For example, if developers are working on their own local copy of a database, they may want to configure the SQLCmd task with their own local database connection information. However, they will not want their local connection information stored in the master rakefile because that would break the build automation server and/or other developers that pull down the file from source control. To facilitate this situation, call the .configure method on an Albacore task that supports it, and load your configuration from an external yaml file.
 
-h4. All tasks, including the ncover test runners, support YAMLConfig.
+h3. Naming Your YAML File, Per Task
+
+Note that _all_ albacore tasks support the YAML auto-configuration. To make use of this feature, you need to name the yaml file appropriately, for the task you are trying to configure. Each task's wiki page should list the name of the yaml file that you need to use, at the bottom of the page. For the example, the YAMLConfig section at the bottom of the [[MSBuildTask]] page lists "msbuild.yml" as the file name to use.
 
 h2. YAML Auto-Configuration
 
