@@ -4,8 +4,8 @@ h2. How to use the SshTask
 
 To use this task, you will need to have an ssh server set up on the remote machine that you wish to connect to and execute commands against. Setting that up is out of the scope of this documentation. You should be able to find plenty of information on how to do this via "Google":http://lmgtfy.com?q=how+to+setup+an+ssh+server or your favorite search engine.
 
-<pre><code>desc "Run a command against a remote machine"
-Albacore::SshTask.new(:ssh) do |ssh|
+<pre><code>desc "Run a command against a remote machine using user/password connection method"
+sshTask do |ssh|
   ssh.server = "my server"
   ssh.username = "some user"
   ssh.password = "don't tel! it's a secret!"
@@ -13,7 +13,13 @@ Albacore::SshTask.new(:ssh) do |ssh|
   ssh.commands << "another command"
 end
 </code></pre>
-
+<pre><code>desc "Run a command against a remote machine using a rsa key connection method"
+sshtask do |ssh|
+  ssh.server = "my server"
+  ssh.key = ... an rsa key
+  ssh.commands << "ls -l"
+end
+</code></pre>
 h2. Configuration options
 
 The following configuration options are available for the SshTask.
@@ -29,6 +35,11 @@ This is the user to log in as, on the remote machine. The command specified will
 h3. password (required)
 
 This is the password used to log in as the user, on the remote machine.
+
+h3. key (optional)
+
+This is the rsa key to log in on the remote machine.
+You don't need to provide it if you use user/password identification method.
 
 h3. commands (required)
 
