@@ -1,0 +1,44 @@
+h2. How to use the MSBuildTask
+
+To simplify the calling of the MSBuild.exe, the MSBuildTask can be used in a rakefile. Be sure to require 'albacore' at the top of your rakefile, after installing the Albacore gem.
+
+Here is an example of how to use the MSBuildTask
+
+<pre>
+<code>
+desc "Run a sample build using the MSBuildTask"
+Rake::MSBuildTask.new(:msbuild) do |msb|
+  msb.properties :configuration => :Debug
+  msb.targets [:Clean, :Build]
+  msb.solution = "lib/spec/support/TestSolution/TestSolution.sln"
+end
+</code>
+</pre>
+
+h3. Solution : required
+
+This is the solution file or msbuild file that you are going to build. This is the one setting for MSBuild that is required. If you don't provide a valid visual studio solution or msbuild file, you will get an error.
+
+h3. Properties : optional
+
+You can specify any valid MSBuild command line property, here, as a hash literal. For example, if you wanted to provide a property called "foo" with a value of "bar", and a property called "widget" with a value of "wombat", you would do so like this:
+
+<code>
+  msb.properties :foo => :bar, :widget => :wombat
+</code>
+
+You are not required to use :symbols for these values. You can provide string values if you wish. However, if you try to use data types such as "true" or "false", you must specify them as symbols or strings, directly. 
+
+The properties setting is optional. If you don't provide any values for this, the defaults from your solution or msbuild file will be used.
+
+h3. Targets : optional
+
+You can specify any valid target for your solution or msbuild file, here, as an array. The example above is calling the Clean and then Build targets, in that order. If you only want to call Rebuild, as another example, you would set the targets like this:
+
+<code>
+  msb.targets :Rebuild
+</code>
+
+You are not required to use :symbols for these values. You can provide string values if you wish. However, if you try to use data types such as "true" or "false", you must specify them as symbols or strings, directly. 
+
+The properties setting is optional. If you don't provide any values for this, the defaults from your solution or msbuild file will be used.
