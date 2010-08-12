@@ -17,7 +17,7 @@ end
 <pre><code>desc "Run a command against a remote machine using the rsa key connection method"
 sshtask do |ssh|
   ssh.server = "my server"
-  ssh.key = ... an rsa key
+  ssh.key = ... a rsa key
   ssh.commands << "ls -l"
 end
 </code></pre>
