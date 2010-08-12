@@ -85,7 +85,7 @@ ncc.ignore_assemblies << "AnotherProject.*"
 
 Or
 
-<pre><code>ncc.cover_assemblies = ["ThirdParty.*", "AnotherProject.*"]</code></pre>
+<pre><code>ncc.ignore_assemblies = ["ThirdParty.*", "AnotherProject.*"]</code></pre>
 
 Both of these will produce the same list of ignored assemblies.
 
