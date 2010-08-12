@@ -1,0 +1,21 @@
+To simplify the calling of the MSBuild.exe, the MSBuildTask can be used in a rakefile. Be sure to require 'albacore' at the top of your rakefile, after installing the Albacore gem.
+
+h2. How to use the NUnitTask
+
+Here is an example of how to use the NUnitTask
+
+<pre><code>
+desc "NUnit Test Runner Example"
+nunittask do |nunit|
+	nunit.path_to_command = "NUnit/nunit-console.exe"
+	nunit.assemblies << "assemblies/TestSolution.Tests.dll"
+end
+</code></pre>
+
+h3. path_to_command (required)
+
+You can specify the location of the nunit-console.exe that you wish to use.
+
+h3. assemblies (required)
+
+You can specify any valid assemblies to run tests from, here, as an array.
