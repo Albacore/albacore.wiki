@@ -11,9 +11,8 @@ sqlcmd :create_initial_db do |sql|
   sql.database = "some_database"
   sql.username = "some_user"
   sql.password = "SHH!!! it's a secret!"
-  sql.variables = {:New_DB_Name => "Albacore_Test"}
-  sql.scripts << "RunCreateDatabase.sql"
-  sql.scripts << "RunUpdateDatabase.sql"
+  sql.variables :New_DB_Name => "Albacore_Test"
+  sql.scripts "RunCreateDatabase.sql", "RunUpdateDatabase.sql"
 end
 </code></pre>
 
