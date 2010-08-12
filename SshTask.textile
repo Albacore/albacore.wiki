@@ -28,18 +28,20 @@ h3. server (required)
 
 This is the name of the remote machine to connect to. This can be an IP address or other type of connection name that resolves to the computer in question. 
 
-h3. username (required)
+h3. username (optional)
 
 This is the user to log in as, on the remote machine. The command specified will be executed as this user.
+You don't need to set this attribute when using a rsa key.
 
-h3. password (required)
+h3. password (optional)
 
 This is the password used to log in as the user, on the remote machine.
+Required when the username attribute is set.
 
 h3. key (optional)
 
 This is the rsa key to log in on the remote machine.
-You don't need to provide it if you use user/password identification method.
+You don't need to provide it if you use usern/password identification method.
 
 h3. commands (required)
 
