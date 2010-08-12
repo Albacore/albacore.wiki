@@ -1,3 +1,5 @@
+h1. Coming Soon!
+
 To simplify the calling of a nant.exe, the NAntTask can be used in a rakefile. Be sure to require 'albacore' at the top of your rakefile, after installing the Albacore gem.
 
 h2. How to use the NAntTask
