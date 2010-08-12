@@ -1,8 +1,10 @@
-To simplify the calling of the MSBuild.exe, the MSBuildTask can be used in a rakefile. Be sure to require 'albacore' at the top of your rakefile, after installing the Albacore gem.
+The NUnitTask is designed to run tests written with the nunit test framework.
 
 h2. How to use the NUnitTask
 
-Here is an example of how to use the NUnitTask
+There are only a few pieces of information needed for the NUnitTask to operate correctly. Most notably are the path to the nunit-console executable, and a list of assemblies for nunit to run tests again.
+
+For example
 
 <pre><code>
 desc "NUnit Test Runner Example"
@@ -12,10 +14,41 @@ nunittask do |nunit|
 end
 </code></pre>
 
+h2. Configuration options
+
 h3. path_to_command (required)
 
-You can specify the location of the nunit-console.exe that you wish to use.
+You must provide the location of the nunit console executable either through the constructor or via the .path_to_command setting.
 
 h3. assemblies (required)
 
-You can specify any valid assemblies to run tests from, here, as an array.
+You must provide at least one assembly for nunit to run. This should be the assembly that contains your [TestFixture]s and [Test]s. 
+
+You can wholesale replace the assemblies list with an array of dlls, or you can append individual dlls to the list. The following examples produce the same results.
+
+Specify an array of assemblies
+<pre><code>nunit.assemblies = ['some.test.dll', 'another.test.dll', 'stillmore.tests.dll']</code></pre>
+
+Append assemblies one at a time
+<pre><code>nunit.assemblies << 'some.test.dll'
+nunit.assemblies << 'another.test.dll'
+nunit.assemblies << 'stillmore.tests.dll'
+</code></pre>
+
+h3. options (optional)
+
+You can specify additional parameters for the nunit executable here. If the options require a "/", "-", or any other special character, be sure to include that in the option.
+
+Like the assemblies setting, options is an array that can be wholesale replaced or appended to.
+
+<pre><code>nunit.options = ['/someoption', '/anotheroption']</pre></code>
+
+or
+
+<pre><code>nunit.options << '/someoption'
+nunit.options << '/anotheroption'
+</code></pre>
+
+h3. YAML configuration
+
+The NUnitTestRunner supports configuration via an external YAML file, including auto-configuration with a "nunittestrunner.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
