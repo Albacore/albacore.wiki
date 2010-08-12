@@ -117,32 +117,42 @@ Here's an extended example:
 If you have a template, such as this:
 
 h4. web.config.template
-<pre><code>
-<appSettings>
+<pre><code><appSettings>
 	<add key="name" value="#{value}" />
 	<add key="another" value="#{setting}" />
-</appSettings>
-</pre></code>
+ </appSettings>
+</code></pre>
 
 You can provide some data in a web.config.yml file and some data in an external global.yml file, like this:
 
 h4. web.config.yml
-<pre><code>
-@include: global.yml
+<pre><code>@include: global.yml
 value: this is goes where the 'name' is
-</pre></code>
+</code></pre>
 
 h4. global.yml
-<pre><code>
-another: setting goes here.
+<pre><code>another: setting goes here.
 value: you won't see this. it's overriden by the web.config.yml
-</pre></code>
+</code></pre>
 
 You can use the global.yml or the web.config.yml file reference from any other .yml file that is being parsed by the expand templates task. The task will recursively read and import the settings – so be careful not to create a circular reference loop!
 
-h2. An example of targeting specific environments
+h4. Order of precedence
 
-Here is an example of how to use the ExpandTemplatesTask to target specific environments, using a single ExpandTemplatesTask in your rakefile
+When using an include file, the order of precedence becomes
+
+* Template specific data in the originating data file
+* Template specific data in the included file
+* Global data in the originating data file
+* Global data in the included data file
+
+This allows you to "default" your values through an include file, while providing the ability to override the values with the specific data file that was originally used.
+
+h2. Examples of targeting specific environments
+
+Here are a few examples of how to use the ExpandTemplatesTask to target specific environments, using a single ExpandTemplatesTask in your rakefile
+
+h3. Example #1
 
 <pre><code>desc "Expand the web.config template for the correct environment"
 expandtemplatestask :templates do |tmp|
@@ -155,6 +165,28 @@ end
 Notice the use of the 'ENV' environment variables. This allows you to specify the environment that you want to target, at runtime, via a command line parameter. You would call this rake task like this:
 
 <code>rake env=dev</code> or <code>rake env=prod</code> depending on the environment that you want to target.
+
+h3. Example #2
+
+You can also take advantage of the full "rake task":http://rake.rubyforge.org/files/doc/rakefile_rdoc.html syntax to provide parameters to a task.
+
+<pre><code>desc "Expand the web.config template for the correct environment"
+expandtemplatestask :templates, [:env] do |tmp, args|
+	args.with_defaults(:env => "dev")
+	tmp.expand_files = {"templates/web.config.template" => "www/web.config"}
+	tmp.data_file = "templates/data/#{args.env}.template.data"
+end
+</code></pre>
+
+To call this task with an argument, you would do
+
+<pre><code>rake templates[dev]</code></pre>
+
+where the value in the [ ] brackets is the value that will be passed into the parameter list. You can define as many parameters as you need. For example <code>expandtasktemplatetask :templates, [:p1, :p2, :pN] do |tmp, args| ... end</code>
+
+The second argument to the yielded values ("args") provides access to all of the variables passed into the second parameter of the task call (":env" in this case). You can optionally set default values with a call to <code>args.with_defaults(:name => value, :name2 => value2, ...)</code>. Then you can access the value, whether default or passed in on the call to the task, via <code>args.your_parameter_name<code>
+
+h3. Template Files For The Examples
 
 You would then need an {environment}.template.data file in the templates/data folder, for each environment that you want to target. The contents of these files should contain the same setting names, but different settings values, depending on the target in question.
 
