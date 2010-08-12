@@ -29,4 +29,4 @@ Please see http://www.ndepend.com/NDependConsole.aspx  for other optional parama
 
 h3. YAML configuration
 
-The NDependTask supports configuration via an external YAML file, including auto-configuration with a "ndepend.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+This task supports configuration via an external YAML file. For more information, see the [[yamlconfig|YAMLConfig]] page.
