@@ -9,16 +9,19 @@ Here is an example of how to use the NCoverReportTask to run a full coverage rep
 <pre><code>desc "Run a sample NCover Report to check code coverage"
 ncoverreport :coveragereport => :ncoverconsole do |ncr|
   ncr.path_to_command = "Tools/NCover-v3.3/NCover.Reporting.exe"
-  ncr.coverage_files << "coverage.xml"
+  ncr.coverage_files "coverage.xml"
 		
   fullcoveragereport = NCover::FullCoverageReport.new
   fullcoveragereport.output_path = "codecoverage/report"
-  ncr.reports << fullcoveragereport
+  ncr.reports fullcoveragereport
 		
-  ncr.required_coverage << NCover::SymbolCoverage.new(:minimum => 90)
-  ncr.required_coverage << NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class)
-  ncr.required_coverage << NCover::MethodCoverage.new(:minimum => 100)
-  ncr.required_coverage << NCover::CyclomaticComplexity.new(:maximum => 30, :item_type => :Class)
+  ncr.required_coverage(
+    NCover::SymbolCoverage.new(:minimum => 90),
+    NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class),
+    NCover::MethodCoverage.new(:minimum => 100)
+  )
+
+  ncr.required_coverage NCover::CyclomaticComplexity.new(:maximum => 30, :item_type => :Class)
 end
 </code></pre>
 
@@ -34,16 +37,7 @@ This is the location of the NCover.Reporting.exe file that will be executed. If 
 
 h3. coverage_files (required)
 
-This is an array of .xml coverage files that were produced by running [[ncoverconsoletask|NCover Console]]. You can append individual xml files to the list with the '<<' operator, or wholesale replace the list with the '=' operator.
-
-<pre><code>ncr.coverage_files << "coverage-1.xml"
-ncr.coverage_files << "coverage-2.xml"
-ncr.coverage_files << "coverage-n.xml"
-</code></pre>
-
-Or 
-
-<pre><code>ncr.coverage_files = ["coverage-1.xml", "coverage-2.xml", "coverage-n.xml"]</code></pre>
+This is an array of .xml coverage files that were produced by running [[ncoverconsoletask|NCover Console]]. 
 
 h3. YAML configuration
 
@@ -55,11 +49,11 @@ This is an array of reports that you want to run against the specified coverage 
 
 <pre><code>fullcoveragereport = NCover::FullCoverageReport.new
 fullcoveragereport.output_path = "codecoverage/report"
-ncr.reports << fullcoveragereport
+ncr.reports fullcoveragereport
 
 summaryreport = NCover::SummaryReport.new
 summaryreport.output_path = "codecoverage/summary/summary-report.html"
-ncr.reports << summaryreport
+ncr.reports summaryreport
 </code></pre>
 
 The only reports that are supported at the moment are the *FullCoverageReport* and the *SummaryReport*. Both of these reports are only available in HTML format. 
@@ -97,13 +91,14 @@ h3. Example of required_coverage
 
 The following examples illustrate the different ways of setting up a *required_coverage* option
 
-<pre><code>ncr.required_coverage << NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class)
-ncr.required_coverage << NCover::SymbolCoverage.new(:minimum => 90)
-
+<pre><code>ncr.required_coverage(
+  NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class),
+  NCover::SymbolCoverage.new(:minimum => 90)
+)
 cc = NCover::CyclomaticComplexity.new
 cc.maximum = 30
 cc.item_type = :Class
-ncr.required_coverage << cc
+ncr.required_coverage cc
 </code></pre>
 
 h3. YAML configuration
