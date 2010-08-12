@@ -22,7 +22,7 @@ The following is the complete list of the current tasks that are included in Alb
 * [[ncoverreporttask|NCoverReportTask]] - Check code coverage and get detailed reports through NCover 3's NCover.Reporting
 * NUnitTask - (not yet documented) run NUnit test suites
 * [[msbuildtask|MSBuildTask]] - Build a Visual Studio solution (.sln) or MSBuild file
-* RenameTask - (not yet documented) rename a file
+* [[RenameTask|Rename Task]] - Rename a file
 * [[sftptask|SftpTask]] - Upload a file to a remote server via secure FTP connection
 * [[sqlcmdtask|SQLCmdTask]] - Run scripts and other commands through SQL Server's "sqlcmd.exe"
 * [[sshtask|SshTask]] - Run a command on a remote system via a secure shell connection
