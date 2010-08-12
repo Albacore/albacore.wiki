@@ -1,6 +1,6 @@
 When deploying a build of your application to multiple environments, such as development, test and production, it is often useful to have environment specific configuration stored separate from the configuration files that need the information. The ExpandTemplatesTask allows you to create templates that are 'expanded' with the correct environment's configuration data, easily.
 
-h2 How to use the ExpandTemplatesTask
+h2. How to use the ExpandTemplatesTask
 
 <pre><code>desc "Expand the web.config template for the correct environment"
 Albacore::ExpandTemplatesTask.new(:templates) do |tmp|
@@ -69,7 +69,7 @@ some_setting: i'm a setting!
 another_setting: this is another setting
 </code></pre>
 
-h4. Template specific values
+h3. Template specific values
 
 To specify values that are only applied to specifc, named templates, provide the template name as a parent level value in the yml file. You can have as many template specific values for as many templates as you need, in a single data file. This allows you to have the same setting name in multiple templates, and provide different data for each template.
 
@@ -82,7 +82,7 @@ some.other.template:
   connection_string: another connection string goes here
 </code></pre>
 
-h3. Global and Template specific data
+h3. Mixing Global and Template Specific values
 
 You can combine global values and template specific values in the same data file. This allows you to have a common set of values for common configuration items, and override those values for specific templates when you need to.
 
