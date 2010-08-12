@@ -72,3 +72,23 @@ Or
 Both of these will produce the same list of included assemblies, to be covered.
 
 For more information on how this works, see the NCover "Include Assemblies":http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#ias documentation.
+
+h3. ignore_assemblies (optional)
+
+You can specify an array of assemblies to ignore in the coverage output, here, using some basic regular expression syntax. Either append the list, or replace it entirely.
+
+For example
+
+<pre><code>ncc.ignore_assemblies << "ThirdParty.*" 
+ncc.ignore_assemblies << "AnotherProject.*"
+</code></pre>
+
+Or
+
+<pre><code>ncc.cover_assemblies = ["ThirdParty.*", "AnotherProject.*"]</code></pre>
+
+Both of these will produce the same list of ignored assemblies.
+
+Note: This feature is only available if you are using NCover Complete. If you are not using NCover Complete, don't specify the ignore_assemblies list at all, and it will not be passed to NCover.Console. 
+
+For more information on how this works, see the NCover "Exclude Assemblies":http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#eas documentation.
