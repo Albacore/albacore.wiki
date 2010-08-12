@@ -1,6 +1,6 @@
 The MSpecTask is designed to run tests written with the mspec test framework.
 
-h2. How to use the NUnitTask
+h2. How to use the MSpecTask 
 
 There are only a few pieces of information needed for the MSpecTask to operate correctly. Most notably are the path to the console runner executable, and a list of assemblies for mspec to run tests again.
 
@@ -18,35 +18,35 @@ h2. Configuration options
 
 h3. path_to_command (required)
 
-You must provide the location of the nunit console executable either through the constructor or via the .path_to_command setting.
+You must provide the location of the mspec console runner executable either through the constructor or via the .path_to_command setting.
 
 h3. assemblies (required)
 
-You must provide at least one assembly for nunit to run. This should be the assembly that contains your [TestFixture]s and [Test]s. 
+You must provide at least one assembly for mspec to run.
 
 You can wholesale replace the assemblies list with an array of dlls, or you can append individual dlls to the list. The following examples produce the same results.
 
 Specify an array of assemblies
-<pre><code>nunit.assemblies = ['some.test.dll', 'another.test.dll', 'stillmore.tests.dll']</code></pre>
+<pre><code>mspec.assemblies = ['some.test.dll', 'another.test.dll', 'stillmore.tests.dll']</code></pre>
 
 Append assemblies one at a time
-<pre><code>nunit.assemblies << 'some.test.dll'
-nunit.assemblies << 'another.test.dll'
-nunit.assemblies << 'stillmore.tests.dll'
+<pre><code>mspec.assemblies << 'some.test.dll'
+mspec.assemblies << 'another.test.dll'
+mspec.assemblies << 'stillmore.tests.dll'
 </code></pre>
 
 h3. options (optional)
 
-You can specify additional parameters for the nunit executable here. If the options require a "/", "-", or any other special character, be sure to include that in the option.
+You can specify additional parameters for the mspec executable here. If the options require a "/", "-", or any other special character, be sure to include that in the option.
 
 Like the assemblies setting, options is an array that can be wholesale replaced or appended to.
 
-<pre><code>nunit.options = ['/someoption', '/anotheroption']</pre></code>
+<pre><code>mspec.options = ['/someoption', '/anotheroption']</pre></code>
 
 or
 
-<pre><code>nunit.options << '/someoption'
-nunit.options << '/anotheroption'
+<pre><code>mspec.options << '/someoption'
+mspec.options << '/anotheroption'
 </code></pre>
 
 h3. html_output (optional)
