@@ -16,7 +16,7 @@ end
 <pre><code>desc "Upload a file to a remote machine"
 sftptask :upload_distribution do |sftp|
   sftp.server = "my server"
-  sftp.key = ... an rsa key
+  sftp.key = ... a rsa key
   sftp.upload_files = {"my distribution package.zip" => "./my_files/my distribution package.zip"}
 end
 </code></pre>
