@@ -1,0 +1,21 @@
+Generic Command Execution Task
+
+As a way to help people use the built in logging and auto-configuration capabilities of Albacore, a generic CommandTask has been added. This task will allow you to run any arbitrary command, with parameters, from your rakefile.
+
+h2. How to use the ExecTask
+
+<pre><code>
+Desc Get the list of options of nunit console
+exec do |cmd|
+	cmd.path_to_command = "tools/nunit-console-x86.exe"
+	cmd.parameters << ["--help"]
+end
+</code></pre>
+
+h3. path_to_command (required)
+
+You can specify the location of the command that you wish to use.
+
+h3. parameters (optional)
+
+You can specify any valid parameter for your command, here, as an array.
