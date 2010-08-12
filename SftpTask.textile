@@ -6,7 +6,7 @@ To use this task, you will need to have an sftp server set up on the remote mach
 You can connect to an sftp server using a username/password pair or by providing a rsa key.
 
 <pre><code>desc "Upload a file to a remote machine"
-sftptask :upload_distribution do |sftp|
+sftp :upload_distribution do |sftp|
   sftp.server = "my server"
   sftp.username = "some user"
   sftp.password = "don't tel! it's a secret!"
@@ -14,7 +14,7 @@ sftptask :upload_distribution do |sftp|
 end
 </code></pre>
 <pre><code>desc "Upload a file to a remote machine"
-sftptask :upload_distribution do |sftp|
+sftp :upload_distribution do |sftp|
   sftp.server = "my server"
   sftp.key = ... a rsa key
   sftp.upload_files = {"my distribution package.zip" => "./my_files/my distribution package.zip"}
