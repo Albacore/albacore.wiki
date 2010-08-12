@@ -1,0 +1,45 @@
+The SshTask allows you to execute commands against a remote system, using a "Secure Shell":http://en.wikipedia.org/wiki/Ssh connection.
+
+h2. How to use the SshTask
+
+To use this task, you will need to have an ssh server set up on the remote machine that you wish to connect to and execute commands against. Setting that up is out of the scope of this documentation. You should be able to find plenty of information on how to do this via "Google":http://lmgtfy.com?q=how+to+setup+an+ssh+server or your favorite search engine.
+
+<pre><code>
+desc "Run a command against a remote machine"
+Albacore::SshTask.new(:ssh) do |ssh|
+  ssh.server = "my server"
+  ssh.username = "some user"
+  ssh.password = "don't tel! it's a secret!"
+  ssh.command = "some command to execute"
+end
+</code></pre>
+
+h2. Configuration options
+
+The following configuration options are available for the SshTask.
+
+h3. server (required)
+
+This is the name of the remote machine to connect to. This can be an IP address or other type of connection name that resolves to the computer in question. 
+
+h3. username (required)
+
+This is the user to log in as, on the remote machine. The command specified will be executed as this user.
+
+h3. password (required)
+
+This is the password used to log in as the user, on the remote machine.
+
+h3. command (required)
+
+This is the command that you wish to execute on the remote machine. For example, if you wish to run a specific executable with parameters on the remote machine, you may set up a command such as this:
+
+<pre><code>ssh.command = "./some_software/dosomething.exe --options values"</code></pre>
+
+h3. Logging
+
+The SshTask uses the built in [[logging options|logging options]] to return the output of the remote command. 
+
+h3. YAML configuration
+
+The SshTask supports configuration via an external YAML file, including auto-configuration with a "ssh.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
