@@ -1,0 +1,22 @@
+The NCoverConsoleTask allows you to run code coverage analysis through NCover 3's NCover Console app. 
+
+h2. How to use the NCoverConsoleTask
+
+Here is an example of how to use the NCoverConsoleTask to run code coverage analysis. 
+
+<pre><code>	desc "Run a sample NCover Console code coverage"
+	Rake::NCoverConsoleTask.new(:ncoverconsole) do |ncc|
+		ncc.path_to_exe = "lib/spec/support/Tools/NCover-v3.2/NCover.Console.exe"
+		ncc.coverage :xml, "lib/spec/support/CodeCoverage/test-coverage.xml"
+		
+		nunit = NUnitTestRunner.new("lib/spec/support/Tools/NUnit-v2.5/nunit-console.exe")
+		nunit.assemblies << "lib/spec/support/CodeCoverage/assemblies/TestSolution.Tests.dll"
+		nunit.options << '/noshadow'
+		
+		ncc.testrunner = nunit
+	end
+</code></pre>
+
+h2. Test Runners for NCoverConsole
+
+NCover does not run the coverage directly, but analyzes code that is being executed through a test runner. With that in mind
