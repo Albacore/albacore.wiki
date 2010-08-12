@@ -99,9 +99,9 @@ a.third.template:
   connection_string: i'm overriding the connection string for this template, only!
 </code></pre>
 
-h2. Targeting specific environments
+h2. An example of targeting specific environments
 
-Here is an example of how to use the ExpandTemplatesTask to target specific environments, using a single task
+Here is an example of how to use the ExpandTemplatesTask to target specific environments, using a single ExpandTemplatesTask in your rakefile
 
 <pre><code>desc "Expand the web.config template for the correct environment"
 Albacore::ExpandTemplatesTask.new(:templates) do |tmp|
@@ -114,3 +114,17 @@ end
 Notice the use of the 'ENV' environment variables. This allows you to specify the environment that you want to target, at runtime, via a command line parameter. You would call this rake task like this:
 
 <code>rake env=dev</code> or <code>rake env=prod</code> depending on the environment that you want to target.
+
+You would then need an {environment}.template.data file in the templates/data folder, for each environment that you want to target. The contents of these files should contain the same setting names, but different settings values, depending on the target in question.
+
+h4. dev.template.data
+
+<pre><code>web.config.template: 
+  connection_string: server='dev' database='my database'
+</code></pre>
+
+h4. prod.template.data
+
+<pre><code>web.config.template: 
+  connection_string: server='my production server' database='my database'
+</code></pre>
