@@ -108,6 +108,34 @@ will generate this attribute in the output file
 
 <pre><code>[assembly: BooleanAttribute(true)]</code></pre>
 
+h3. Namespaces / using statements
+
+h4. default namespaces / using statements
+
+By default, the following namespace / using statements are included:
+
+<pre><code>using System.Reflection;
+using System.Runtime.InteropServices;
+</code></pre>
+
+If you need additional namespace / using statements, you can supply them through the custom '.namespaces' setting.
+
+h4. custom namespace/using statements
+
+It wouldn't be very useful to specify a custom assembly attribute without being able to specify a custom namespace or other using statement, now would it?
+
+You can specify as many namespaces as you need, using an array
+
+<pre><code>asm.namespaces ['MyCompany.SomeNamespace', 'Another.Namespace.Here']</code></pre>
+
+or by appending the array
+
+<pre><code>asm.namespaces << 'MyCompany.SomeNamespace'
+asm.namespaces << 'Another.Namespace.Here'
+</code></pre>
+
+Both of these will turn the supplied namespaces into 'using' statements at the top of the output file.
+
 h3. Supported .NET Languages
 
 Currently, the  AssemblyInfoTask only supports generating assembly info files for C#. I have no need for VB or other .NET languages right now. so I have not built any other language support. If there is sufficient interest in other language support, though, I will work with the interested parties to create a language setting and generator.
