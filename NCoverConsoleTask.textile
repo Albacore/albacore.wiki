@@ -37,7 +37,9 @@ For example, if you wish to output both xml and html, you can do the following
 
 <pre><code>ncc.coverage = {:xml => 'CodeCoverage/coverage.xml', :html => 'CodeCoverage/html/coverage.html'}</code></pre>
 
-Both the xml and html coverage can be pointed to a folder, without a filename, and a default 'coverage.{xml/html}' file will be created.
+If you do not provide an :xml output setting, a 'coverage.xml' file will be produced in the current folder.
+
+If you do not provide an :html output setting, no html output report will be generated. If you only specify a folder and do not provide a specific file name for the html report, a 'fullcoveragereport.html' file will be generated.
 
 h3. working_directory (optional)
 
