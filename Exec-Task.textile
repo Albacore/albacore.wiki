@@ -8,7 +8,7 @@ h2. How to use the ExecTask
 Desc Get the list of options of nunit console
 exec do |cmd|
 	cmd.path_to_command = "tools/nunit-console-x86.exe"
-	cmd.parameters << ["--help"]
+	cmd.parameters "--help"
 end
 </code></pre>
 
