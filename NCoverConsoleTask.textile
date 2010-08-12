@@ -113,3 +113,7 @@ The valid options are for coverage types are:
 
 
 For more information on how this works, see the NCover "Coverage Metric":http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#ct documentation.
+
+h3. YAML configuration
+
+The NCoverConsoleTask supports configuration via an external YAML file, including auto-configurateion with a "ncoverconsole.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
