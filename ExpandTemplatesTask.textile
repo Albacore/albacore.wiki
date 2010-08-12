@@ -73,18 +73,31 @@ h4. Template specific values
 
 To specify values that are only applied to specifc, named templates, provide the template name as a parent level value in the yml file. You can have as many template specific values for as many templates as you need, in a single data file. This allows you to have the same setting name in multiple templates, and provide different data for each template.
 
-<pre><code>
-web.config.template:
+<pre><code>web.config.template:
   some_setting: i'm a specific setting!!!
   connection_string: the specific connection string
 
 some.other.template:
   some_setting: this is another template with a different setting
-  connection_string
+  connection_string: another connection string goes here
 </code></pre>
 
 h3. Global and Template specific data
 
+You can combine global values and template specific values in the same data file. This allows you to have a common set of values for common configuration items, and override those values for specific templates when you need to.
+
+<pre><code>connection_string: server='common sever' database='common database'
+some_setting: this is a global setting, used by default
+
+web.config.template:
+  some_setting: i'm a specific setting!!!
+
+some.other.template:
+  some_setting: this is another template with a different setting
+
+a.third.template:
+  connection_string: i'm overriding the connection string for this template, only!
+</code></pre>
 
 h2. Targeting specific environments
 
