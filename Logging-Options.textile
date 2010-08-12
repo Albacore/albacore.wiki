@@ -1,6 +1,6 @@
 h2. Generic Logging Options For All Albacore Tasks
 
-There are a few settings that you can use for logging, from every Albacore rake task. These settings apply to the specific task instance only, at this point. So if you want to configure logging on multiple instances of a MSBuildTask, you have to configure it on each task.
+There are a few settings that you can use for logging, from every Albacore rake task. These settings apply to the specific task instance only, at this point. So if you want to configure logging on multiple instances of a [[msbuildtask|MSBuildTask]], you have to configure it on each task.
 
 h3. log_level
 
