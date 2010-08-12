@@ -18,13 +18,15 @@ There are times when the tool that is being called needs to be executed from a s
 
 <pre><code>nunit :unittests do |nunit|
   #you can set the working directory using nunit.command_directory
-  #this is a poorly named option... should be .working_directory... will fix that in next release.
+  #this is a poorly named option... should be .working_directory
+  #will fix the option name in the next release.
   nunit.command_directory = "src/tests/bin/release/"
 
   #note: the path_to_command is relative to the working directory
   nunit.path_to_command = "../../../../nunit/nunit-console.exe"
 
-  #note: the path to the assemblies is also relative to the working directory
+  #note: for the NUnit task, the path to the assemblies
+  #is also relative to the working directory
   nunit.assemblies "tests.dll"
 end
 </code></pre>
