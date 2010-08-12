@@ -7,7 +7,7 @@ There are only a few pieces of information needed for the MSpecTask to operate c
 For example
 
 <pre><code>desc "MSpec Test Runner Example"
-mspectask do |mspec|
+mspec do |mspec|
 	mspec.path_to_command = "MSpec/Machine.Specifications.ConsoleRunner.exe"
 	mspec.assemblies << "assemblies/TestSolution.MSpecTests.dll"
 end
