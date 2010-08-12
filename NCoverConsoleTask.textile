@@ -116,4 +116,4 @@ For more information on how this works, see the NCover "Coverage Metric":http://
 
 h3. YAML configuration
 
-The NCoverConsoleTask supports configuration via an external YAML file, including auto-configurateion with a "ncoverconsole.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
+The NCoverConsoleTask supports configuration via an external YAML file, including auto-configuration with a "ncoverconsole.yml" file. For more information, see the [[yamlconfig|YAMLConfig]] page.
