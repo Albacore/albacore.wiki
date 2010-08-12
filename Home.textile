@@ -2,17 +2,9 @@ Welcome to the Albacore project.
 
 Albacore is intended to be a professional quality suite of Rake tasks to help automate the process of building a .NET based system. All tasks are built using a test-first approach through rspec, and all tests are included in the Albacore gem. 
 
-h2. How To Install Albacore:
+h2. How To Install Albacore
 
-h3. Step 1: Setup github as a gem source
-
-<pre><code>  gem source -a http://gems.github.com</code></pre>
-
-(note: you only need to do this once for any given computer that is going to install gems from github.)
-
-h3. Step 2: Install the Albacore gem
-
-<pre><code>  gem install derickbailey-Albacore</code></pre>
+Please see the readme file on the main "Albacore github":http://github.com/derickbailey/Albacore page for instructions on how to install the latest stable version or the latest source code.
 
 h2. How To Use Albacore
 
