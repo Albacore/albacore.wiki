@@ -58,7 +58,7 @@ As an example of a web.config template:
 
 h2. YAML (.yml) file format
 
-You can specify 'glocal' and 'template specific' key value pairs in the yaml file. 
+You can specify 'global' and 'template specific' key value pairs in the yaml file. 
 
 h3. Global values
 
