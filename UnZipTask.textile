@@ -1,0 +1,12 @@
+The UnZipTask allows you to unzip files in an archive
+
+h2. How to use the UnZipTask
+
+The unzip task has a number of properties to find the files to zip and where to save the output. 
+- *zip_file* - this is the filename of the zip
+- *unzip_path* -  Where you want the contents of the zip to be extracted to. In this example, it is the same directory as your build file. 
+
+<pre><code>unzip do |unzip|
+  unzip.unzip_path = File.dirname(__FILE__)
+  unzip.zip_file = "Archive.zip"
+end</pre></code>
