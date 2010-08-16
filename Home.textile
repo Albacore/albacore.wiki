@@ -14,7 +14,7 @@ in your rakefile. This will allow you to use the tasks that Albacore includes.
 
 h2. How To Contribute To Albacore
 
-Read the information on contributing to Albacore [[howtocontribute|here]]
+Read the information on contributing to Albacore [[here|HowToContribute]]
 
 h2. Migrating to Rake/Albacore
 
