@@ -1,0 +1,13 @@
+Connect to a remote PuTTY SSH Server And Execute Commands
+
+h2. How to use the PLink task
+
+<pre><code>plink :unpack do |plink|
+  plink.command = "path/to/plink.exe"
+  plink.host = "mywebserver"
+  plink.port = "1234"
+  plink.user = "username"
+  plink.key = "kefile"
+  plink.remote_commands "cd /webapp/", "unzip website.zip"
+end
+</code></pre>
