@@ -8,7 +8,7 @@ Here is an example of how to use the NCoverConsoleTask to run code coverage anal
 
 <pre><code>desc "Run a sample NCover Console code coverage"
 ncoverconsole :coverage do |ncc|
-  ncc.path_to_command = "Tools/NCover-v3.2/NCover.Console.exe"
+  ncc.command = "Tools/NCover-v3.2/NCover.Console.exe"
   ncc.output :xml => "CodeCoverage/test-coverage.xml"
   ncc.working_directory = "CodeCoverage/WorkingDir"
 		
@@ -22,7 +22,7 @@ end
 
 h2. NCoverConsole configuration and execution options
 
-h3. path_to_command (required)
+h3. command (required)
 
 Set the location of the ncover.console executable. This can be an absolute or relative path, and should include the executable name.
 

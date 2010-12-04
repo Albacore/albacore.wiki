@@ -6,7 +6,7 @@ h2. How to use the NDependTask
 An example of how you would use the NDependTask
 <pre><code>
 ndepend :analyse do |nd|
-    nd.path_to_command = "C:\\tools\\Ndepend-v2.12/NDepend.Console.exe"
+    nd.command = "C:\\tools\\Ndepend-v2.12/NDepend.Console.exe"
     nd.project_file = "src/MyProject/Ndependproject.xml"
     nd.parameters << "/Silent"
 end
@@ -14,7 +14,7 @@ end
 
 h2. NDependTask configuration and execution options
 
-h3. path_to_command (required)
+h3. command (required)
 
 Set the location to the NDepend.Console.exe. This can be an absolute or relative path.
 

@@ -16,7 +16,7 @@ h3. Initializer Parameter: task name (optional)
 
 The default rake task name is "msbuild". You can specify any name you wish, as the rake task name.
 
-h3. path_to_command (optional)
+h3. command (optional)
 
 You can specify the location of the MSBuild.exe that you wish to use. If you do not provide a location, then the task will default to using the MSBuild.exe that is included in the .net 3.5 framework.
 

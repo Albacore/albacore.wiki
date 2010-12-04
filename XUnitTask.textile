@@ -8,16 +8,16 @@ For example
 
 <pre><code>desc "XUnit Test Runner Example"
 xunit do |xunit|
-	xunit.path_to_command = "XUnit/xunit.console.exe"
+	xunit.command = "XUnit/xunit.console.exe"
 	xunit.assembly = "assemblies/TestSolution.XUnitTests.dll"
 end
 </code></pre>
 
 h2. Configuration options
 
-h3. path_to_command (required)
+h3. command (required)
 
-You must provide the location of the xunit console executable either through the constructor or via the .path_to_command setting.
+You must provide the location of the xunit console executable either through the constructor or via the .command setting.
 
 h3. assembly (required)
 

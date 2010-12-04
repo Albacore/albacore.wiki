@@ -33,7 +33,7 @@ end
 The contents of the yml file should be name: value pairs that represent the sqlcmd settings and values for those settings. For example, in the above example, the server, database, username and password can all be specified through this yml file:
 
 sqlcmd.yml
-<pre><code>path_to_command: sqlcmd.exe
+<pre><code>command: sqlcmd.exe
 server: some_server_name
 database: some_database
 username: some_user

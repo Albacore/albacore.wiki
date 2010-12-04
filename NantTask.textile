@@ -7,7 +7,7 @@ Here is an example of how to use the NAntTask
 <pre><code>
 desc "Run a sample build using the NAntTask"
 nant :full_build do |nant|
-  nant.path_to_command = "bin/tools/nant/nant.exe"
+  nant.command = "bin/tools/nant/nant.exe"
   nant.build_file = "src/TestSolution/TestSolution.build"
   nant.properties :debug => true, "build.mode" => :fast
   nant.targets :Clean, :Build, :Specs
@@ -19,7 +19,7 @@ h3. Initializer Parameter: task name (required)
 
 You must specify any name you wish to identify this rake task.
 
-h3. path_to_command (required)
+h3. command (required)
 
 You must specify the location of the nant.exe that you wish to use.
 

@@ -8,7 +8,7 @@ Here is an example of how to use the NCoverReportTask to run a full coverage rep
 
 <pre><code>desc "Run a sample NCover Report to check code coverage"
 ncoverreport :coveragereport => :ncoverconsole do |ncr|
-  ncr.path_to_command = "Tools/NCover-v3.3/NCover.Reporting.exe"
+  ncr.command = "Tools/NCover-v3.3/NCover.Reporting.exe"
   ncr.coverage_files "coverage.xml"
 		
   fullcoveragereport = NCover::FullCoverageReport.new
@@ -29,11 +29,11 @@ h2. Configuration Options
 
 The following configuration options can be used to change the report that is produced, and the code coverage metrics that are checked.
 
-h3. path_to_command (required)
+h3. command (required)
 
 This is the location of the NCover.Reporting.exe file that will be executed. If you don't provide this, the task will fail with an error message:
 
-<pre><code>NCoverReport.path_to_command cannot be nil.</code></pre>
+<pre><code>NCoverReport.command cannot be nil.</code></pre>
 
 h3. coverage_files (required)
 
