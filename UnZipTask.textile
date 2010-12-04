@@ -7,6 +7,6 @@ The unzip task has a number of properties to find the files to zip and where to 
 - *unzip_path* -  Where you want the contents of the zip to be extracted to. In this example, it is the same directory as your build file. 
 
 <pre><code>unzip do |unzip|
-  unzip.unzip_path = File.dirname(__FILE__)
-  unzip.zip_file = "Archive.zip"
+  unzip.destination = File.dirname(__FILE__)
+  unzip.file = "Archive.zip"
 end</pre></code>
