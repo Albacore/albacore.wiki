@@ -1,0 +1,7 @@
+Configure Albacore and tasks in a centralized location, ensuring you do not have to repeat configuration for individual tasks.
+
+h2. Setting Configuration Options
+
+<pre><code>Albacore.configure do |config|
+end
+</code><pre>
