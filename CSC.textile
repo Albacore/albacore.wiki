@@ -1,0 +1,38 @@
+The CSC task allows you to run the C# Compiler (csc.exe) directly, to compile your code and build your projects.
+
+h2. How to use the CSC task
+
+You can specify an array of files to build - your .cs files - what level of debug information to produce, define compiler constants, and more:
+
+<pre><code>csc :build do |csc|
+  csc.compile "file1", "file2", ... "fileN"
+  csc.ouput = "myproject.dll"
+  csc.target :library
+  csc.debug = true # true, false, :full, :pdbonly
+  csc.define :whatever, :something, :etc
+  csc.doc = "path/to/docfile.xml"
+  csc.optimize = true # true or false
+end
+</code></pre>
+
+The resources can also be specified with Rake's built in FileList, making it easy to use patterns to include or exclude specific files.
+
+<pre></code>csc :build_app do |csc|
+  # exclude the test folder, which contains unit test code
+  csc.resources FileList["**/*.cs"].exclude "test/"
+  csc.output = "myproject.dll"
+
+  # other options, here
+end
+
+csc :build_tests do |csc|
+  csc.resources FileList["test/**/*.cs"]
+  csc.references "myproject.dll"
+  # reference the project we already built, so our tests will find the classes they are testing
+  # other options here
+end
+</code></pre>
+
+h2. Available options
+
+
