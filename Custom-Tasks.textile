@@ -91,7 +91,7 @@ h3. Custom Task Names
 
 There are times when you want to name a task's class one thing, but you want to have the task method (the method that you call in your rakefile) named something else. An example of this in albacore is the "nunit" task. The class that runs and defines this task is actually called NunitTestRunner. To avoid having tasks with long, ugly names like that, you can specify one (or more) task method names in your class by specifying a "TaskName" constant prior to the "include Albacore::Task" line in your class. Here’s how the NunitTestRunner class is defined:
 
-<pre></code>class NUnitTestRunner
+<pre><code>class NUnitTestRunner
   TaskName = :nunit
   include Albacore::Task
   # ...
