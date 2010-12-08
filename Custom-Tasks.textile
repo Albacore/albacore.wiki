@@ -62,7 +62,7 @@ To see this example in action, take a look at the ["vimbacore project on github"
 
 h3. Command-line Tools
 
-Albacore makes it easy to provide the needed code to call a command-line too, as well. In addition to the Albacore::Task module, include the Albacore::RunCommand module in your class. This module gives you the <code>.command</code> and <code>.parameters</code> attributes, as well as the <code>runcommand</code> method.
+Albacore makes it easy to provide the needed code to call a command-line as well. In addition to the Albacore::Task module, include the Albacore::RunCommand module in your class. This module gives you the <code>.command</code> and <code>.parameters</code> attributes, as well as the <code>runcommand</code> method.
 
 The <code>.runcommand</code> method takes a few parameters:
 
