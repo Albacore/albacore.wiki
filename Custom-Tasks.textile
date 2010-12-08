@@ -66,17 +66,26 @@ Albacore makes it easy to provide the needed code to call a command-line too, as
 
 The <code>.runcommand</code> method takes a few parameters:
 
-For example, if you wanted to create a task that executed a tool called "foo.exe" with a ".file" parameter, you could create a task like this:
+* A string for the name of the tool being executed (not the .exe or other file name, but the tool's name. For example "C-Sharp Compiler" or "My Unit Test Tool").
+* A string for all of the parameters to pass to the command-line tool. For example: "/file=myfile.xml /output=myfile.html"
 
-<pre><code>class FooTask
+You do not need to provide the path to the executable or command-line tool itself because this is captured in the <code>.command</code> attribute.
+
+As an example, if you wanted to create a task that executed a tool called "foo.exe" with a ".file" parameter, you could create a task like this:
+
+<pre><code>class Foo
   include Albacore::Task
   include Albacore::RunCommand
 
   attr_accessor :file
 
-  
-
+  def execute
+    run_command "Foo Bar Tool", "/file=#{file}"
+  end
+end
 </code></pre> 
+
+You can then run this task from your rakefile as any other task.
 
 h3. Custom Task Names
 
