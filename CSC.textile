@@ -98,7 +98,7 @@ Set the level of debug output.
 
 h3. define
 
-Devine compiler constants.
+Define compiler constants.
 
 h3. doc
 
