@@ -58,6 +58,8 @@ The inclusion of "Albacore::Task" on line 4 will automatically create an "expand
 end
 </code></pre>
 
+To see this example in action, take a look at the ["vimbacore project on github":http://github.com/derickbailey/vimbacore]. It is my playground where I test out a lot of the new features and functionality of albacore, and I've included this (and a config example) in that project.
+
 h3. Using your custom task
 
 To use your custom task you must either include the task's class directly in your rakefile or define it in a separate file and "require" it like so:
@@ -68,8 +70,6 @@ If you have several individual files to include you can do something like this:
 
 <pre><code>FileList["./albacore/**/*.rb"].each { |f| require f }</code></pre>
  
-To see the above ExpandTemplate example in action, take a look at the ["vimbacore project on github":http://github.com/derickbailey/vimbacore]. It is my playground where I test out a lot of the new features and functionality of albacore, and I've included this (and a config example) in that project.
-
 
 h3. Command-line Tools
 
