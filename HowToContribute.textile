@@ -24,11 +24,7 @@ h3. Dependencies
 
 If you wish to write / run any of the suite of specs for Albacore, you will need several dependencies installed. If you have installed Albacore via the gem, you will have most of the dependencies you need, but not all of them. If you have only forked / cloned Albacore, you may not have any of the required dependencies.
 
-To install the Albacore dependencies for runtime and development effort, run the following ruby command from the root of your Albacore clone:
-
-<pre><code>ruby install_dependencies.rb</code></pre>
-
-This will install all required dependencies.
+To install the Albacore dependencies for runtime and development effort, follow the instructions on the "Readme of the repository":https://github.com/derickbailey/Albacore for manually building the gem. This will instruct you on how to use Bundler to install all required dependencies for development and building the gem.
 
 h3. Running The RSpec Tests
 
