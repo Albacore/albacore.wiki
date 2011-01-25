@@ -1,8 +1,10 @@
-When integrating your Rake / Albacore build scripts with TeamCity, pathing can become an obstacle quite easily. 
+Integrating your Rake / Albacore build scripts with automated build servers is a necessary part of most projects that use these tools. However, path issues can become an obstacle, causing files to not be found and failing builds.
 
 ## Rakefiles And Relative Paths
 
-When executing a rakefile directly from the command line, a developer is typically sitting in the same folder as the rakefile. Additionally, relative paths that are used in the rakefile are typically based on this idea. For example, projects often have a "src" folder to contain the source code and solution for an .NET solution. When calling MSBuild from the rakefile, with relative paths, it's easy to write code like this:
+When executing a rakefile directly from the command line, a developer is typically sitting in the same folder as the rakefile. Additionally, relative paths that are often used in the rakefile, based on this idea that the rakefile will be executed from the folder that contains it. 
+
+For example, projects often have a "src" folder to contain the source code and solution for an .NET solution. When calling MSBuild from the rakefile, with relative paths, it's easy to write code like this:
 
 <pre><code>msbuild :build do |msb|
   msb.solution = "src/Take.Over.TheWorld.sln"
