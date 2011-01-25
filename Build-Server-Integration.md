@@ -25,9 +25,10 @@ When a rakefile is called in this manner, the process working directory is not t
 ## Fixing Relative Paths
 
 The solution to this problem is to use three things:
- * the <code>__FILE__</code> macro
- * the <code>File.dirname</code> method
- * and the <code>File.expand_path</code> method
+
+* the <code>__FILE__</code> macro
+* the <code>File.dirname</code> method
+* and the <code>File.expand_path</code> method
 
 The <code>__File__</code> macro tells you the name of the file that contains the code currently being evaluated. This is always the file that contains the <code>__File__</code> macro call. For example, if you have a file named <code>foo.rb</code>, then the <code__File__</code> macro will return "foo.rb".
 
