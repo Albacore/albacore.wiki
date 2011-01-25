@@ -2,7 +2,7 @@ Integrating your Rake / Albacore build scripts with automated build servers is a
 
 ## Rakefiles And Relative Paths
 
-When executing a rakefile directly from the command line, a developer is typically sitting in the same folder as the rakefile. Additionally, relative paths that are often used in the rakefile, based on this idea that the rakefile will be executed from the folder that contains it. 
+When executing a rakefile directly from the command line, a developer is typically sitting in the same folder as the rakefile. Additionally, relative paths are often used in the rakefile, based on the idea that the rakefile will be executed from the folder that contains it. 
 
 For example, projects often have a "src" folder to contain the source code and solution for an .NET solution. When calling MSBuild from the rakefile, with relative paths, it's easy to write code like this:
 
@@ -16,7 +16,7 @@ This works great when you run rake from the same folder that the rakefile is in.
 
 ## Build Servers And Relative Paths
 
-Build servers, such as TeamCity and Hudson, do not execute your rakefile from the folder that houses the file. They use another folder, such as the project root in Hudson, as the working directory and execute the rakefile using a relative path from there. This is the equivalent of calling this from the command line:
+Build servers, such as TeamCity and Hudson, do not execute your rakefile from the folder that houses the file. They use another folder, such as the project root in Hudson, as the process working directory and execute the rakefile using a relative path from there. This is the equivalent of calling this from the command line:
 
 <code></pre>rake -f my\project\folder\rakefile.rb</pre></code>
 
