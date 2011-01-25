@@ -26,7 +26,7 @@ When a rakefile is called in this manner, the process working directory is not t
 
 The solution to this problem is to use three things:
 
-* the <code><pre>__FILE__</pre></code> macro
+* the <code>__FILE__</code> macro
 * the <code>File.dirname</code> method
 * and the <code>File.expand_path</code> method
 
