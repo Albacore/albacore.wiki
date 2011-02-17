@@ -16,9 +16,9 @@ h3. AutoCRLF
 
 Before you begin working with Albacore, be sure to set your "AutoCRLF":http://help.github.com/dealing-with-lineendings/ option correctly.
 
-h3. Rebasing / Merging from Master
+h3. Rebasing / Merging from Derick Bailey's Dev Branch
 
-Before you send in a Pull Request, be sure you have rebased or merged your working branch with alll changes that are in the Master branch of the "master repository":http://github.com/derickbailey/Albacore . If you don't property rebase / merge from the master repository, your pull request may be ignored or rejected.
+Before you send in a Pull Request, be sure you have rebased or merged your working branch with alll changes that are in the Dev branch of the "canonical repository":http://github.com/derickbailey/Albacore . If you don't property rebase / merge from the master repository, your pull request may cause a lot of conflicts and might be ignored or rejected.
 
 h3. Dependencies
 
@@ -30,6 +30,6 @@ h3. Running The RSpec Tests
 
 If you wish to run the rspec test suite, you can get a list of the available specs by running <code>rake -T</code> in the root of your Albacore clone. The <code>specs:all</code> task will run every spec. Others will run only the stated specs.
 
-h4. Note on NCover SPecs
+h4. Note on NCover and NDepend Specs
 
-You must have a valid NCover 3.x license installed on your system, to run the NCover* specs. If you do not have a license installed, you will receive an error while attempting to run these specs.
+You must have a valid NCover and NDepend license installed on your system, to run the those specs. If you do not have a license installed, you will receive an error while attempting to run these specs. If you don't have licenses for these, are not working on these tasks, and don't want to pay for the licenses, you can safely ignore these failing specs. They will be run, along with all other tests, when any pull request is made, ensuring no functionality has been broken. 
