@@ -10,6 +10,7 @@ For example:
   config.nunit.command = "tools/nunit/nunit-console.exe"
   config.msbuild.targets = [:clean, :build]
 end
+</code></pre>
 
 This will set the <code>.command</code> attribute of every nunit task that you create. 
 
