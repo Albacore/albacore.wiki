@@ -1,0 +1,71 @@
+Create a Nuspec xml file that conforms to the Nuspec declaration requirement.  Details around required fields and documentation around how the fields are used can be found at the [[Codeplex Site|http://nuget.codeplex.com/wikipage?title=Nuspec%20Format]]. 
+
+## How to use the Nuspec task
+
+Here is an example of how to use the Nuspec task
+
+```ruby
+desc "create the nuget package"
+nuspec do |nuspec|
+   nuspec.id="fluentworkflow"
+   nuspec.version = full_version
+   nuspec.authors = "Steve Hebert"
+   nuspec.description = "FluentWorkflow is a workflow/saga dsl and runtime component"
+   nuspec.language = "en-US"
+   nuspec.licenseUrl = "http://fluentworkflow.codeplex.com/license"
+   nuspec.projectUrl = "http://fluentworkflow.codeplex.com"
+   nuspec.dependency "Autofac", "2.4.3.700"
+   nuspec.working_directory = "Build/Deploy"
+   nuspec.output_file = "fluentworkflow.nuspec"
+end
+```
+
+##Required Properties
+**id **
+This is the unique identifier associated with the package.  If you are building a nuget package for public deployment, this is the one you register with the nuget site.
+
+**version **
+This is the version of the package in a format like 1.2.3.  See the [[http://nuget.codeplex.com]] for more discussion about the mechanics of the version number declaration.
+
+**authors**
+A comma seperated list of the authors of the package code.
+
+**description**
+A description of the package.
+
+##Optional Properties
+**title**
+A human friendly title of the package.
+
+**owners**
+A comma seperated list of the package creators.
+
+**summary**
+A summary of the package.
+
+**language**
+A locale ID for the package, such as en-us
+
+**projectUrl**
+A URL for the home page of the package.
+
+**iconUrl**
+A URL for the image to use as the icon for the package.  
+
+**licenseUrl**
+A link to the license that the package is under.
+
+**requireLicenseAcceptance**
+A boolean value that specifies wther the client needs to ensure that the package license is accepted before the package is installed.
+
+**tags**
+A space delimeted list of tags and keywords that describe the package.
+
+##Specifying Files to Include in the Package (optional - you can alternately rely on nuget convention)
+
+tbd
+
+##Specifying Dependencies (optional)
+
+tbd
+
