@@ -7,13 +7,14 @@ Here is an example of how to use the Nuspec task
 ```ruby
 desc "create the nuget package"
 nuspec do |nuspec|
-   nuspec.id="fluentworkflow"
-   nuspec.version = full_version
-   nuspec.authors = "Steve Hebert"
-   nuspec.description = "FluentWorkflow is a workflow/saga dsl and runtime component"
+   nuspec.id="myprojectid"
+   nuspec.version = "1.2.3"
+   nuspec.authors = "Jon Jones"
+   nuspec.description = "my-project is a collection of utilties"
+   nuspec.title = "my-project"
    nuspec.language = "en-US"
-   nuspec.licenseUrl = "http://fluentworkflow.codeplex.com/license"
-   nuspec.projectUrl = "http://fluentworkflow.codeplex.com"
+   nuspec.licenseUrl = "http://me.com/license"
+   nuspec.projectUrl = "http://me.com"
    nuspec.dependency "Autofac", "2.4.3.700"
    nuspec.working_directory = "Build/Deploy"
    nuspec.output_file = "fluentworkflow.nuspec"
