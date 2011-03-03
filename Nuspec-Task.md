@@ -63,9 +63,13 @@ A space delimeted list of tags and keywords that describe the package.
 
 ##Specifying Files to Include in the Package (optional - you can alternately rely on nuget convention)
 
-tbd
+**file src target**
+The file method adds a file or file(s) to be included in the package.  
+* src declares the file name specification that can include wildcards according to rules called out in the [[nuget specification|http://nuget.codeplex.com/wikipage?title=Nuspec%20Format]].  
+* target declares the destination folder under the package contents where this is to be installed.  
 
 ##Specifying Dependencies (optional)
 
-tbd
+**dependency id, version**
+This method requires an id and version to be passed in.  The id declares the package that this software is dependent upon.  The version declares the version number required.  Check the nuget documentation on how to [[declare version ranges using interval notation|http://nuget.codeplex.com/wikipage?title=Version%20Range%20Specification]].
 
