@@ -8,6 +8,16 @@ To create your own task, you need to do a few things in a standard ruby class:
 * a no-args initializer. all albacore task classes need to have an initializer that can be run with no parameters. you can allow optional parameters if you want.
 * an execute method. all albacore task classes need to have an execute method - again, with no parameters - so that the task can call .execute on your class
 
+<pre><code>class MySuperAwesomeTask
+  include Albacore::Task
+  def execute
+    # step 1: set up the task like this
+    # step 2: ???
+    # step 3: profit!
+  end
+end
+</code></pre>
+
 For example, to create a replacement for the now-deleted ExpandTemplates task, using ERB as the template system, the following code can be used:
 
 <pre><code>require 'erb'
