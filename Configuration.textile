@@ -27,6 +27,6 @@ end
 
 h2. Overriding Configuration For Specific Instances
 
-If you need to override the value specified for a specific instance of a task, you can still provie the value for that task. Just set the attribute in the task instance as you normally would.
+If you need to override the value specified for a specific instance of a task, you can still provide the value for that task. Just set the attribute in the task instance as you normally would.
 
 </code></pre>
