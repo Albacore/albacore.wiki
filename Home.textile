@@ -12,6 +12,8 @@ After installing Albacore, you only need to
 <pre><code>require 'albacore'</code></pre>
 in your rakefile. This will allow you to use the tasks that Albacore includes.
 
+You may now want to check the [[Getting Started|Getting-Started]] section.
+
 h2. How To Contribute To Albacore
 
 Read the information on contributing to Albacore [[here|HowToContribute]]
