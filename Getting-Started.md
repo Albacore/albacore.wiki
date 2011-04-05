@@ -35,6 +35,7 @@ I'll base this on NChurn, a free and open source project of mine, so i don't nee
 Lets start.
 
 ### Building Your Solution
+Since we discussed rake and its `Rakefile`, lets make sure your configuration answers to that form. You should have a `Rakefile` in your project root (from where you'd want to run `rake`). Its content should include `require 'albacore'`.
 
 	desc "Build"
 	msbuild :build do |msb|
