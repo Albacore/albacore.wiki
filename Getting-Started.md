@@ -1,6 +1,5 @@
-
 # Getting Started
-Albacore is a build system that is based on Ruby's `Rake`. Within it, you can use several different build 'tasks' that help you forge the build of your choice. To understand what kind of tasks and options you can use, you can take a look at the [[_pages]], or follow this quick guide.
+Albacore is a build system that is based on Ruby's `Rake`. Within it, you can use several different build 'tasks' that help you forge the build of your choice. To understand what kind of tasks and options you can use, you can take a look at the [[task pages|_pages]], or follow this quick guide.
 
 
 ## Rake Essentials
@@ -161,7 +160,7 @@ I think this one is so well constructed that by now, it reads naturally. A note 
 variable `__FILE__` and extracts a directory name with `File.dirname`. You may use this pattern a lot so it's good to know.
 
 ## Summing Up
-I could go on, but i think for now i'll stop and encourage you to look at the tasks in [[_pages]]. There are tasks in the dozens developed from real requirements,
+I could go on, but i think for now i'll stop and encourage you to look at [[the tasks|_pages]]. There are tasks in the dozens developed from real requirements,
 so you're in good hands.
 
 Thanks for following!.
