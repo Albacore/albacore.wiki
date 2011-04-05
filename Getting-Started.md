@@ -42,7 +42,7 @@ You'd be amazed at how simple it is to create your build, to your own favorite c
 
 The good (excellent) news are that setting your build will now take a few minutes, it will be maintainable and readable.
 
-I'll base this on NChurn, a free and open source project of mine, so i don't need either invent silly names or blur out real project names.
+These examples are based on [[https://github.com/jondot/nchurn NChurn]], a free and open source project run by Dotan Nahum. Feel free to look at that project - and many others on GitHub - for examples of albacore usage.
 
 Lets start.
 
