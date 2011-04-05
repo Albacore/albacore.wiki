@@ -6,7 +6,7 @@ Albacore is a build system that is based on Ruby's `Rake`. Within it, you can us
 Rake's goal is to provide a task infrastructure and a ruby based DSL; it is smart enough to resolve dependencies, run several tasks and more.
 
 ### Rake Files
-Rake uses an important convention. All of its task will reside at your project root in a file called `Rakefile`. Note that you can vary the same to be `rakefile`, `RakeFile`, `rakefile.rb`, etc. You can use any file name you wish and run rake with optional command line parameters to execute that file. However, the convention of `rakefile` and it's variants make it easy to spot the file that contains the build steps.
+By convention, the build tasks for your project will reside at your project root in a file called `Rakefile`. Rake will automatically find your file based on this naming convention, when run. (Note that you can vary the name to be `rakefile`, `RakeFile`, `rakefile.rb`, etc.) You can use any file name you wish and run rake with optional command line parameters to execute that file. However, the convention of `rakefile` and it's variants make it easy to spot the file that contains the build steps.
 
 ### Rake Tasks
 A rakefile is a collection of tasks - work to be performed. A rakefile is also a valid ruby ruby, meaning you can any executable ruby code that you wish to use with your tasks, in this file. This allows you a lot of freedom and flexibility in creating your build scripts, compared to tools that use XML to define tasks, for example.
