@@ -4,7 +4,7 @@ Albacore is a build system that is based on Ruby's `Rake`. Within it, you can us
 
 ## Rake Essentials
 Rake's goal is to provide a task infrastructure and a ruby based DSL; it is smart enough to resolve dependencies, run several tasks and more.
-Rake uses an important convention. All of its task will reside at your project root in a file called `Rakefile`. (Note that you can vary the same to be 'rakefile', 'RakeFile', 'rakefile.rb', etc)
+Rake uses an important convention. All of its task will reside at your project root in a file called `Rakefile`. (Note that you can vary the same to be `rakefile`, `RakeFile`, `rakefile.rb`, etc)
 
 ### Rake Tasks
 Here you can see a task `default` that _depends on_ task `test`. Depends on, means `test` will be performed as a prerequisite to `default`.
