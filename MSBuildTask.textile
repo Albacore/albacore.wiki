@@ -66,6 +66,16 @@ Sets the msbuild "/verbosity" parameter to the specified value.
 
 This option is separate from the logging options below, as it pertains to the msbuild parameter directly. The logging options below refer to the msbuild task object model.
 
+h3. loggermodule (optional)
+
+Sets the msbuild "/logger" parameter to the specified value.
+
+<pre><code>msb.loggermodule = JetBrains.BuildServer.MSBuildLoggers.MSBuildLogger,C:\TeamCity\buildAgent\plugins\dotnetPlugin\bin\JetBrains.BuildServer.MSBuildLoggers.dll</code></pre>
+
+This setting is optional and allows for a logging module to be specified for MSBuild to use, such as the JetBrains TeamCity logger.
+
+This option is separate from the logging options below, as it pertains to the msbuild parameter directly. The logging options below refer to the msbuild task object model.
+
 h3. Logging
 
 The MSBuildTask uses the built in [[logging options|logging options]] to provide some potentially useful information at run-time. By default, no additional information is logged, other than what MSBuild produces.
