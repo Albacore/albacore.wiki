@@ -4,7 +4,13 @@ Albacore is intended to be a professional quality suite of Rake tasks to help au
 
 h2. How To Install Albacore
 
-Please see the readme file on the main "Albacore github":http://github.com/derickbailey/Albacore page for instructions on how to install the latest stable version or the latest source code.
+If you would like to install the current, stable release of albacore, you can do so easily through the standard RubyGems.org server. Follow these simple instructions and you will be good to go.
+
+<pre><code>gem install rake
+gem install albacore
+</code></pre>
+
+That's it! You're now equiped with everything you need to get up and running with albacore!
 
 h2. How To Use Albacore
 
