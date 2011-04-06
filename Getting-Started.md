@@ -9,7 +9,7 @@ Rake's goal is to provide a task infrastructure and a ruby based DSL; it is smar
 By convention, the build tasks for your project will reside at your project root in a file called `Rakefile`. Rake will automatically find your file based on this naming convention, when run. (Note that you can vary the name to be `rakefile`, `RakeFile`, `rakefile.rb`, etc.) You can use any file name you wish and run rake with optional command line parameters to execute that file. However, the convention of `rakefile` and it's variants make it easy to spot the file that contains the build steps.
 
 ### Rake Tasks
-A rakefile is a collection of tasks - work to be performed. A rakefile is also a valid ruby ruby, meaning you can any executable ruby code that you wish to use with your tasks, in this file. This allows you a lot of freedom and flexibility in creating your build scripts, compared to tools that use XML to define tasks, for example.
+A rakefile is a collection of tasks - work to be performed. A rakefile is also a valid ruby script, meaning you can write any executable ruby code that you wish to use with your tasks, in this file. This allows you a lot of freedom and flexibility in creating your build scripts, compared to tools that use XML to define tasks, for example.
 
 Here you can see a task `default` that _depends on_ task `test`. Depends on, means `test` will be performed as a prerequisite to `default`.
     task :default => :test
@@ -77,7 +77,7 @@ Knowing this, lets use the `assemblyinfo` task.
 	  asm.output_file = "AssemblyInfo.cs"
 	end
 	
-Here i'm using `bumper_version`. This is a variable that comes from a ruby gem that would maintain your
+Here I'm using `bumper_version`. This is a variable that comes from a ruby gem that would maintain your
 version in a typical `VERSION` file and make it available to your Rake script.
 Use what ever logic you see fit, just make sure `asm.version` and `asm.file_version` get a string indicating
 a version, such as `1.0.0.0`.
@@ -98,7 +98,7 @@ Notice the `=> :assemblyinfo` I've added. Thats it, run `rake :build` and see it
 ### Testing
 
 Next thing to do would be to run your tests. I guess this may sum up the core things people look
-for in a build (but i'll go even further in a bit!).
+for in a build (but I'll go even further in a bit!).
 
 desc "Test"
 nunit :test => :build do |nunit|
@@ -111,12 +111,12 @@ end
 Two things you need to do here, is update the path to your `nunit-console.exe`, and your test 
 assembly (where actual unit tests reside).  
 
-Notice that i'm already including a dependency `:test => :build`, because again, i want to test
-something i've just built.
+Notice that I'm already including a dependency `:test => :build`, because again, I want to test
+something I've just built.
 
 ### Coverage
 
-You're probably thinking this one is tricky. Its not, behold:
+You're probably thinking this one is tricky. It's not, behold:
 
 	desc "Run a sample NCover Console code coverage"
 	ncoverconsole :coverage do |ncc|
@@ -134,10 +134,10 @@ You're probably thinking this one is tricky. Its not, behold:
 	end
 
 Again, modify `ncc.command` to your `NCover.Console.exe` instance, your coverage assemblies in
-`ncc.cover_assemblies` like above. The nunit part should be configured in the same fasion as your
+`ncc.cover_assemblies` like above. The nunit part should be configured in the same fashion as your
 unit tests.
 
-In here i'm using the free version of NCover (1.58b if not mistaken). Flawless.
+In here I'm using the free version of NCover (1.58b if not mistaken). Flawless.
 
 
 ## Lets push further
@@ -148,7 +148,7 @@ If you want to continue, we can push even more.
 
 ### IL Merge
 A common thing to do is to merge up your assemblies towards a single deliverable. Here is an example of
-running a task that doesn't come with Albacore but is braindead to implement:
+running a task that doesn't come with Albacore but is dead simple to implement:
 
 	exec :merge do |cmd|
 		cmd.command = 'tools\ilmerge\ilmerge.exe'
@@ -156,7 +156,7 @@ running a task that doesn't come with Albacore but is braindead to implement:
 		puts 'merged.'
 	end
 
-Here i'm using the exec task, which can take commands and paramteres and wraps them in Albacore love.
+Here I'm using the exec task, which can take commands and parameters and wraps them in Albacore love.
 The result of this task is a merged assembly; same pattern of specifying the tool location, in `cmd.command` and its parameters in `cmd.parameters` as you would
 when you'd physically use the tool on the command line.
 
@@ -173,10 +173,10 @@ I think this one is so well constructed that by now, it reads naturally. A note 
 variable `__FILE__` and extracts a directory name with `File.dirname`. You may use this pattern a lot so it's good to know.
 
 ## Summing Up
-I could go on, but i think for now i'll stop and encourage you to look at [[the tasks|_pages]]. There are tasks in the dozens developed from real requirements,
+I could go on, but i think for now I'll stop and encourage you to look at [[the tasks|_pages]]. There are tasks in the dozens developed from real requirements,
 so you're in good hands.
 
 Thanks for following!.
 
 
-_Note: you can edit this page for corrections and post questions to the mailing list. If you feel the urge you can tweet me directly @jondot, and i'll try to help._
+_Note: you can edit this page for corrections and post questions to the mailing list. If you feel the urge you can tweet me directly @jondot, and I'll try to help._
