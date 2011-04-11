@@ -8,7 +8,7 @@ For example:
 
 <pre><code>desc "MSTest Test Runner Example"
 mstest do |mstest|
-	mstest.command = "MSpec/Machine.Specifications.ConsoleRunner.exe"
+	mstest.command = "C:\Program Files (x86)\Microsoft Visual Studio 10.0\Common7\IDE\mstest.exe"
 	mstest.assemblies "output/YourProject.Tests.dll"
 end
 </code></pre> 
