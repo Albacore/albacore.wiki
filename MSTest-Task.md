@@ -12,3 +12,7 @@ mstest do |mstest|
 	mstest.assemblies "output/YourProject.Tests.dll"
 end
 </code></pre> 
+
+Common locations of the MSTest executable are:
+
+VS2008/x86 => 
