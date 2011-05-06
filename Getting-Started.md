@@ -100,13 +100,13 @@ Notice the `=> :assemblyinfo` I've added. Thats it, run `rake :build` and see it
 Next thing to do would be to run your tests. I guess this may sum up the core things people look
 for in a build (but I'll go even further in a bit!).
 
-desc "Test"
-nunit :test => :build do |nunit|
+```
+desc "Test" nunit :test => :build do |nunit|
 	nunit.command = "Tools/NUnit/nunit-console.exe"
 	#  nunit.options '/framework v4.0.30319'
-
 	nunit.assemblies "NChurn.Core.Tests/bin/release/NChurn.Core.Tests.dll"
 end
+```
 
 Two things you need to do here, is update the path to your `nunit-console.exe`, and your test 
 assembly (where actual unit tests reside).  
