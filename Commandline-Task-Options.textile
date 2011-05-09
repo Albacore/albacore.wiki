@@ -2,7 +2,7 @@ Many of the tasks that Albacore includes are wrappers around command line tools.
 
 h2. .command Attribute
 
-All command line tasks provie a <code>.command</code> attribute to specify the location of the tool to be executed. The tool can be any arbitrary command line tool, including built-in system commands.
+All command line tasks provide a <code>.command</code> attribute to specify the location of the tool to be executed. The tool can be any arbitrary command line tool, including built-in system commands.
 
 Example:
 
