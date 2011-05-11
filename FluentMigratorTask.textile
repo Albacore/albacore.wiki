@@ -1,6 +1,6 @@
 FluentMigrator is a database migration framework for .NET written in C#. The basic idea is that you can create migrations which are simply classes that derive from the Migration base class and have a Migration attribute with a unique version number attached to them. Upon executing FluentMigrator, you tell it which version to migrate to and it will run all necessary migrations in order to bring your database up to that version.
 
-Website: https://github.com/schambers/fluentmigrator
+Website: "https://github.com/schambers/fluentmigrator":https://github.com/schambers/fluentmigrator
 
 h2. How to use the FluentMigratorTask 
 
@@ -67,7 +67,7 @@ The specific version to migrate. Default is 0, which will run all migrations.
 
 h3. profile (optional)
 
-The profile to run after executing migrations.
+The "profile":https://github.com/schambers/fluentmigrator/wiki/Profiles to run after executing migrations.
 
 h3. timeout (optional)
 
