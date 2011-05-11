@@ -47,7 +47,7 @@ Show the SQL statements generated and execution time in the console. Default is 
 
 h3. output (optional)
 
-Output generated SQL to a file. Default is no output. The filename will be [assemblyname].sql.
+Output generated SQL to a file. Default is no output (false). The filename will be [assemblyname].sql.
 
 h3. namespace (optional)
 
