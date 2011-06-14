@@ -23,9 +23,3 @@ You may now want to check the [[Getting Started|Getting-Started]] section.
 h2. How To Contribute To Albacore
 
 Read the information on contributing to Albacore [[here|HowToContribute]]
-
-h2. Migrating to Rake/Albacore
-
-Guides to help with migrating from various build utilities to Rake with Albacore.
-
-* [[Migrating from NAnt]]
