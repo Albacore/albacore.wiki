@@ -23,3 +23,30 @@ You may now want to check the [[Getting Started|Getting-Started]] section.
 h2. How To Contribute To Albacore
 
 Read the information on contributing to Albacore [[here|HowToContribute]]
+
+h2. Albacore's Task List
+
+Here's a quick list of the tasks that are built into albacore, with links to each of the task wiki pages. Be sure to check out the complete list of pages to find other useful information, though.
+
+* [[ASP.NET Compiler|ASP.Net-Compiler-Task]]
+* [[Assembly Info Generator|AssemblyInfoTask]]
+* [[CSC|CSC]] - The C-Sharp Compiler
+* [[Exec|Exec-Task]] - Execute any arbitrary command line
+* [[Fluent Migrator|FluentMigratorTask]]
+* [[MSBuild|MSBuildTask]]
+* [[MSpec|MSpecTask]]
+* [[MSTest|MSTest-Task]]
+* [[Nant|NantTask]]
+* [[NChurn|NChurn-Task]]
+* [[NCover Console|NCoverConsoleTask]]
+* [[NCover Reports|NCoverReportTask]]
+* [[NDepend|NDependTask]]
+* [[NugetPack|NuGetPack-Task]] - Create .nuget packages from a .nuspec file
+* [[Nunit|NunitTask]]
+* [[Nuspec|Nuspec-Task]] - Generate a .nuspec file for creating a .nuget package
+* [[Output|Output-Task]] - Common build output tasks, including file copying and template expansion
+* [[Plink|Plink]]
+* [[SQLCmdTask|SQLCmdTask]]
+* [[UnZip|UnZipTask]]
+* [[XUnit|XUnitTask]]
+* [[Zip|ZipTask]]
