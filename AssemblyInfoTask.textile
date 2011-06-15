@@ -29,6 +29,10 @@ rake aborted!
 output_file cannot be nil
 </code></pre>
 
+h3. input_file (optional)
+
+The input_file is the name and location of an existing file that contains assembly information and attributes to be written to the output_file. Each attributes can be overridden using the built in AssemblyInfoTask attributes (see below).
+
 h3. Built-In Assembly Attributes (optional)
 
 To simplify the use of certain attributes, the AssemblyInfoTask includes a set of built in attribute settings. Each of these settings are optional. If you do not set them, or if you set them to nil, they will not be written to the output file.
