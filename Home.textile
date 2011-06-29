@@ -51,9 +51,13 @@ Here's a quick list of the tasks that are built into albacore, with links to eac
 * [[XUnit|XUnitTask]]
 * [[Zip|ZipTask]]
 
-h2. Supported Versions Of Ruby
+h2. Supported Versions Of Ruby And Rake
 
-At this time, albacore is officially tested against the following versions of Ruby for Windows:
+Albacore is tested against the following versions of rake:
+
+* Rake v0.8.7
+
+Albacore is tested against the following versions of Ruby for Windows:
 
 * RubyInstaller v1.8.7
 * RubyInstaller v1.9.2
