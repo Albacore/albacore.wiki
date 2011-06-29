@@ -50,3 +50,23 @@ Here's a quick list of the tasks that are built into albacore, with links to eac
 * [[UnZip|UnZipTask]]
 * [[XUnit|XUnitTask]]
 * [[Zip|ZipTask]]
+
+h2. Supported Versions Of Ruby
+
+At this time, albacore is officially tested against the following versions of Ruby for Windows:
+
+* RubyInstaller v1.8.7
+* RubyInstaller v1.9.2
+* IronRuby v1.0
+* IronRuby v1.1
+* IronRuby v1.1.1
+* IronRuby v1.1.2
+
+Support for the following versions of ruby has been dropped. Albacore will no longer test against, or write features specifically to work with, these versions of ruby. This does not mean that albacore will not work on these versions. However, if you encounter an issue with albacore that is specific to these versions of ruby, you're on your own to fix them. 
+
+* RubyInstaller v1.8.6
+* RubyInstaller v1.9.1
+
+h3. Notes About IronRuby
+
+Due to an incompatibility with the Rubyzip gem, IronRuby does not support the 'zip' and 'unzip' tasks. 
