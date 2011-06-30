@@ -18,6 +18,8 @@ nuspec do |nuspec|
    nuspec.dependency "Autofac", "2.4.3.700"
    nuspec.working_directory = "Build/Deploy"
    nuspec.output_file = "fluentworkflow.nuspec"
+   nuspec.framework_assembly "System.CoreEx", "net40"
+   nuspec.framework_assembly "System.Reactive", "net40"
 end
 ```
 
@@ -69,9 +71,13 @@ The file method adds a file or file(s) to be included in the package.
 * src declares the file name specification that can include wildcards according to rules called out in the [[nuget specification|http://nuget.codeplex.com/wikipage?title=Nuspec%20Format]].  
 * target declares the destination folder under the package contents where this is to be installed.  
 
-
 ##Specifying Dependencies (optional)
 
 **dependency id, version**  (may be called 0..n times)
 This method requires an id and version to be passed in.  The id declares the package that this software is dependent upon.  The version declares the version number required.  Check the nuget documentation on how to [[declare version ranges using interval notation|http://nuget.codeplex.com/wikipage?title=Version%20Range%20Specification]].
+
+##Specifying Framework Dependencies (optional)
+
+**framework_assembly id, (net40|net35|net20|mono|wp7|...)** (may be called 0..n times)
+This method requires an id and a framework version to be passed. When the package is subsequently referenced the specified framework assemblies should automatically be referenced.
 
