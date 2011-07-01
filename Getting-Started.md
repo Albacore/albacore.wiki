@@ -46,6 +46,36 @@ These examples are based on [[http://github.com/jondot/nchurn]], a free and open
 
 Lets start.
 
+### Installing Albacore And Dependencies
+
+You'll need to have ruby installed on your system, first. Please check [[http://github.com/derickbailey/Albacore]] - main page of the project - for a list of supported versions of Ruby, and choose whichever is appropriate for you.
+
+After you've installed Ruby, rake should already be present on your system as it is typically distributed with ruby. However, it may not be. If you are unable to run `rake --version` from a command prompt after installing ruby, you may need to install rake manually. To do this, run
+
+    gem install rake
+
+or from a command prompt with IronRuby installed:
+
+    igem install rake
+
+Albacore and it's dependencies can now be installed in the same way:
+
+    gem install albacore
+
+or from an command prompt with IronRuby installed:
+
+    igem install albacore
+
+In some cases, installing albacore via the gem system will not bring down the rubyzip dependency. If you get an error from your rakefile, or if you do not see that rubyzip was installed, run the following:
+
+    gem install rubyzip
+
+or
+
+    igem install rubyzip
+
+Now that we have albacore installed, we can create a simple rakefile and build script using that uses it.
+
 ### Building Your Solution
 Since we discussed rake and its `Rakefile`, lets make sure your configuration answers to that form. You should have a `Rakefile` in your project root (from where you'd want to run `rake`). Its content should include `require 'albacore'`.
 
