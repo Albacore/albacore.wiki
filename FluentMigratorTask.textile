@@ -47,7 +47,11 @@ Show the SQL statements generated and execution time in the console. Default is 
 
 h3. output (optional)
 
-Output generated SQL to a file. Default is no output (false). The filename will be [assemblyname].sql.
+Output generated SQL to a file. Default is no output (false). Use output_filename to control the filename, otherwise [assemblyname].sql is the default.
+
+h3. output_filename (optional)
+
+The name of the file to output the generated SQL to. The output option must be included for output to be saved to the file.
 
 h3. namespace (optional)
 
@@ -77,6 +81,9 @@ h3. script_directory (optional)
 
 The directory to load SQL scripts specified by migrations from.
 
+h3. show_help (optional)
+
+Displays the console runner's help menu.
 
 h3. YAML configuration
 
