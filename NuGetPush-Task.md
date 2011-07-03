@@ -30,5 +30,5 @@ If you want to push to symbol source set it to "http://nuget.gw.symbolsource.org
 
 **create_only**
 By default nuget.exe pushes and publishes the package. If you want to push but not publish set it to false.
-(Use NuGetPublish task if you want to publish the pushed package later on.
+(Use [[NugetPublish|NugetPublish-Task]] task if you want to publish the pushed package later on.
 
