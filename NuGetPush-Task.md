@@ -17,15 +17,15 @@ end
 **package**
 Path to the nuget package.
 
-**apikey**
-Api key to push to the nuget server.
-
 ##Optional Parameters
 **command**
 The location of nuget.exe. (If not specified it will default to nuget.exe and search in the PATH environment variables).
 
+**apikey**
+Api key to push to the nuget server.
+
 **source**
-If you want to push to nuget.org leave this parameter.
+If you want to push to nuget.org ignore this parameter.
 If you want to push to symbol source set it to "http://nuget.gw.symbolsource.org/Public/Nuget".
 
 **create_only**
