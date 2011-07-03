@@ -42,6 +42,7 @@ Here's a quick list of the tasks that are built into albacore, with links to eac
 * [[NCover Reports|NCoverReportTask]]
 * [[NDepend|NDependTask]]
 * [[NugetPack|NuGetPack-Task]] - Create .nuget packages from a .nuspec file
+* [[NugetPush|NuGetPush-Task]] - Push .nuget packages online.
 * [[Nunit|NunitTask]]
 * [[Nuspec|Nuspec-Task]] - Generate a .nuspec file for creating a .nuget package
 * [[Output|Output-Task]] - Common build output tasks, including file copying and template expansion
