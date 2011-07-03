@@ -15,15 +15,15 @@ end
 ```
 
 ##Required Properties
-**nuspec **
+**nuspec**
 This is the location of the nuspec file.
 
 ##Optional Properties
-**command **
+**command**
 The location of nuget.exe. (If not specified it will default to nuget.exe and search in the PATH environment variables).
 
-**output **
+**output**
 Sepecifies the directory for the created NuGet file.
 
-**base_folder **
+**base_folder**
 The base path of the files defined in the nuspec file.
