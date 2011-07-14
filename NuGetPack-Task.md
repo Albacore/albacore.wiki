@@ -23,7 +23,7 @@ This is the location of the nuspec file.
 The location of nuget.exe. (If not specified it will default to nuget.exe and search in the PATH environment variables).
 
 **output**
-Sepecifies the directory for the created NuGet file.
+Specifies the directory for the created NuGet file.
 
 **base_folder**
 The base path of the files defined in the nuspec file.
