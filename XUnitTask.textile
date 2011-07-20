@@ -19,9 +19,9 @@ h3. command (required)
 
 You must provide the location of the xunit console executable either through the constructor or via the .command setting.
 
-h3. assembly (required)
+h3. assembly or assemblies(required)
 
-You must provide one assembly for xunit to run. This should be the assembly that contains your [TestFixture]s and [Test]s. xUnit does not allow more than one assembly to be specified.
+You must provide a single assembly or array of assemblies for xunit to run. These should be assemblies that contain your [Fact]s. The xUnit runner does not allow more than one assembly to be specified, so @command@ will be started for each individual assembly.
 
 h3. options (optional)
 
