@@ -24,10 +24,10 @@ end
 ```
 
 ##Required Properties
-**id **
+**id**
 This is the unique identifier associated with the package.  If you are building a nuget package for public deployment, this is the one you register with the nuget site.
 
-**version **
+**version**
 This is the version of the package in a format like 1.2.3.  See the [[http://nuget.codeplex.com]] for more discussion about the mechanics of the version number declaration.
 
 **authors**
