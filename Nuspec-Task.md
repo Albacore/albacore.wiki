@@ -31,7 +31,7 @@ This is the unique identifier associated with the package.  If you are building 
 This is the version of the package in a format like 1.2.3.  See the [[http://nuget.codeplex.com]] for more discussion about the mechanics of the version number declaration.
 
 **authors**
-A comma seperated list of the authors of the package code.
+A comma separated list of the authors of the package code.
 
 **description**
 A description of the package.
@@ -41,7 +41,7 @@ A description of the package.
 A human friendly title of the package.
 
 **owners**
-A comma seperated list of the package creators.
+A comma separated list of the package creators.
 
 **summary**
 A summary of the package.
@@ -59,10 +59,10 @@ A URL for the image to use as the icon for the package.
 A link to the license that the package is under.
 
 **requireLicenseAcceptance**
-A boolean value that specifies wther the client needs to ensure that the package license is accepted before the package is installed.
+A boolean value that specifies whether the client needs to ensure that the package license is accepted before the package is installed.
 
 **tags**
-A space delimeted list of tags and keywords that describe the package.
+A space delimited list of tags and keywords that describe the package.
 
 ##Specifying Files to Include in the Package (optional - you can alternately rely on nuget convention)
 
