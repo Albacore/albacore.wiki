@@ -18,6 +18,7 @@ nuspec do |nuspec|
    nuspec.dependency "Autofac", "2.4.3.700"
    nuspec.working_directory = "Build/Deploy"
    nuspec.output_file = "fluentworkflow.nuspec"
+   nuspec.file "..\tools\\*.exe", "tools"
    nuspec.framework_assembly "System.CoreEx", "net40"
    nuspec.framework_assembly "System.Reactive", "net40"
 end
