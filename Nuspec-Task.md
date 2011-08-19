@@ -69,7 +69,7 @@ A space delimited list of tags and keywords that describe the package.
 
 **file src target**  (may be called 0..n times)
 The file method adds a file or file(s) to be included in the package.  
-* src declares the file name specification that can include wildcards according to rules called out in the [[nuget specification|http://nuget.codeplex.com/wikipage?title=Nuspec%20Format]].  
+* src declares the file name specification that can include wildcards according to rules called out in the [[nuget specification|http://docs.nuget.org/docs/creating-packages/configuration-file-and-source-code-transformations]].  
 * target declares the destination folder under the package contents where this is to be installed.  
 
 ##Specifying Dependencies (optional)
