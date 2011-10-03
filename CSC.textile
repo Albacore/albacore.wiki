@@ -85,7 +85,7 @@ The file to output, including exection: .exe, .dll, etc. For example "myproject.
 
 h3. target
 
-The type of output to create, specified as a symbol. See the MSDN documentation for a complete list.
+The type of output to create, specified as a symbol. See the "MSDN documentation":http://msdn.microsoft.com/en-us/library/6h25dztx(v=VS.100).aspx for a complete list.
 
 h3. debug
 
