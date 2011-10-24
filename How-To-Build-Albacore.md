@@ -26,7 +26,7 @@ In your local clone of albacore, use the jeweler rake tasks to build the latest 
 
 > rake jeweler:gemspec jeweler:build
 
-this will produce an 'albacore-#.#.#.gem' file in the 'pkg' folder, where '#.#.#' is the version number. For example 'albacore-0.1.2.gem'.
+this will produce an 'albacore-#.#.#.gem' file in the 'pkg' folder, where '#.#.#' is the version number. For example 'albacore-0.1.2.gem'*.
 
 **Step 4:** Install the gem
 
@@ -36,3 +36,13 @@ After building the gem, you can install it from your local file system.
 
 where '#.#.#' is the version number of the gem. For example 'albacore-0.1.2.gem'
 
+### <strong>\*</strong> Are you getting something like
+
+```none
+Generated: albacore.gemspec
+albacore.gemspec is valid.
+rake aborted!
+undefined method `write' for #<Syck::Emitter:0x2d0b628>
+```
+
+Then try `RUBYOPT='-rpsych' rake jeweler:gemspec jeweler:build`
