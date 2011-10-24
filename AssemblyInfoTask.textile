@@ -132,7 +132,19 @@ This will turn the supplied namespaces into 'using' statements at the top of the
 
 h3. Supported .NET Languages
 
-Currently, the  AssemblyInfoTask only supports generating assembly info files for C#. I have no need for VB or other .NET languages right now. so I have not built any other language support. If there is sufficient interest in other language support, though, I will work with the interested parties to create a language setting and generator.
+* C++ (.Net) @CppCliEngine@
+* C# @CSharpEngine@
+* F# @FSharpEngine@
+* VB.Net @VbNetEngine@
+
+By doing
+
+bc. require 'albacore/assemblyinfolanguages/cppcliengine'
+
+then
+
+bc. asm.lang_engine = FSharpEngine.new
+
 
 h3. Logging
 
