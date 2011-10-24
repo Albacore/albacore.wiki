@@ -79,6 +79,16 @@ h4. com_guid
 
 Sets the guid, as a string, for the COM interop system to use when making your assembly COM visible.
 
+h4. language (Default: C#)
+
+Sets the output language. You can choose between these output languages: @F#@, @C#@, @C++.Net@, @VB.Net@.
+
+bc. asm.language = "F#"
+
+Alternatively, use these expressions: @FSharpEngine.new@, @CSharpEngine.new@, @CppCliEngine.new@,@VbNetEngine.new@
+
+bc. asm.lang_engine = FSharpEngine.new
+
 h3. custom_attributes (optional)
 
 This allows you to specify attributes that are not supported through the built-in attributes, listed above. This also allows you to have more creative control over the data that ends up in the parameters for the attribute - if any data is needed, at all.
@@ -128,23 +138,7 @@ You can specify as many namespaces as you need, using an array
 
 <pre><code>asm.namespaces 'MyCompany.SomeNamespace', 'Another.Namespace.Here'</code></pre>
 
-This will turn the supplied namespaces into 'using' statements at the top of the output file.
-
-h3. Supported .NET Languages
-
-* C++ (.Net) @CppCliEngine@
-* C# @CSharpEngine@
-* F# @FSharpEngine@
-* VB.Net @VbNetEngine@
-
-By doing
-
-bc. require 'albacore/assemblyinfolanguages/cppcliengine'
-
-then
-
-bc. asm.lang_engine = FSharpEngine.new
-
+This will turn the supplied namespaces into 'using' statements at the top of the output file. 
 
 h3. Logging
 
