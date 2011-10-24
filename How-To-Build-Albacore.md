@@ -1,6 +1,8 @@
 ## tl;dr
 
-> `git clone git://github.com/derickbailey/albacore.git -b dev ; bundle install ; $env:RUBYOPT='-rpsych' ; rake install`
+In PowerShell:
+
+> `git clone git://github.com/derickbailey/albacore.git -b dev ; gem install bundler ; bundle install ; rake install`
 
 ## How To Manually Build And Install The albacore Gem
 
