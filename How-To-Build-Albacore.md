@@ -1,3 +1,7 @@
+## tl;dr
+
+> `git clone git://github.com/derickbailey/albacore.git -b dev ; bundle install ; $env:RUBYOPT='-rpsych' ; rake install`
+
 ## How To Manually Build And Install The albacore Gem
 
 If you would like to install the latest source code for albacore, and get all the new features and functionality (possibly in an unstable form), you can manually build and install the albacore gem. Follow these simple instructions and you will be good to go.
