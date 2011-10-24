@@ -45,4 +45,4 @@ rake aborted!
 undefined method `write' for #<Syck::Emitter:0x2d0b628>
 ```
 
-Then try `RUBYOPT='-rpsych' rake jeweler:gemspec jeweler:build`
+Then try `RUBYOPT='-rpsych' rake jeweler:gemspec jeweler:build` or for PowerShell: `$env:RUBYOPT='-rpsych' ; rake jeweler:gemspec jeweler:build`
