@@ -30,6 +30,12 @@ h3. Running The RSpec Tests
 
 If you wish to run the rspec test suite, you can get a list of the available specs by running <code>rake -T</code> in the root of your Albacore clone. The <code>specs:all</code> task will run every spec. Others will run only the stated specs.
 
+To get colourization with RSpec ~> 2.7, download [ansicon](http://adoxa.110mb.com/ansicon/) [`[direct link]`](http://adoxa.110mb.com/ansicon/dl.php?f=ansicon), unzip it, then:
+
+1. open cmd/powershell and navigate to the unzipped folder
+2. Navigate to *x64* (if you have a 64 bit machine) otherwise navigate to *x86*
+3. Type `ansicon.exe -h` for help or `ansicon.exe -i` to install it.
+
 h4. Note on NCover and NDepend Specs
 
 You must have a valid NCover and NDepend license installed on your system, to run the those specs. If you do not have a license installed, you will receive an error while attempting to run these specs. If you don't have licenses for these, are not working on these tasks, and don't want to pay for the licenses, you can safely ignore these failing specs. They will be run, along with all other tests, when any pull request is made, ensuring no functionality has been broken. 
