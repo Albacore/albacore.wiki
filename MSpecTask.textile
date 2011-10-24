@@ -8,8 +8,8 @@ For example
 
 <pre><code>desc "MSpec Test Runner Example"
 mspec do |mspec|
-	mspec.command = "MSpec/Machine.Specifications.ConsoleRunner.exe"
-	mspec.assemblies "assemblies/TestSolution.MSpecTests.dll"
+	mspec.command = "src/packages/Machine.Specifications.0.4.24.0/tools/mspec-clr4.exe"
+	mspec.assemblies "build/net40/TestSolution.MSpecTests.dll"
 end
 </code></pre>
 
