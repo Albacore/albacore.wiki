@@ -36,6 +36,8 @@ Split across multiple lines:
 )
 </code></pre>
 
+"Documentation on options":https://github.com/machine/machine.specifications
+
 h3. options (optional)
 
 You can specify additional parameters for the mspec executable here. If the options require a "/", "-", or any other special character, be sure to include that in the option.
