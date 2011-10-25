@@ -1,4 +1,4 @@
-To simplify the creation of an AssemblyInfo.cs file, for your C# projects, you can use the AssemblyInfoTask. Be sure to require 'albacore' at the top of your rakefile, after installing the Albacore gem.
+To simplify the creation of an AssemblyInfo.cs file, for your C#/F#/VB.Net/C++.Net projects, you can use the AssemblyInfoTask. Be sure to require 'albacore' at the top of your rakefile, after installing the Albacore gem.
 
 h2. How to use the AssemblyInfoTask
 
