@@ -52,6 +52,8 @@ or
 )
 </code></pre>
 
+Documentation on options: https://github.com/machine/machine.specifications
+
 h3. html_output (optional)
 
 You can specify the folder to write an html report of the specifications to.
