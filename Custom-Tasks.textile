@@ -20,6 +20,8 @@ end
 
 For example, to create a replacement for the now-deleted ExpandTemplates task, using ERB as the template system, the following code can be used:
 
+"ERB docs":http://ruby-doc.org/stdlib-1.9.2/libdoc/erb/rdoc/ERB.html
+
 <pre><code>require 'erb'
 
 class ExpandTemplate
