@@ -58,7 +58,7 @@ class ExpandTemplate
 end
 </code></pre>
 
-The inclusion of "Albacore::Task" on line 4 will automatically create an "expandtemplate" task for you. You can then call the task like any other albacore or other rake task:
+The inclusion of "Albacore::Task" on line 9 will automatically create an "expandtemplate" task for you. You can then call the task like any other albacore or other rake task:
 
 <pre><code>expandtemplate :appconfig do |tmp|
   tmp.template = "templates/app.config.template"
