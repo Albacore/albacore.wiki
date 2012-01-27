@@ -1,4 +1,4 @@
-Creates the nuget package from the nusepc file.
+Creates the nuget package from the nuspec file.
 
 ## How to use the NuGetPack task
 
