@@ -53,3 +53,4 @@ Here's a quick list of the tasks that are built into albacore, with links to eac
 * [[XUnit|XUnitTask]]
 * [[Zip|ZipTask]]
 
+* [[Sample Usages|Sample Usages]] - Some real-world albacore/rake files are in these repositories.
