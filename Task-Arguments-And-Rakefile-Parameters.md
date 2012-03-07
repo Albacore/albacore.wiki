@@ -8,7 +8,7 @@ You can pass `name=value` parameters from the rake command line. For example `ra
 
 Here's an example that retrieves an option to set the current build configuration for msbuild:
 
-```
+```rb
 config = ENV["config"] || "debug"
 
 msbuild :build do |msb|
@@ -22,7 +22,7 @@ You can then call this from the command line and specify the configuration you w
 
 Rake also allows you to specify arguments that are specific to a task. To do this, you need to provide one or more parameter names as an array to the task definition. The arguments are then made available through an `args` parameter in the code block.
 
-```
+```rb
 task :foo, [:param1, :param2] do |t, args|
   # ...
   puts "Param1 is: #{args.param1}"
@@ -39,7 +39,7 @@ Param2 is: 2
 
 Here's an example of the nunit task setting a tag to only run tests with a specific tag.
 
-```
+```rb
 nunit :test, [:tag] do |nunit, args|
   options = ["some", "options", "here"]
   options << "/include=#{args.tag}" if args.tag
@@ -51,7 +51,7 @@ This can be run from the command line or a build server to only run the tests yo
 
 You can also specify default values for task parameters, if you need to.
 
-```
+```rb
 nunit :test, [:tag] do |nunit, args|
   args.with_defaults :tag => "SmokeTest"
   nunit.options "/include=#{args.tag}"
@@ -70,7 +70,7 @@ If you only need the arguments to be available for a specific task and you will 
 
 Note that there is no way to specify task arguments when calling a task as a dependency of another task. However, you can manually invoke the task and provide parameters, if you need to:
 
-```
+```rb
 task :foo, [:myarg] do |t, args|
   puts "the argument is #{args.myarg}"
 end
