@@ -66,6 +66,12 @@ Sets the msbuild "/verbosity" parameter to the specified value.
 
 This option is separate from the logging options below, as it pertains to the msbuild parameter directly. The logging options below refer to the msbuild task object model.
 
+"From MSDN":http://msdn.microsoft.com/en-us/library/ms164311.aspx
+
+bq. Displays this amount of information in the build log. Individual loggers display events based upon the verbosity level. A logger can also be configured to ignore the verbosity setting.
+
+bq. The available verbosity levels are q[uiet], m[inimal], n[ormal], d[etailed], and diag[nostic]. /v is also acceptable.
+
 h3. loggermodule (optional)
 
 Sets the msbuild "/logger" parameter to the specified value.
