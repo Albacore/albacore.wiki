@@ -48,6 +48,14 @@ You are not required to use :symbols for these values. You can provide string va
 
 The properties setting is optional. If you don't provide any values for this, the defaults from your solution or msbuild file will be used.
 
+*Note that albacore in JRuby may yield the error "MSBUILD : error MSB1006: Property is not valid" when using commas in a property.  Spaces may be substituted as a workaround:
+
+<pre><code>:nowarn => "0067,0105"</code></pre> 
+
+<pre><code>:nowarn => "0067 0105"</code></pre>
+
+IronRuby does not seem to have a problem with commas.
+
 h3. targets (optional)
 
 You can specify any valid target for your solution or msbuild file, here, as an array. The example above is calling the Clean and then Build targets, in that order. If you only want to call Rebuild, as another example, you would set the targets like this:
