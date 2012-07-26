@@ -7,7 +7,7 @@ An example of how you would use the NDependTask
 <pre><code>
 ndepend :analyse do |nd|
     nd.command = "C:\\tools\\Ndepend-v2.12/NDepend.Console.exe"
-    nd.project_file = "src/MyProject/Ndependproject.xml"
+    nd.project_file = "src/MyProject/Ndependproject.ndproj"
     nd.parameters << "/Silent"
 end
 </code></pre>
