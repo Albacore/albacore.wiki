@@ -9,3 +9,4 @@ Feel free to add yours! The wiki can be edited.
  * https://github.com/MassTransit/MassTransit
  * https://github.com/DarthFubuMVC/fubumvc
  * https://github.com/shawnmclean/SimpleCrypto.net
+ * https://github.com/shawnmclean/Mandrill-dotnet
