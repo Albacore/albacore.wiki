@@ -3,7 +3,7 @@
 [[http://albacorebuild.net/images/AlbacoreLogo3.png]] 
 
 Albacore is a professional quality suite of Rake tasks to help automate the
-process of building a .NET based system. 
+process of building a .NET or Mono based system. 
 
 All tasks are built using a test-first approach through rspec, and all 
 tests are included in the Albacore gem. 
