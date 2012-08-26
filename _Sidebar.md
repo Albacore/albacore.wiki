@@ -1,9 +1,21 @@
 # Albacore
 
- * [[Albacore Wiki|Home]]
+ * [[Home|]]
+ * [[Getting Started | Getting-Started]]
+
+## Meta & Config
+
+- [[Build Server Integration | Build-Server-Integration]]
+- [[Command Line Task Options | Command-Line-Task-Options]]
+- [[Configuration|]]
+- [[Custom Tasks | Custom-Tasks]]
+- [[Logging Options | Logging-Options]]
+- [[Sample Usages | Sample-Usages]]
+- [[Task Arguments and Rakefile Parameters | Task-Arguments-And-Rakefile-Parameters]]
+- [[YAML Configuration | YAMLConfig]]
 
 ## Tasks
-- [[ASP.NET Compiler | ASP.Net-Compiler-Task]] ASP.Net website compiler
+- [[ASP.NET Compiler | ASP.Net-Compiler-Task]] - ASP.Net website compiler
 - [[Assembly Info Generator | AssemblyInfo-Task]] - generate assembly info dynamically
 - [[CSC | CSC-Task]] - C# compiler
 - [[Exec | Exec-Task]] - Execute arbitrary cmd
