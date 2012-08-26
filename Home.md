@@ -1,3 +1,5 @@
+# Albacore Wiki
+
 [[http://albacorebuild.net/images/AlbacoreLogo3.png]] 
 
 Albacore is a professional quality suite of Rake tasks to help automate the
