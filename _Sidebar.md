@@ -8,6 +8,7 @@
 - [[CSC | CSC-Task]] - C# compiler
 - [[Exec | Exec-Task]] - Execute arbitrary cmd
 - [[Fluent Migrator | FluentMigrator-Task]] - Run FluentMigrator on migration library
+- [[ILMerge | ILMerge-Task]] - Merge dll/exe-s together
 - [[MSBuild and XBuild | MSBuild-Task]] - Compile a .sln-file or a MsBuild xml-file
 - [[MSpec | MSpec-Task]] - Test using MSpec (machine.specifications)
 - [[MSTest|MSTest-Task]] - Test using Microsoft Test Framework
