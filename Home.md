@@ -8,6 +8,8 @@ process of building a .NET or Mono based system.
 All tasks are built using a test-first approach through rspec, and all 
 tests are included in the Albacore gem. 
 
+All details relating to aims and releases can be found at [albacorebuild.net|http://albacorebuild.net].
+
 ## How To Install Albacore
 
 If you would like to install the current, stable release of albacore, you can do so easily through the standard RubyGems.org server. Follow these simple instructions and you will be good to go.
