@@ -1,11 +1,9 @@
 # Albacore
-
  * [[Home|]]
  * [[Getting Started | Getting-Started]]
 
 ## Meta & Config
-
-- [[Build Server Integration | Build-Server-Integration]]
+- [[Build-Server Integration | Build-Server-Integration]]
 - [[Command Line Task Options | Command-Line-Task-Options]]
 - [[Configuration|]]
 - [[Custom Tasks | Custom-Tasks]]
@@ -40,3 +38,10 @@
 - [[UnZip | UnZip-Task]] - Unzip a directory
 - [[XUnit | XUnit-Task]] - Test using XUnit
 - [[Zip | Zip-Task]] - Zip a directory or files
+
+## Dev & Docs
+
+- [[Edit the Wiki Locally | EditWikiLocally]] - How to edit the wiki without using Github's interface
+- [[How to Build Albacore | HowToBuildAlbacore]]
+- [[How to Contribute | HowToContribute]]
+
