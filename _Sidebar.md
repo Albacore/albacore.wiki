@@ -2,7 +2,7 @@
 
 Pages
 
- * Home
+ * [[Albacore Wiki|Home]]
  * Tasks
   - [[ASP.NET Compiler | ASP.Net-Compiler-Task]] - compile an ASP.Net website to DLLs
   - [[Assembly Info Generator | AssemblyInfo-Task]] - generate your assembly info meta-data dynamically
