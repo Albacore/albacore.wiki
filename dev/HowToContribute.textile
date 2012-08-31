@@ -2,7 +2,7 @@ If you would like to contribute to the Albacore framework, there are a number of
 
 h2. Github Issues List
 
-Anyone can submit an item to the issues list directly. Just click the "Issues" tab on Derick Bailey's "github repository":http://github.com/derickbailey/Albacore/issues for Albacore. You can add comments to existing items, add new items, vote for them, etc.
+Anyone can submit an item to the issues list directly. Just click the "Issues" tab on the canonical "github repository":http://github.com/Albacore/albacore/issues for Albacore. You can add comments to existing items, add new items, vote for them, etc.
 
 h2. Google Groups
 
@@ -10,21 +10,21 @@ There is a user group set up over on google groups: "AlbacoreDev":http://groups.
 
 h2. Code Submissions
 
-If you would like to submit code patches to Albacore, the first thing you need to do is fork the repository to your github account. After you have made the changes that you want, send a pull request to Derick Bailey. For more information on how to go about the fork / pull request process, see the "Forking A Project":http://help.github.com/forking/ github help page.
+If you would like to submit code patches to Albacore, the first thing you need to do is fork the repository to your github account. After you have made the changes that you want, send a pull request to Albacore/albacore. For more information on how to go about the fork / pull request process, see the "Forking A Project":http://help.github.com/forking/ github help page.
 
 h3. AutoCRLF
 
 Before you begin working with Albacore, be sure to set your "AutoCRLF":http://help.github.com/dealing-with-lineendings/ option correctly.
 
-h3. Rebasing / Merging from Derick Bailey's Dev Branch
+h3. Rebasing / Merging from the Dev Branch
 
-Before you send in a Pull Request, be sure you have rebased or merged your working branch with alll changes that are in the Dev branch of the "canonical repository":http://github.com/derickbailey/Albacore . If you don't property rebase / merge from the master repository, your pull request may cause a lot of conflicts and might be ignored or rejected.
+Before you send in a Pull Request, be sure you have rebased or merged your working branch with all changes that are in the Dev branch of the "canonical repository":http://github.com/Albacore/albacore. If you don't property rebase / merge from the master repository, your pull request may cause a lot of conflicts and might be ignored or rejected.
 
 h3. Dependencies
 
 If you wish to write / run any of the suite of specs for Albacore, you will need several dependencies installed. If you have installed Albacore via the gem, you will have most of the dependencies you need, but not all of them. If you have only forked / cloned Albacore, you may not have any of the required dependencies.
 
-To install the Albacore dependencies for runtime and development effort, follow the instructions on the "Readme of the repository":https://github.com/derickbailey/Albacore for manually building the gem. This will instruct you on how to use Bundler to install all required dependencies for development and building the gem.
+To install the Albacore dependencies for runtime and development effort, follow the "instructions on the wiki":https://github.com/Albacore/albacore/wiki/HowToBuildAlbacore for manually building the gem. This will instruct you on how to use Bundler to install all required dependencies for development and building the gem.
 
 h3. Running The RSpec Tests
 
