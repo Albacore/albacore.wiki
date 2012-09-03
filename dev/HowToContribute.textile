@@ -30,7 +30,7 @@ h3. Running The RSpec Tests
 
 If you wish to run the rspec test suite, you can get a list of the available specs by running <code>rake -T</code> in the root of your Albacore clone. The <code>specs:all</code> task will run every spec. Others will run only the stated specs.
 
-To get colourization with RSpec ~> 2.7, download "ansicon":http://adoxa.110mb.com/ansicon/ "[direct link]":http://adoxa.110mb.com/ansicon/dl.php?f=ansicon, unzip it, then:
+To get colourization with RSpec ~> 2.7, download "ansicon":http://adoxa.3eeweb.com/ansicon/ "[direct link]":http://adoxa.3eeweb.com/ansicon/dl.php?f=ansicon, unzip it, then:
 
 1. open cmd/powershell and navigate to the unzipped folder
 2. Navigate to _x64_ (if you have a 64 bit machine) otherwise navigate to _x86_
