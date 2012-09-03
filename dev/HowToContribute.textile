@@ -16,9 +16,9 @@ h3. AutoCRLF
 
 Before you begin working with Albacore, be sure to set your "AutoCRLF":http://help.github.com/dealing-with-lineendings/ option correctly.
 
-h3. Rebasing / Merging from the Dev Branch
+h3. Rebasing/Merging from the Dev Branch
 
-Before you send in a Pull Request, be sure you have rebased or merged your working branch with all changes that are in the Dev branch of the "canonical repository":http://github.com/Albacore/albacore. If you don't property rebase / merge from the master repository, your pull request may cause a lot of conflicts and might be ignored or rejected.
+Before you send in a Pull Request, be sure you have rebased or merged your working branch with all changes that are in the Dev branch of the "canonical repository":http://github.com/Albacore/albacore. If you don't properly rebase/merge from the master repository, your pull request may cause a lot of conflicts and might be ignored or rejected.
 
 h3. Dependencies
 
