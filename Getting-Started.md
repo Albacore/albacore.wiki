@@ -1,5 +1,5 @@
 # Getting Started
-Albacore is a build system that is based on Ruby's `Rake`. Within it, you can use several different build 'tasks' that help you forge the build of your choice. To understand what kind of tasks and options you can use, you can take browse the tasks in the menu to the right, or follow this quick guide.
+Albacore is a build system that is based on Ruby's `Rake`. Within it, you can use several different build 'tasks' that help you forge the build of your choice. To understand what kind of tasks and options you can use, you can browse the tasks in the menu to the right, or follow this quick guide.
 
 ## Rake Essentials
 Rake's goal is to provide a task infrastructure and a ruby based DSL; it is smart enough to resolve dependencies, run several tasks and more.
