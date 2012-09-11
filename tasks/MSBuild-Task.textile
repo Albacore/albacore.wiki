@@ -1,14 +1,14 @@
-To simplify the calling of the MSBuild.exe, the MSBuildTask can be used in a rakefile. Be sure to require 'albacore' at the top of your rakefile, after installing the Albacore gem.
+The MSBuild Task can be used in a rakefile to simplify calling msbuild.exe. Remember to require 'albacore' at the top of your rakefile after installing the Albacore gem.
 
-h2. How to use the MSBuildTask
+h2. How to use the MSBuild Task
 
-Here is an example of how to use the MSBuildTask
+Here is an example of how to use the MSBuild Task
 
 <pre><code>desc "Run a sample build using the MSBuildTask"
 msbuild :msbuild do |msb|
   msb.properties = { :configuration => :Debug }
   msb.targets = [ :Clean, :Build ]
-  msb.solution = "lib/spec/support/TestSolution/TestSolution.sln"
+  msb.solution = 'lib/spec/support/TestSolution/TestSolution.sln'
 end
 </code></pre>
 
