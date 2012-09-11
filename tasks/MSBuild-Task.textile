@@ -90,6 +90,33 @@ This setting is optional and allows for a logging module to be specified for MSB
 
 This option is separate from the logging options below, as it pertains to the msbuild parameter directly. The logging options below refer to the msbuild task object model.
 
+h3. nologo (optional)
+
+Hides the startup banner and copyright message.
+
+<pre><code>msb.nologo</code></pre>
+
+h3. max_cpu_count (optional)
+
+Specifies the number of worker processes that are involved in the build.
+
+<pre><code>msb.max_cpu_count = 4</code></pre>
+
+h3. other_switches (optional)
+
+There are many other command line options in msbuild.exe that are either plain switches, like
+
+<pre><code>/noconsolelogger</code></pre>
+
+or switches with values, like
+
+<pre><code>/toolsVersion:3.5</code></pre>
+
+You can provide a hash of these switches and their values as primitives or strings.
+
+<pre><code>msb.other_switches :noconsolelogger => true, :toolsVersion => 3.5
+</code></pre>
+
 h3. Logging
 
 The MSBuildTask uses the built in [[logging options|logging options]] to provide some potentially useful information at run-time. By default, no additional information is logged, other than what MSBuild produces.
