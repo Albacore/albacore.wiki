@@ -80,8 +80,8 @@ Since we discussed rake and its `Rakefile`, lets make sure your configuration an
 
 	desc "Build"
 	msbuild :build do |msb|
-	  msb.properties :configuration => :Release
-	  msb.targets :Clean, :Build
+	  msb.properties = { :configuration => :Release }
+	  msb.targets = [ :Clean, :Build ]
 	  msb.solution = "NChurn.sln"
 	end
 
