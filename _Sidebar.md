@@ -36,6 +36,7 @@
 - [[PLink | PLink-Task]] - SSH into a remote computer and run a command
 - [[SQLCmd | SQLCmd-Task]] - Run a SQL command as a part of your build process
 - [[UnZip | UnZip-Task]] - Unzip a directory
+- [[XBuild | XBuild-Task]] - Run XBuild (will be merged into MsBuild)
 - [[XUnit | XUnit-Task]] - Test using XUnit
 - [[Zip | Zip-Task]] - Zip a directory or files
 
