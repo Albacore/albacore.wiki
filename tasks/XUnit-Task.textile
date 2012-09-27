@@ -35,6 +35,12 @@ h3. html_output (optional)
 
 You can specify the folder to write an html report of the tests to.
 
+h3. skip_test_fail (optional)
+
+Prevent Rake from aborting the build when an xunit test fails. This is useful in continuous integration scenarios, such as running with TeamCity. For now, you have to set this to _some_ value, like
+
+<pre><code>xunit.skip_test_fail = true</code></pre>
+
 h3. YAML configuration
 
 This task supports configuration via an external YAML file. For more information, see the [[yamlconfig|YAMLConfig]] page.
