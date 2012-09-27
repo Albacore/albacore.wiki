@@ -18,7 +18,7 @@ The default rake task name is "msbuild". You can specify any name you wish, as t
 
 h3. command (optional)
 
-You can specify the location of the MSBuild.exe that you wish to use. If you do not provide a location, then the task will default to using the MSBuild.exe that is included in the .net 3.5 framework.
+You can specify the location of the MSBuild.exe that you wish to use. If you do not provide a location, then the task will default to using the MSBuild.exe that is included in the .NET 4.0 Framework.
 
 If an invalid or incorrect msbuild path is specified (i.e. if the file or folder specified does not exist), the MSBuildTask will fail with an exception stating that the msbuild file was not found:
 
