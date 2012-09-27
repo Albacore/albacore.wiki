@@ -8,8 +8,8 @@ For example
 
 <pre><code>desc "XUnit Test Runner Example"
 xunit do |xunit|
-	xunit.command = "XUnit/xunit.console.exe"
-	xunit.assembly = "assemblies/TestSolution.XUnitTests.dll"
+  xunit.command = "XUnit/xunit.console.exe"
+  xunit.assembly = "assemblies/TestSolution.XUnitTests.dll"
 end
 </code></pre>
 
