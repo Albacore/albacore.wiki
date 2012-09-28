@@ -4,12 +4,10 @@ As a way to help people use the built in logging and auto-configuration capabili
 
 h2. How to use the ExecTask
 
-<pre><code>
-exec do |cmd|
-	cmd.command = "tools/my-cool-tool.exe"
-	cmd.parameters "--help"
-end
-</code></pre>
+<pre><code>exec do |cmd|
+  cmd.command = "tools/my-cool-tool.exe"
+  cmd.parameters "--help"
+end</code></pre>
 
 h3. command (required)
 
