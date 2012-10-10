@@ -47,7 +47,7 @@ Lets start.
 
 ### Installing Albacore And Dependencies
 
-You'll need to have ruby installed on your system, first. Please check [[http://github.com/derickbailey/Albacore]] - main page of the project - for a list of supported versions of Ruby, and choose whichever is appropriate for you.
+You'll need to have ruby installed on your system, first. Please check [[https://github.com/Albacore/albacore]] - main page of the project - for a list of supported versions of Ruby, and choose whichever is appropriate for you.
 
 After you've installed Ruby, rake should already be present on your system as it is typically distributed with ruby. However, it may not be. If you are unable to run `rake --version` from a command prompt after installing ruby, you may need to install rake manually. To do this, run
 
