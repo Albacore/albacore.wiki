@@ -11,6 +11,7 @@ nugetpack do |nuget|
    nuget.nuspec      = "fluentworkflow.nuspec"
    nuget.base_folder = "working/"
    nuget.output      = "build/"
+   nuget.symbols     = true
 end
 ```
 
@@ -27,3 +28,6 @@ Specifies the directory for the created NuGet file.
 
 **base_folder**
 The base path of the files defined in the nuspec file.
+
+**symbols**
+Specifies whether nuget should generate a symbols package or not.
