@@ -65,6 +65,9 @@ A boolean value that specifies whether the client needs to ensure that the packa
 **tags**
 A space delimited list of tags and keywords that describe the package.
 
+**copyright**
+A short copyright statement
+
 ##Specifying Files to Include in the Package (optional - you can alternately rely on nuget convention)
 
 **file src target**  (may be called 0..n times)
