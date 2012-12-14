@@ -26,3 +26,10 @@ These parameters are defined on the `MSDeployTask`.
 ## additional_parameters
 
 ## noop
+
+# Inherited Parameters
+
+## command
+This task tries to find the correct path to `msdeploy.exe`, but you can override it.
+
+    msdeploy.command = 'path/to/msdeploy.exe'
