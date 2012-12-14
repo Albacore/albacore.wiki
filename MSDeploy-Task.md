@@ -1,4 +1,4 @@
-The MSDeploy Task can be used to run tasks with `msdeploy.exe` or, Web Deploy.
+The MSDeploy Task can be used to run tasks with [`msdeploy.exe`](http://technet.microsoft.com/en-us/library/dd569106.aspx) or, Web Deploy.
 
 > Web Deploy (msdeploy) simplifies deployment of Web applications and Web sites to IIS servers.
 > 
