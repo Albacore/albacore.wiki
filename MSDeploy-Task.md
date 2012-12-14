@@ -4,25 +4,25 @@ The MSDeploy Task can be used to run tasks with `msdeploy.exe` or, Web Deploy.
 > 
 >  -- [iis.net](http://www.iis.net/downloads/microsoft/web-deploy)
 
-h2. Example
+# Example
 
     msdeploy :msdeploy do |deploy|
     end
 
-h2. Parameters
+# Parameters
 
 These parameters are defined on the `MSDeployTask`.
 
-h3. deploy_package
+## deploy_package
 
-h3. parameters_file
+## parameters_file
 
-h3. server
+## server
 
-h3. username
+## username
 
-h3. password
+## password
 
-h3. additional_parameters
+## additional_parameters
 
-h3. noop
+## noop
