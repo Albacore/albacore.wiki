@@ -7,6 +7,8 @@ The MSDeploy Task can be used to run tasks with [`msdeploy.exe`](http://technet.
 # Example
 
     msdeploy :msdeploy do |deploy|
+      deploy.server = ???
+      deploy.deploy_package = ???
     end
 
 # Parameters
