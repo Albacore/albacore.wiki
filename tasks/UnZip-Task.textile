@@ -9,8 +9,8 @@ The unzip task has a number of properties to find the files to zip and where to 
 
 ```ruby
 unzip do |unzip|
-  unzip.destination = File.dirname(__FILE__)
-  unzip.file = "Archive.zip"
+  unzip.destination = File.dirname __FILE__
+  unzip.file = 'Archive.zip'
   unzip.force
 end
 ```
