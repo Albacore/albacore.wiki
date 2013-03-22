@@ -11,6 +11,7 @@ By convention, the build tasks for your project will reside at your project root
 A rakefile is a collection of tasks - work to be performed. A rakefile is also a valid ruby script, meaning you can write any executable ruby code that you wish to use with your tasks, in this file. This allows you a lot of freedom and flexibility in creating your build scripts, compared to tools that use XML to define tasks, for example.
 
 Here you can see a task `default` that _depends on_ task `test`. Depends on, means `test` will be performed as a prerequisite to `default`.
+
     task :default => :test
 
 A more typical task looks like below. In this form, a task can take a description with the `desc` annotation, and it can also take a body of code between the `do`..`end` keywords.
