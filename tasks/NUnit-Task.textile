@@ -8,8 +8,8 @@ For example
 
 <pre><code>desc "NUnit Test Runner Example"
 nunit do |nunit|
-	nunit.command = "NUnit/nunit-console.exe"
-	nunit.assemblies "assemblies/TestSolution.Tests.dll"
+  nunit.command = "NUnit/nunit-console.exe"
+  nunit.assemblies "assemblies/TestSolution.Tests.dll"
 end
 </code></pre>
 
