@@ -48,6 +48,8 @@ Let's look at the common tasks for a .NET solution: version the assemblies, comp
 task :default => [ :version, :build, :test ]
 ```
 
+### Versioning
+
 Most .NET projects have a shared `AssemblyInfo.cs` project where all of the static/common assembly attributes are encoded, then that file is *linked* in each project. Here we use the `assemblyinfo` task to overwrite that file with the custom version number for this build.
 
 ``` ruby
@@ -76,6 +78,19 @@ And read it off in your task
 
 ``` ruby
 asm.version = ENV['version'] || 'some.default.version.number'
+```
+
+### Building
+
+We'll do a basic Release configuration build using the `msbuild` task, which shells to `msbuild.exe`. If you're familiar with the `msbuild.exe` command line usage, some of these properties will look familiar to you.
+
+``` ruby
+desc 'Build the solution in the Release configuration'
+msbuild :build do |msb|
+  msb.solution = 'MySolution.sln'
+  msb.targets = [ :Clean, :Build ]
+  msb.properties = { :Configuration => 'Release' }
+end
 ```
 
  [1]: http://rake.rubyforge.org/
