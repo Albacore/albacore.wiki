@@ -1,41 +1,6 @@
 # Getting Started
 Albacore is a build system that is based on Ruby's `Rake`. Within it, you can use several different build 'tasks' that help you forge the build of your choice. To understand what kind of tasks and options you can use, you can browse the tasks in the menu to the right, or follow this quick guide.
 
-## Rake Essentials
-Rake's goal is to provide a task infrastructure and a ruby based DSL; it is smart enough to resolve dependencies, run several tasks and more.
-
-### Rake Files
-By convention, the build tasks for your project will reside at your project root in a file called `Rakefile`. Rake will automatically find your file based on this naming convention, when run. (Note that you can vary the name to be `rakefile`, `RakeFile`, `rakefile.rb`, etc.) You can use any file name you wish and run rake with optional command line parameters to execute that file. However, the convention of `rakefile` and it's variants make it easy to spot the file that contains the build steps.
-
-### Rake Tasks
-A rakefile is a collection of tasks - work to be performed. A rakefile is also a valid ruby script, meaning you can write any executable ruby code that you wish to use with your tasks, in this file. This allows you a lot of freedom and flexibility in creating your build scripts, compared to tools that use XML to define tasks, for example.
-
-Here you can see a task `default` that _depends on_ task `test`. Depends on, means `test` will be performed as a prerequisite to `default`.
-
-    task :default => :test
-
-A more typical task looks like below. In this form, a task can take a description with the `desc` annotation, and it can also take a body of code between the `do`..`end` keywords.
-
-    desc "Publish my blog."
-    task :publish do
-      toto "publishing your article(s)..."
-      `git push heroku master`
-    end
-
-### Running Rake Tasks
-
-If you want to run a task, you command line to your project root and run `rake mytaskname`. In the example above (taken from toto blog engine) you would run `rake publish`.  
-
-Looking at your complete task list is accomplished via `rake -T`.  
-
-If you provide a task named `default`, as shown above, then you can run `rake` without any parameters and the default task will be executed. It is common practice to provide a default task that only depends on other tasks:
-
-    task :default => [:version, :build, :test]
-
-Running `rake` against this rake file will generate version information, run the build process and execute the tests for the project (all of which will be detailed, below).
-
-To close the loop with Albacore -- Albacore is a set of Rake tasks geared towards your build system. Every task is smart enough to make it a breeze for you to use it -- nothing much other than pasting the task into your own rakefile and tweaking the default parameters in its body.
-
 Albacore Quick Start
 ====================
 You'd be amazed at how simple it is to create your build, to your own favorite customization levels. If you're used to things like tinkering with CC.Net / NAnt, you probably thought to put aside several hours -- if not a day for this. 
