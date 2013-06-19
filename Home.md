@@ -1,2 +1,36 @@
 [[http://albacorebuild.net/images/AlbacoreLogo3.png]] 
 
+Albacore is a professional quality suite of Rake tasks for building .NET or Mono based systems. You can use our specialized *tasks* to create the build of your choice. You can jump right into the list of tasks by following the links on the right or follow this quickstart for a guided tour.
+
+## Rake Quick Start
+[Rake][1] is a Ruby DSL that provides a task infrastructure including dependency resolution and chaining, file and path manipulation, parallel task execution, and more. By convention, your build tasks will reside in a [`rakefile`][2] at your repository root.  A rakefile contains executable Ruby code. 
+
+The default rake task is used to start the process. Here you can see the `default` task depends on the `build` and `test` tasks.
+
+``` ruby
+task :default => [ :build, :test ]
+```
+
+A typical task is a "block" of code that is only executed when you ask rake or when rake is required, by dependencies, to execute it. Tasks can be described (`desc`) so that they can be summarized with `rake --tasks` or `rake -T`.
+
+``` ruby
+desc 'Build the release configuration with MSBuild'
+task :build do 
+  `msbuild MySolution.sln /target:Build /property:Configuration=Release
+end
+```
+
+You may run the default task in the default rakefile by simply executing the rake task on your command line
+
+``` bash
+$ rake
+```
+
+Or you can specify one or more tasks explicitly
+
+``` bash
+$ rake build test
+``` 
+
+ [1]: http://rake.rubyforge.org/
+ [2]: http://rake.rubyforge.org/doc/rakefile_rdoc.html
