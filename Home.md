@@ -30,7 +30,7 @@ Or you can specify one or more tasks explicitly
 
 ``` bash
 $ rake build test
-``` 
+```
 
 ## Albacore Quick Start
 
