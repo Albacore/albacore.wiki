@@ -48,7 +48,38 @@ Define the common tasks for a basic .NET solution build: version the assemblies,
 task :default => [ :version, :build, :test ]
 ```
 
+Most .NET projects have a shared `AssemblyInfo.cs` project where all of the static/common assembly attributes are encoded, then that file is *linked* in each project. Here we use the `assemblyinfo` task to overwrite that file with the custom version number for this build.
+
+``` ruby
+desc 'Increment the file and assembly version'
+assemblyinfo :version do |asm|
+  asm.version = '1.0.0'
+  asm.file_version = '1.0.0'
+  asm.input_file = 'AssemblyInfo.cs'
+  asm.output_file = 'AssemblyInfo.cs'
+end
+```
+
+Obviously, we don't want the version number to be static. You may use [one of the Ruby gems][5] that provide version management and modify the task to make it's specific method calls.
+
+``` ruby
+asm.version = bump_version
+```
+
+Or, maybe your build server manages your build number and you incorporate that into an overall version number. You can pass that to your rake command.
+
+``` bash
+rake version=%your.build.systems.variable.notation.here%
+```
+
+And read it off the command line in your task
+
+``` ruby
+asm.version = ENV['version'] || 'some.default.version.number'
+```
+
  [1]: http://rake.rubyforge.org/
  [2]: http://rake.rubyforge.org/doc/rakefile_rdoc.html
  [3]: https://github.com/Albacore/albacore/blob/dev/README.md#supported-rubies
  [4]: https://github.com/Albacore/albacore/blob/dev/README.md#installation
+ [5]: http://rubygems.org/search?utf8=%E2%9C%93&query=version
