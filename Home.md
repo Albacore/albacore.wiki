@@ -60,19 +60,19 @@ assemblyinfo :version do |asm|
 end
 ```
 
-Obviously, we don't want the version number to be static. You may use [one of the Ruby gems][5] that provide version management and modify the task to make it's specific method calls.
+Obviously, we don't want the version number to be static. You may use [one of the Ruby gems][5] that provide version management in a `VERSION` file. You would assign the version to the gem's method.
 
 ``` ruby
-asm.version = bump_version
+asm.version = bump_version.to_s
 ```
 
-Or, maybe your build server manages your build number and you incorporate that into an overall version number. You can pass that to your rake command.
+Or, maybe your build server manages your build number and you incorporate that into an overall version number. You can pass that to your rake command as an environment variable, right on the command line.
 
 ``` bash
 rake version=%your.build.systems.variable.notation.here%
 ```
 
-And read it off the command line in your task
+And read it off in your task
 
 ``` ruby
 asm.version = ENV['version'] || 'some.default.version.number'
