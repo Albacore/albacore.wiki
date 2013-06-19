@@ -1,5 +1,5 @@
 - [[Home|]]
-- [[How-To Edit | EditWikiLocally]] - How to edit the wiki without using Github's interface
+- [[How-To Edit | EditWikiLocally]] - offline
 
 ## Meta & Config
 - [[Build-Server Integration | Build-Server-Integration]]
