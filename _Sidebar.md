@@ -1,5 +1,5 @@
-# Albacore
- * [[Home|]]
+- [[Home|]]
+- [[How-To Edit | EditWikiLocally]] - How to edit the wiki without using Github's interface
 
 ## Meta & Config
 - [[Build-Server Integration | Build-Server-Integration]]
@@ -38,7 +38,3 @@
 - [[XBuild | XBuild-Task]] - Run XBuild (will be merged into MsBuild)
 - [[XUnit | XUnit-Task]] - Test using XUnit
 - [[Zip | Zip-Task]] - Zip a directory or files
-
-## Dev & Docs
-
-- [[Edit the Wiki Locally | EditWikiLocally]] - How to edit the wiki without using Github's interface
