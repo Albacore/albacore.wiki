@@ -32,7 +32,7 @@ Or you can specify one or more tasks explicitly
 $ rake build test
 ``` 
 
-Albacore Quick Start
+## Albacore Quick Start
 
 If you're used tinkering with CC.NET, NAnt, or MSBuild "scripts", you probably know to put aside several hours -- if not a day -- to work on your build tasks. The good news is that, with Albacore, you can have a working build in a few minutes. And, it will be maintainable and readable!
 
