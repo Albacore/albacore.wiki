@@ -43,4 +43,3 @@
 ## Dev & Docs
 
 - [[Edit the Wiki Locally | EditWikiLocally]] - How to edit the wiki without using Github's interface
-- [[How to Build Albacore | HowToBuildAlbacore]]
