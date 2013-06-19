@@ -1,8 +1,13 @@
 ## tl;dr
 
-In PowerShell:
+From your command line
 
-> `git clone git://github.com/derickbailey/albacore.git -b dev ; gem install bundler ; bundle install ; rake install`
+``` bash
+$ git clone git://github.com/Albacore/albacore.git -b dev
+$ gem install bundler
+$ bundle
+$ rake install
+```
 
 ## How To Manually Build And Install The albacore Gem
 
