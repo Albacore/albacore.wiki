@@ -36,7 +36,7 @@ $ rake build test
 
 If you're used tinkering with CC.NET, NAnt, or MSBuild "scripts", you probably know to put aside several hours -- if not a day -- to work on your build tasks. The good news is that, with Albacore, you can have a working build in a few minutes. And, it will be maintainable and readable!
 
-First, make sure that you're running on a supported version of Ruby and that you have properly installed Albacore.
+First, make sure that you're running on a [supported version][3] of Ruby and that you have [properly installed][4] Albacore.
 
  [1]: http://rake.rubyforge.org/
  [2]: http://rake.rubyforge.org/doc/rakefile_rdoc.html
