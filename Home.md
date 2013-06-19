@@ -42,7 +42,7 @@ First, make sure that you're running on a [supported version][3] of Ruby and tha
 require 'albacore'
 ```
 
-Define the common tasks for a basic .NET solution build: version the assemblies, build the solution in a `Release` configuration, and run all of the tests.
+Let's look at the common tasks for a .NET solution: version the assemblies, compile the solution in a `Release` configuration, and run all of the tests.
 
 ``` ruby
 task :default => [ :version, :build, :test ]
