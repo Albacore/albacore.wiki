@@ -111,6 +111,58 @@ But, wait, you shouldn't (and in some cases, can't) test without first building 
 nunit :test => [ :build ] do |nunit|
 ```
 
+### Summary
+
+That's it, you've got a fully configured Rake build for your .NET or Mono based system in a few minutes and a couple dozen lines of Ruby code!
+
+``` ruby
+require 'albacore'
+
+task :default => [ :version, :build, :test ]
+
+desc 'Increment the file and assembly version'
+assemblyinfo :version do |asm|
+  asm.version = ENV['version'] || '0.0.0'
+  asm.file_version = asm.version
+  asm.input_file = 'AssemblyInfo.cs'
+  asm.output_file = asm.input_file
+end
+
+desc 'Build the solution in the Release configuration'
+msbuild :build do |msb|
+  msb.solution = 'MySolution.sln'
+  msb.targets = [ :Clean, :Build ]
+  msb.properties = { :Configuration => 'Release' }
+end
+
+desc 'Run all of the nunit test assemblies'
+nunit :test => [ :build ] do |nunit|
+  nunit.command = 'path/to/nunit-console.exe'
+  nunit.assemblies = Dir.glob '**/bin/Release/*.Tests.dll'
+end
+```
+
+Let's explore these wonderful tasks from our command line
+
+``` bash
+$ rake -T
+rake build    # Build the solution in the Release configuration
+rake test     # Run all of the nunit test assemblies
+rake version  # Increment the file and assembly version
+```
+
+And run just the ones we want from our local shell 
+
+``` bash
+$ rake test
+```
+
+or configure the full build on the build server
+
+``` bash
+$ rake version=%system.build.number%
+```
+
  [1]: http://rake.rubyforge.org/
  [2]: http://rake.rubyforge.org/doc/rakefile_rdoc.html
  [3]: https://github.com/Albacore/albacore/blob/dev/README.md#supported-rubies
