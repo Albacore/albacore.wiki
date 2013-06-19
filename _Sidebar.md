@@ -1,6 +1,5 @@
 # Albacore
  * [[Home|]]
- * [[Getting Started | Getting-Started]]
 
 ## Meta & Config
 - [[Build-Server Integration | Build-Server-Integration]]
