@@ -93,6 +93,24 @@ msbuild :build do |msb|
 end
 ```
 
+### Testing
+
+Now, let's test those compiled assemblies. The `nunit` task knows how to generate the command line call for any of the many `nunit-*.exe` tools. We also have tasks for all of the major test runners. We use Ruby's path matching facilities to find all of the test assemblies in any of the output paths.
+
+``` ruby
+desc 'Run all of the nunit test assemblies'
+nunit :test do |nunit|
+  nunit.command = 'path/to/nunit-console.exe'
+  nunit.assemblies = Dir.glob '**/bin/Release/*.Tests.dll'
+end
+```
+
+But, wait, you shouldn't (and in some cases, can't) test without first building the assemblies. So, let's add the dependency.
+
+``` ruby
+nunit :test => [ :build ] do |nunit|
+```
+
  [1]: http://rake.rubyforge.org/
  [2]: http://rake.rubyforge.org/doc/rakefile_rdoc.html
  [3]: https://github.com/Albacore/albacore/blob/dev/README.md#supported-rubies
