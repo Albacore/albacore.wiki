@@ -7,13 +7,13 @@ Albacore is a professional quality suite of Rake tasks for building .NET or Mono
 
 The default rake task is used to start the process. Here you can see the `default` task depends on the `build` and `test` tasks.
 
-``` ruby
+```ruby
 task :default => [ :build, :test ]
 ```
 
 A typical task is a "block" of code that is only executed when you ask rake or when rake is required, by dependencies, to execute it. Tasks can be described (`desc 'a description'`) so that they can be summarized with `rake --tasks` or `rake -T`.
 
-``` ruby
+```ruby
 desc 'Build the release configuration with MSBuild'
 task :build do 
   `msbuild.exe MySolution.sln /target:Build /property:Configuration=Release
@@ -22,13 +22,13 @@ end
 
 You may run the default task in the default rakefile by simply executing the rake task on your command line
 
-``` bash
+```bash
 $ rake
 ```
 
 Or you can specify one or more tasks explicitly
 
-``` bash
+```bash
 $ rake build test
 ```
 
@@ -38,13 +38,13 @@ If you're used to tinkering with CC.NET, NAnt, or MSBuild "scripts", you probabl
 
 First, make sure that you're running on a [supported version][3] of Ruby and that you have [properly installed][4] Albacore. Create a `rakefile` at the root of your repository and include the Albacore gem.
 
-``` ruby
+```ruby
 require 'albacore'
 ```
 
 Let's look at the common tasks for a .NET solution: version the assemblies, compile the solution in a `Release` configuration, and run all of the tests.
 
-``` ruby
+```ruby
 task :default => [ :version, :build, :test ]
 ```
 
@@ -52,7 +52,7 @@ task :default => [ :version, :build, :test ]
 
 Most .NET projects have a shared `AssemblyInfo.cs` project where all of the static/common assembly attributes are encoded, then that file is *linked* in each project. Here we use the `assemblyinfo` task to overwrite that file with the custom version number for this build.
 
-``` ruby
+```ruby
 desc 'Increment the file and assembly version'
 assemblyinfo :version do |asm|
   asm.version = '1.0.0'
@@ -64,19 +64,19 @@ end
 
 Obviously, we don't want the version number to be static. You may use [one of the Ruby gems][5] that provide version management in a `VERSION` file. You would assign the version to the gem's method.
 
-``` ruby
+```ruby
 asm.version = bump_version.to_s
 ```
 
 Or, maybe your build server manages your build number and you incorporate that into an overall version number. You can pass that to your rake command as an environment variable, right on the command line.
 
-``` bash
+```bash
 $ rake version=%your.build.systems.variable.notation.here%
 ```
 
 And read it off in your task
 
-``` ruby
+```ruby
 asm.version = ENV['version'] || 'some.default.version.number'
 ```
 
@@ -84,7 +84,7 @@ asm.version = ENV['version'] || 'some.default.version.number'
 
 We'll do a basic Release configuration build using the `msbuild` task, which shells to `msbuild.exe`. If you're familiar with the `msbuild.exe` command line usage, some of these properties will look familiar to you.
 
-``` ruby
+```ruby
 desc 'Build the solution in the Release configuration'
 msbuild :build do |msb|
   msb.solution = 'MySolution.sln'
@@ -97,7 +97,7 @@ end
 
 Now, let's test those compiled assemblies. The `nunit` task knows how to generate the command line call for any of the many `nunit-*.exe` tools. We also have tasks for all of the major test runners. We use Ruby's path matching facilities to find all of the test assemblies in any of the output paths.
 
-``` ruby
+```ruby
 desc 'Run all of the nunit test assemblies'
 nunit :test do |nunit|
   nunit.command = 'path/to/nunit-console.exe'
@@ -107,7 +107,7 @@ end
 
 But, wait, you shouldn't (and in some cases, can't) test without first building the assemblies. So, let's add the dependency.
 
-``` ruby
+```ruby
 nunit :test => [ :build ] do |nunit|
 ```
 
@@ -115,7 +115,7 @@ nunit :test => [ :build ] do |nunit|
 
 That's it, you've got a fully configured Rake build for your .NET or Mono based system in a few minutes and a couple dozen lines of Ruby code!
 
-``` ruby
+```ruby
 require 'albacore'
 
 task :default => [ :version, :build, :test ]
@@ -144,7 +144,7 @@ end
 
 Let's explore these wonderful tasks from our command line
 
-``` bash
+```bash
 $ rake -T
 rake build    # Build the solution in the Release configuration
 rake test     # Run all of the nunit test assemblies
@@ -153,13 +153,13 @@ rake version  # Increment the file and assembly version
 
 And run just the ones we want from our local shell 
 
-``` bash
+```bash
 $ rake test
 ```
 
 or configure the full build on the build server
 
-``` bash
+```bash
 $ rake version=%system.build.number%
 ```
 
