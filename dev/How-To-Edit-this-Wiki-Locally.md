@@ -1,4 +1,8 @@
-The built-in Github wiki is implemented using [gollum][2]. For more complex editing it's possible to *clone* the wiki and work locally.
+The built-in Github wiki is implemented using [gollum][2]. For more complex editing it's possible to *clone* the wiki and work locally. The basic structure of the wiki is
+
+ * `/Home.md` -- The home page that appears when users click on [the wiki link][3].
+ * `dev/` -- Pages relating to the development of Albacore.
+ * `tasks/` -- Detailed documentation of each task.
 
 # Getting Started
 
@@ -27,13 +31,7 @@ The built-in Github wiki is implemented using [gollum][2]. For more complex edit
     $ bundle exec gollum
     ```
 
-# Wiki Structure
-
- * `/Home.md` -- The home page that appears when users click on [the wiki link][3].
- * `dev/` -- Pages relating to the development of Albacore.
- * `tasks/` -- Detailed documentation of each task.
-
-## Task Pages
+# Task Pages
 
  * Each task should have its own page located in `tasks/MyTaskName-Task.ext`.
  * Images for each project should be placed into the `tasks/images/task-name/` directory.
