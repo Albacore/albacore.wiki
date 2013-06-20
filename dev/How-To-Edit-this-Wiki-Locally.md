@@ -46,10 +46,13 @@ Follow the Markdown template below for each task page.
 
 A description of the task and a sample of the task using the most likely properties.
 
+```ruby
 customtask :name do |x|
   x.some_property = 'some/path/value'
   x.another_property = 'foo'
 end
+```  
+
 ```
 
 ## Page Links
