@@ -1,6 +1,6 @@
 [[http://albacorebuild.net/images/AlbacoreLogo3.png]] 
 
-Albacore is a professional quality suite of Rake tasks for building .NET or Mono based systems. You can use our specialized *tasks* to create the build of your choice. You can jump right into the list of tasks by following the links on the right or follow this quickstart for a guided tour.
+Albacore is a professional quality suite of Rake tasks for building .NET or Mono based systems. You can use our specialized *tasks* to create the build of your choice. You can jump right into the list of tasks by following the links on the right or follow this quick start for a guided tour.
 
 ## Rake Quick Start
 [Rake][1] is a Ruby DSL that provides a task infrastructure including dependency resolution and chaining, file and path manipulation, parallel task execution, and more. By convention, your build tasks will reside in a [`rakefile`][2] at your repository root.  A rakefile contains executable Ruby code. 
