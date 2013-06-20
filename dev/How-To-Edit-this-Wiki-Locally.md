@@ -4,26 +4,26 @@ The built-in Github wiki is implemented using [gollum][2]. For more complex edit
 
 1. Clone the wiki repository using the [writeable SSH address][1].
 
-    ``` bash
+    ```bash
     $ git clone git@github.com/...
     ```
 
 1. Install the gollum wiki and Markdown markup format gems.
 
-    ``` bash
+    ```bash
     $ gem install gollum
     $ gem install rdiscount
     ```
 
 1. Run Bundler to install all of the wiki prerequisites.
 
-    ``` bash
+    ```bash
     $ bundle
     ```
 
 1. Start a local gollum webserver on http://127.0.0.1:4567 to preview the latest commited changes. Don't forget to `git commit` before you run gollum!
 
-    ``` bash
+    ```bash
     $ bundle exec gollum
     ```
 
