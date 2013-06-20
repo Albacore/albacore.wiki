@@ -11,12 +11,12 @@ The default rake task is used to start the process. Here you can see the `defaul
 task :default => [ :build, :test ]
 ```
 
-A typical task is a "block" of code that is only executed when you ask rake or when rake is required, by dependencies, to execute it. Tasks can be described (`desc`) so that they can be summarized with `rake --tasks` or `rake -T`.
+A typical task is a "block" of code that is only executed when you ask rake or when rake is required, by dependencies, to execute it. Tasks can be described (`desc 'a description'`) so that they can be summarized with `rake --tasks` or `rake -T`.
 
 ``` ruby
 desc 'Build the release configuration with MSBuild'
 task :build do 
-  `msbuild MySolution.sln /target:Build /property:Configuration=Release
+  `msbuild.exe MySolution.sln /target:Build /property:Configuration=Release
 end
 ```
 
