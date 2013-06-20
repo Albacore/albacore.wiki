@@ -1,32 +1,31 @@
-The Github wiki is implemented using 
-[[github/gollum|https://github.com/github/gollum#readme]].  For more complex 
-editing it's possible to **git clone** the wiki and work locally.
+The built-in Github wiki is implemented using [gollum][2]. For more complex editing it's possible to *clone* the wiki and work locally.
 
-# Clone Wiki
+# Getting Started
 
- 1. Click on [[Wiki|https://github.com/Albacore/albacore/wiki]]
- 2. Click on [[Git Access | https://github.com/Albacore/albacore/wiki/_access]]
- 3. Copy **writable** git location.
- 4. Clone the location like `git clone git@github.com:Albacore/albacore.wiki.git`
+1. Clone the wiki repository using the [writeable SSH address][1].
 
-You can then ***pull** changes made online or via other peoples cloned 
-repositories and **push** your work back to the central site.
+    ``` bash
+    $ git clone git@github.com/...
+    ```
 
-# Install Github/gollum 
+1. Install the gollum wiki and Markdown markup format gems.
 
- * Install gollum: `gem install gollum`
- * Install Markdown support: `gem install rdiscount`
+    ``` bash
+    $ gem install gollum
+    $ gem install rdiscount
+    ```
 
-## Running Gollum
+1. Run Bundler to install all of the wiki prerequisites.
 
-Then in the root of your cloned copy run `bundle && bundle exec gollum` 
-which will run a webserver on http://127.0.0.1:4567.  Note that 
-the page content shown reflects the latest committed values for 
-each file.  If you want to see what your latest changes 
-would look like you need to `git commit` locally before you run`gollum`.
+    ``` bash
+    $ bundle
+    ```
 
-More info can be found at 
-[[Gollum's repository | https://github.com/github/gollum]].
+1. Start a local gollum webserver on http://127.0.0.1:4567 to preview the latest commited changes. Don't forget to `git commit` before you run gollum!
+
+    ``` bash
+    $ bundle exec gollum
+    ```
 
 # Wiki Structure
 
@@ -140,3 +139,7 @@ They can then be referred to using an absolute name like:
 Which renders like this:
 
 [[http://albacorebuild.net/images/AlbacoreLogo3.png]]
+
+
+ [1]: https://github.com/Albacore/albacore/wiki/_access
+ [2]: https://github.com/gollum/gollum#gollum----a-wiki-built-on-top-of-git
