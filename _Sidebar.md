@@ -1,5 +1,5 @@
 - [[Home|]]
-- [[How-To Edit | EditWikiLocally]] - offline
+- [[How-To Edit | How-To-Edit-this-Wiki-Locally]] - offline
 
 ## Meta & Config
 - [[Build-Server Integration | Build-Server-Integration]]
