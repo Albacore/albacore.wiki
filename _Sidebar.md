@@ -1,7 +1,8 @@
 - [[Home|]]
 - [[How to Edit this Wiki Locally|How-To-Edit-this-Wiki-Locally]]
 
-## Meta & Config
+**Meta & Config**
+
 - [[Build-Server Integration | Build-Server-Integration]]
 - [[Command Line Task Options | Command-Line-Task-Options]]
 - [[Configuration|]]
@@ -11,7 +12,8 @@
 - [[Task Arguments and Rakefile Parameters | Task-Arguments-And-Rakefile-Parameters]]
 - [[YAML Configuration | YAMLConfig]]
 
-## Tasks
+**Tasks**
+
 - [[ASP.NET Compiler | ASP.Net-Compiler-Task]] - ASP.Net website compiler
 - [[Assembly Info Generator | AssemblyInfo-Task]] - generate assembly info dynamically
 - [[CSC | CSC-Task]] - C# compiler
