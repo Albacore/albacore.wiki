@@ -22,14 +22,14 @@ end
 
 You may run the default task in the default rakefile by simply executing the rake task on your command line
 
-```bash
-$ rake
+```bat
+cmd> rake
 ```
 
 Or you can specify one or more tasks explicitly
 
-```bash
-$ rake build test
+```bat
+cmd> rake build test
 ```
 
 ## Albacore Quick Start
@@ -70,8 +70,8 @@ asm.version = bump_version.to_s
 
 Or, maybe your build server manages your build number and you incorporate that into an overall version number. You can pass that to your rake command as an environment variable, right on the command line.
 
-```bash
-$ rake version=%your.build.systems.variable.notation.here%
+```bat
+cmd> rake version=%your.build.systems.variable.notation.here%
 ```
 
 And read it off in your task
@@ -144,8 +144,8 @@ end
 
 Let's explore these wonderful tasks from our command line
 
-```bash
-$ rake -T
+```bat
+cmd> rake -T
 rake build    # Build the solution in the Release configuration
 rake test     # Run all of the nunit test assemblies
 rake version  # Increment the file and assembly version
@@ -153,14 +153,14 @@ rake version  # Increment the file and assembly version
 
 And run just the ones we want from our local shell 
 
-```bash
-$ rake test
+```bat
+cmd> rake test
 ```
 
 or configure the full build on the build server
 
-```bash
-$ rake version=%system.build.number%
+```bat
+cmd> rake version=%system.build.number%
 ```
 
  [1]: http://rake.rubyforge.org/
