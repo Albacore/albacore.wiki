@@ -1,5 +1,5 @@
 - [[Home|]]
-- [[How to Edit this Wiki Locally|How-To-Edit-this-Wiki-Locally]]
+- [[Edit the Wiki Locally|How-To-Edit-this-Wiki-Locally]]
 
 **Meta & Config**
 
