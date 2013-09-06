@@ -16,7 +16,7 @@ A typical task is a "block" of code that is only executed when you ask rake or w
 ```ruby
 desc 'Build the release configuration with MSBuild'
 task :build do 
-  `msbuild.exe MySolution.sln /target:Build /property:Configuration=Release
+  system "msbuild.exe MySolution.sln /target:Build /property:Configuration=Release"
 end
 ```
 
