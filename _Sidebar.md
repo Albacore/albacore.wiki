@@ -22,7 +22,7 @@
 - [[ILMerge]]
 - [[MSBuild & XBuild|MSBuild]]
 - [[MSpec]]
-- [[MSTest|MSTest-Task]] - Test using Microsoft Test Framework
+- [[MSTest]]
 - [[NAnt | NAnt-Task]] - Run a NAnt script
 - [[NChurn | NChurn-Task]] - Calculate per-file churn
 - [[NCover Console | NCoverConsole-Task]] - Run NCover for tests/library
