@@ -3,11 +3,11 @@
 ```ruby
 desc "Migrate db to latest version."
 fluentmigrator :migrate => [:build] do |m|
-	m.command = "lib/migrate.exe"
-	m.provider = "postgres"
-	m.target = "Migrations/bin/Release/Migrations.dll"
-	m.connection = "Server=localhost;Port=5000;Database=Fluentm"
-	m.verbose = true
+  m.command = "lib/migrate.exe"
+  m.provider = "postgres"
+  m.target = "Migrations/bin/Release/Migrations.dll"
+  m.connection = "Server=localhost;Port=5000;Database=Fluentm"
+  m.verbose = true
 end
 ```
 
