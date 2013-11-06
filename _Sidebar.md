@@ -20,7 +20,7 @@
 - [[Exec]]
 - [[Fluent Migrator]]
 - [[ILMerge]]
-- [[MSBuild and XBuild | MSBuild-Task]] - Compile a .sln-file or a MsBuild xml-file
+- [[MSBuild & XBuild|MSBuild]]
 - [[MSpec | MSpec-Task]] - Test using MSpec (machine.specifications)
 - [[MSTest|MSTest-Task]] - Test using Microsoft Test Framework
 - [[NAnt | NAnt-Task]] - Run a NAnt script
