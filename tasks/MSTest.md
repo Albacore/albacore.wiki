@@ -1,4 +1,4 @@
-The MSTest task is designed to run tests written with the test framework integrated into Microsoft Visual Studio. This test framework is commonly referred to as MSTest.
+Run the test framework integrated into Microsoft Visual Studio, commonly referred to as MSTest.
 
 ```ruby
 mstest :test do |m|
