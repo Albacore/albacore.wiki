@@ -15,7 +15,7 @@
 **Tasks**
 
 - [[ASP.NET Compiler]]
-- [[Assembly Info Generator | AssemblyInfo-Task]] - generate assembly info dynamically
+- [[Assembly Info]]
 - [[CSC | CSC-Task]] - C# compiler
 - [[Exec | Exec-Task]] - Execute arbitrary cmd
 - [[Fluent Migrator | FluentMigrator-Task]] - Run FluentMigrator on migration library
