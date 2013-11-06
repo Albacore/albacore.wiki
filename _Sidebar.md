@@ -14,7 +14,7 @@
 
 **Tasks**
 
-- [[ASP.NET Compiler | ASP.Net-Compiler-Task]] - ASP.Net website compiler
+- [[ASP.NET Compiler]]
 - [[Assembly Info Generator | AssemblyInfo-Task]] - generate assembly info dynamically
 - [[CSC | CSC-Task]] - C# compiler
 - [[Exec | Exec-Task]] - Execute arbitrary cmd
