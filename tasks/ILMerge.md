@@ -1,7 +1,7 @@
 ILMerge is a utility from Microsoft Research for merging multiple .NET assemblies into a single .NET assembly. It takes a list of two or more assemblies and outputs a single, merged, assembly.
 
 ```ruby
-ilmerge :merge do |m|
+ilmerge :merge => [:build] do |m|
   m.command = "tools/ILMerge/ILMerge.exe"
   m.assemblies = ["bin/AssemblyA.dll", "bin/AssemblyB.dll"]
   m.output = "bin/Master.dll"
