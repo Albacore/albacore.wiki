@@ -18,7 +18,7 @@
 - [[Assembly Info]]
 - [[CSC]]
 - [[Exec]]
-- [[Fluent Migrator | FluentMigrator-Task]] - Run FluentMigrator on migration library
+- [[Fluent Migrator]]
 - [[ILMerge | ILMerge-Task]] - Merge dll/exe-s together
 - [[MSBuild and XBuild | MSBuild-Task]] - Compile a .sln-file or a MsBuild xml-file
 - [[MSpec | MSpec-Task]] - Test using MSpec (machine.specifications)
