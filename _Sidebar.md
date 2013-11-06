@@ -21,7 +21,7 @@
 - [[Fluent Migrator]]
 - [[ILMerge]]
 - [[MSBuild & XBuild|MSBuild]]
-- [[MSpec | MSpec-Task]] - Test using MSpec (machine.specifications)
+- [[MSpec]]
 - [[MSTest|MSTest-Task]] - Test using Microsoft Test Framework
 - [[NAnt | NAnt-Task]] - Run a NAnt script
 - [[NChurn | NChurn-Task]] - Calculate per-file churn
