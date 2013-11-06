@@ -16,7 +16,7 @@
 
 - [[ASP.NET Compiler]]
 - [[Assembly Info]]
-- [[CSC | CSC-Task]] - C# compiler
+- [[CSC]]
 - [[Exec | Exec-Task]] - Execute arbitrary cmd
 - [[Fluent Migrator | FluentMigrator-Task]] - Run FluentMigrator on migration library
 - [[ILMerge | ILMerge-Task]] - Merge dll/exe-s together
