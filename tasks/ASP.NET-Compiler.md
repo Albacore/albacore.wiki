@@ -1,7 +1,7 @@
 You can run the ASP.NET Compiler on your web projects.
 
 ```ruby
-aspnetcompiler :precompile do |c|
+aspnetcompiler :compile do |c|
   c.physical_path = "source/MyWebApplication"
   c.target_path = "bin/MyWebApplication"
   c.updateable = true
