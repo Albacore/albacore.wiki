@@ -19,7 +19,7 @@
 - [[CSC]]
 - [[Exec]]
 - [[Fluent Migrator]]
-- [[ILMerge | ILMerge-Task]] - Merge dll/exe-s together
+- [[ILMerge]]
 - [[MSBuild and XBuild | MSBuild-Task]] - Compile a .sln-file or a MsBuild xml-file
 - [[MSpec | MSpec-Task]] - Test using MSpec (machine.specifications)
 - [[MSTest|MSTest-Task]] - Test using Microsoft Test Framework
