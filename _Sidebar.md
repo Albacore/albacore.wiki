@@ -17,7 +17,7 @@
 - [[ASP.NET Compiler]]
 - [[Assembly Info]]
 - [[CSC]]
-- [[Exec | Exec-Task]] - Execute arbitrary cmd
+- [[Exec]]
 - [[Fluent Migrator | FluentMigrator-Task]] - Run FluentMigrator on migration library
 - [[ILMerge | ILMerge-Task]] - Merge dll/exe-s together
 - [[MSBuild and XBuild | MSBuild-Task]] - Compile a .sln-file or a MsBuild xml-file
