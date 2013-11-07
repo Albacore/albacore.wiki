@@ -27,7 +27,7 @@
 - [[NChurn]]
 - [[NCover Console]]
 - [[NCover Report]]
-- [[NDepend | NDepend-Task]] - Run NDepend to check static code metrics
+- [[NDepend]]
 - [[NuGet Pack | NuGetPack-Task]] - Create NuGet packages
 - [[NuGet Push | NuGetPush-Task]] - Push NuGet packages to official MS repo
 - [[NuGet Publish | NugetPublish-Task]] - Publish NuGet packages
