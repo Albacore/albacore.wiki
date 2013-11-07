@@ -16,7 +16,7 @@ end
 The location of the nant.exe.
 
 ```ruby
-n.command = "packages/nant/nant.exe"
+n.command = "tools/nant/nant.exe"
 ```
 
 # Optional Parameters
