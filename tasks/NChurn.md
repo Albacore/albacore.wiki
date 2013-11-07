@@ -3,7 +3,7 @@ Run [NChurn](http://github.com/jondot/nchurn) on your repository. This task can 
 ```ruby
 desc "Check the churn on this repository"
 nchurn :churn do |c|
-  c.command = "packages/nchurn/nchurn.exe"
+  c.command = "tools/nchurn/nchurn.exe"
   c.working_directory = "."
   c.input "file.txt"
   c.output "out/churn-#{version}.txt"
