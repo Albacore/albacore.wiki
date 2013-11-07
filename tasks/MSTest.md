@@ -1,6 +1,7 @@
 Run the test framework integrated into Microsoft Visual Studio, commonly referred to as MSTest.
 
 ```ruby
+desc "Run the Foo tests"
 mstest :test do |m|
   m.command = "C:/Program Files (x86)/Microsoft Visual Studio 10.0/Common7/IDE/mstest.exe"
   m.assemblies = ["bin/Release/Foo.Tests.dll"]
