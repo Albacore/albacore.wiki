@@ -1,6 +1,7 @@
 Run the C# Compiler (csc.exe) directly, to compile your code and build your projects. You can specify an array of `.cs` files to build, what level of debug information to produce, define compiler constants, and more.
 
 ```ruby
+desc "Manually compile this project"
 csc :build do |csc|
   csc.compile = ["file1", "file2", ..., "fileN"]
   csc.ouput = "myproject.dll"
