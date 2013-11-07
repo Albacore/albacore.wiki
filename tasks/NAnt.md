@@ -3,7 +3,7 @@ Call NAnt tasks from within your rakefile.
 ```ruby
 desc "Run a sample build"
 nant :build do |n|
-  n.command = "packages/nant/nant.exe"
+  n.command = "tools/nant/nant.exe"
   n.build_file = "MySolution.build"
   n.properties = {:debug => true, "build.mode" => :fast}
   n.targets = [:Clean, :Build, :Specs]
