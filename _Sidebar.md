@@ -36,7 +36,7 @@
  * [[Output]]
  * [[PLink]]
  * [[SQLCMD]]
- * [[UnZip|UnZip-Task]]
+ * [[UnZip]]
  * [[XBuild]]
  * [[XUnit]]
  * [[Zip]]
