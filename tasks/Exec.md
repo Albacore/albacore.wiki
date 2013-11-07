@@ -1,6 +1,7 @@
 Run any arbitrary command, with parameters, from your rakefile.
 
 ```ruby
+desc "A description of whatever this command does"
 exec :whatever do |cmd|
   cmd.command = "whatever.exe"
   cmd.parameters = ["-q"]
