@@ -1,42 +1,42 @@
-- [[Home|]]
-- [[Edit the Wiki Locally|How-To-Edit-this-Wiki-Locally]]
+ * [[Home|]]
+ * [[Edit the Wiki Locally|How-To-Edit-this-Wiki-Locally]]
 
 **Meta & Config**
 
-- [[Build-Server Integration | Build-Server-Integration]]
-- [[Command Line Task Options | Command-Line-Task-Options]]
-- [[Configuration|]]
-- [[Custom Tasks | Custom-Tasks]]
-- [[Logging Options | Logging-Options]]
-- [[Sample Usages | Sample-Usages]]
-- [[Task Arguments and Rakefile Parameters | Task-Arguments-And-Rakefile-Parameters]]
-- [[YAML Configuration | YAMLConfig]]
+ * [[Build-Server Integration | Build-Server-Integration]]
+ * [[Command Line Task Options | Command-Line-Task-Options]]
+ * [[Configuration|]]
+ * [[Custom Tasks | Custom-Tasks]]
+ * [[Logging Options | Logging-Options]]
+ * [[Sample Usages | Sample-Usages]]
+ * [[Task Arguments and Rakefile Parameters | Task-Arguments-And-Rakefile-Parameters]]
+ * [[YAML Configuration | YAMLConfig]]
 
 **Tasks**
 
-- [[ASP.NET Compiler]]
-- [[Assembly Info]]
-- [[CSC]]
-- [[Exec]]
-- [[Fluent Migrator]]
-- [[ILMerge]]
-- [[MSBuild & XBuild|MSBuild]]
-- [[MSpec]]
-- [[MSTest]]
-- [[NAnt]]
-- [[NChurn]]
-- [[NCover Console]]
-- [[NCover Report]]
-- [[NDepend]]
-- [[NuGet Pack | NuGetPack-Task]] - Create NuGet packages
-- [[NuGet Push | NuGetPush-Task]] - Push NuGet packages to official MS repo
-- [[NuGet Publish | NugetPublish-Task]] - Publish NuGet packages
-- [[NUnit | NUnit-Task]] - Test using NUnit
-- [[NuSpec | NuSpec-Task]] - Generate a NuSpec file
-- [[Output | Output-Task]] - File copying and template expansion
-- [[PLink | PLink-Task]] - SSH into a remote computer and run a command
-- [[SQLCmd | SQLCmd-Task]] - Run a SQL command as a part of your build process
-- [[UnZip | UnZip-Task]] - Unzip a directory
-- [[XBuild | XBuild-Task]] - Run XBuild (will be merged into MsBuild)
-- [[XUnit | XUnit-Task]] - Test using XUnit
-- [[Zip | Zip-Task]] - Zip a directory or files
+ * [[ASP.NET Compiler]]
+ * [[Assembly Info]]
+ * [[CSC]]
+ * [[Exec]]
+ * [[Fluent Migrator]]
+ * [[ILMerge]]
+ * [[MSBuild & XBuild|MSBuild]]
+ * [[MSpec]]
+ * [[MSTest]]
+ * [[NAnt]]
+ * [[NChurn]]
+ * [[NCover Console]]
+ * [[NCover Report]]
+ * [[NDepend]]
+ * [[NuGet Pack | NuGetPack-Task]]  * Create NuGet packages
+ * [[NuGet Push | NuGetPush-Task]]  * Push NuGet packages to official MS repo
+ * [[NuGet Publish | NugetPublish-Task]]  * Publish NuGet packages
+ * [[NUnit | NUnit-Task]]  * Test using NUnit
+ * [[NuSpec | NuSpec-Task]]  * Generate a NuSpec file
+ * [[Output | Output-Task]]  * File copying and template expansion
+ * [[PLink | PLink-Task]]  * SSH into a remote computer and run a command
+ * [[SQLCmd | SQLCmd-Task]]  * Run a SQL command as a part of your build process
+ * [[UnZip | UnZip-Task]]  * Unzip a directory
+ * [[XBuild | XBuild-Task]]  * Run XBuild (will be merged into MsBuild)
+ * [[XUnit | XUnit-Task]]  * Test using XUnit
+ * [[Zip | Zip-Task]]  * Zip a directory or files
