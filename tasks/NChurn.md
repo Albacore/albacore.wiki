@@ -21,6 +21,13 @@ end
 
 # Required Parameters
 
+## Command
+The location of the nchurn.exe application.
+
+```ruby
+c.command = "tools/nchurn/nchurn.exe"
+```
+
 # Optional Parameters
 
 # Guidance
