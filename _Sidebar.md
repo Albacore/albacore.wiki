@@ -32,7 +32,7 @@
  * [[NuGet Push|NuGetPush-Task]]
  * [[NuGet Publish|NugetPublish-Task]]
  * [[NUnit]]
- * [[NuSpec|NuSpec-Task]]
+ * [[NuSpec]]
  * [[Output]]
  * [[PLink]]
  * [[SQLCMD]]
