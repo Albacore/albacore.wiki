@@ -32,12 +32,18 @@ sql.server = "MyServer"
 sql.database = "MyDatabase"
 ```
 
-## Username & Password
+## Username & Password OR Trusted Connection
 The username and password to connect as.
 
 ```ruby
 sql.username = "Someone"
 sql.password = "FooBar"
+```
+
+Or, you can login with Windows integrated security
+
+```ruby
+sql.trusted_connection = true
 ```
 
 ## Variables
