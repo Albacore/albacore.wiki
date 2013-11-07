@@ -28,7 +28,7 @@
  * [[NCover Console]]
  * [[NCover Report]]
  * [[NDepend]]
- * [[NuGet Pack|NuGetPack-Task]]
+ * [[NuGet Pack]]
  * [[NuGet Push|NuGetPush-Task]]
  * [[NuGet Publish|NugetPublish-Task]]
  * [[NUnit]]
