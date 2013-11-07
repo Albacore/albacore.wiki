@@ -1,6 +1,7 @@
 Unzip files in a ZIP archive.
 
 ```ruby
+desc "Unzip this killer archive"
 unzip :unzip do |unzip|
   unzip.file = "archive.zip"
   unzip.destination = File.dirname __FILE__
