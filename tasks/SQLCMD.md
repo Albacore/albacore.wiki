@@ -1,7 +1,7 @@
 Run SQL scripts & commands using SQL Server's sqlcmd.exe application. This task only supports a subset of commonly used commands, please contribute more!
 
 ```ruby
-desc "Create the initial R1 database"
+desc "Create the initial database"
 sqlcmd :create do |sql|
   sql.command = "path/to/sqlcmd.exe"
   sql.server = "MyServer"
