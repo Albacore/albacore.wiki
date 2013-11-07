@@ -3,15 +3,14 @@ Run code coverage analysis through NCover 3's NCover Console app.
 ```ruby
 desc "Run code coverage analysis"
 ncoverconsole :coverage do |c|
-  c.command = "tools/ncover/NCover.Console.exe"
-  c.output = {:xml => "out/coverage.xml"}
-  c.working_directory = "out/coverage"
-  
   nunit = NUnitTestRunner.new
   nunit.command = "tools/nunit/nunit-console.exe"
   nunit.assemblies = ["bin/Release/MySolution.Tests.dll"]
   nunit.options = ["/noshadow"]
 
+  c.command = "tools/ncover/NCover.Console.exe"
+  c.output = {:xml => "out/coverage.xml"}
+  c.working_directory = "out/coverage"
   c.testrunner = nunit
 end
 ```
