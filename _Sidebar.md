@@ -34,7 +34,7 @@
  * [[NUnit]]
  * [[NuSpec|NuSpec-Task]]
  * [[Output]]
- * [[PLink|PLink-Task]]
+ * [[PLink]]
  * [[SQLCmd|SQLCmd-Task]]
  * [[UnZip|UnZip-Task]]
  * [[XBuild|XBuild-Task]]
