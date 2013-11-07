@@ -39,4 +39,4 @@
  * [[UnZip|UnZip-Task]]
  * [[XBuild]]
  * [[XUnit]]
- * [[Zip|Zip-Task]]
+ * [[Zip]]
