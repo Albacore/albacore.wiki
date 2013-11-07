@@ -29,7 +29,7 @@
  * [[NCover Report]]
  * [[NDepend]]
  * [[NuGet Pack]]
- * [[NuGet Push|NuGetPush-Task]]
+ * [[NuGet Push]]
  * [[NuGet Publish|NugetPublish-Task]]
  * [[NUnit]]
  * [[NuSpec]]
