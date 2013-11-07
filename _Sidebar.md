@@ -38,5 +38,5 @@
  * [[SQLCMD]]
  * [[UnZip|UnZip-Task]]
  * [[XBuild]]
- * [[XUnit|XUnit-Task]]
+ * [[XUnit]]
  * [[Zip|Zip-Task]]
