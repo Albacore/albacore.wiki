@@ -1,7 +1,7 @@
 Run tests written with the MSpec test framework.
 
 ```ruby
-desc "MSpec Test Runner Example"
+desc "Run all of the solution's specs"
 mspec :test do |m|
   m.command = "packages/Machine.Specifications.0.5.3.0/tools/mspec-clr4.exe"
   m.assemblies = FileList["bin/Release/*.Tests.dll"]
