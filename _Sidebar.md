@@ -31,7 +31,7 @@
  * [[NuGet Pack|NuGetPack-Task]]
  * [[NuGet Push|NuGetPush-Task]]
  * [[NuGet Publish|NugetPublish-Task]]
- * [[NUnit|NUnit-Task]]
+ * [[NUnit]]
  * [[NuSpec|NuSpec-Task]]
  * [[Output|Output-Task]]
  * [[PLink|PLink-Task]]
