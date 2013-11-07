@@ -33,7 +33,7 @@
  * [[NuGet Publish|NugetPublish-Task]]
  * [[NUnit]]
  * [[NuSpec|NuSpec-Task]]
- * [[Output|Output-Task]]
+ * [[Output]]
  * [[PLink|PLink-Task]]
  * [[SQLCmd|SQLCmd-Task]]
  * [[UnZip|UnZip-Task]]
