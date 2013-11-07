@@ -3,14 +3,14 @@
 
 **Meta & Config**
 
- * [[Build-Server Integration | Build-Server-Integration]]
- * [[Command Line Task Options | Command-Line-Task-Options]]
+ * [[Build-Server Integration|Build-Server-Integration]]
+ * [[Command Line Task Options|Command-Line-Task-Options]]
  * [[Configuration|]]
- * [[Custom Tasks | Custom-Tasks]]
- * [[Logging Options | Logging-Options]]
- * [[Sample Usages | Sample-Usages]]
- * [[Task Arguments and Rakefile Parameters | Task-Arguments-And-Rakefile-Parameters]]
- * [[YAML Configuration | YAMLConfig]]
+ * [[Custom Tasks|Custom-Tasks]]
+ * [[Logging Options|Logging-Options]]
+ * [[Sample Usages|Sample-Usages]]
+ * [[Task Arguments and Rakefile Parameters|Task-Arguments-And-Rakefile-Parameters]]
+ * [[YAML Configuration|YAMLConfig]]
 
 **Tasks**
 
@@ -28,15 +28,15 @@
  * [[NCover Console]]
  * [[NCover Report]]
  * [[NDepend]]
- * [[NuGet Pack | NuGetPack-Task]]  * Create NuGet packages
- * [[NuGet Push | NuGetPush-Task]]  * Push NuGet packages to official MS repo
- * [[NuGet Publish | NugetPublish-Task]]  * Publish NuGet packages
- * [[NUnit | NUnit-Task]]  * Test using NUnit
- * [[NuSpec | NuSpec-Task]]  * Generate a NuSpec file
- * [[Output | Output-Task]]  * File copying and template expansion
- * [[PLink | PLink-Task]]  * SSH into a remote computer and run a command
- * [[SQLCmd | SQLCmd-Task]]  * Run a SQL command as a part of your build process
- * [[UnZip | UnZip-Task]]  * Unzip a directory
- * [[XBuild | XBuild-Task]]  * Run XBuild (will be merged into MsBuild)
- * [[XUnit | XUnit-Task]]  * Test using XUnit
- * [[Zip | Zip-Task]]  * Zip a directory or files
+ * [[NuGet Pack|NuGetPack-Task]]
+ * [[NuGet Push|NuGetPush-Task]]
+ * [[NuGet Publish|NugetPublish-Task]]
+ * [[NUnit|NUnit-Task]]
+ * [[NuSpec|NuSpec-Task]]
+ * [[Output|Output-Task]]
+ * [[PLink|PLink-Task]]
+ * [[SQLCmd|SQLCmd-Task]]
+ * [[UnZip|UnZip-Task]]
+ * [[XBuild|XBuild-Task]]
+ * [[XUnit|XUnit-Task]]
+ * [[Zip|Zip-Task]]
