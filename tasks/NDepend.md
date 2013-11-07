@@ -1,7 +1,8 @@
 Run [static code analysis](http://www.ndepend.com/NDependConsole.aspx) using NDepend's console application, NDepend.Console.exe.
 
 ```ruby
-ndepend :analyse do |n|
+desc "Perform static analysis"
+ndepend :analyze do |n|
   n.command = "tools/ndepend/NDepend.Console.exe"
   n.project_file = "source/NDepend/NDepend.ndproj"
   n.parameters = ["/silent"]
