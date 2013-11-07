@@ -23,7 +23,7 @@
 - [[MSBuild & XBuild|MSBuild]]
 - [[MSpec]]
 - [[MSTest]]
-- [[NAnt | NAnt-Task]] - Run a NAnt script
+- [[NAnt]]
 - [[NChurn | NChurn-Task]] - Calculate per-file churn
 - [[NCover Console | NCoverConsole-Task]] - Run NCover for tests/library
 - [[NCover Reports | NCoverReport-Task]] - Generate a report from a coverage run
