@@ -24,7 +24,7 @@
 - [[MSpec]]
 - [[MSTest]]
 - [[NAnt]]
-- [[NChurn | NChurn-Task]] - Calculate per-file churn
+- [[NChurn]]
 - [[NCover Console | NCoverConsole-Task]] - Run NCover for tests/library
 - [[NCover Reports | NCoverReport-Task]] - Generate a report from a coverage run
 - [[NDepend | NDepend-Task]] - Run NDepend to check static code metrics
