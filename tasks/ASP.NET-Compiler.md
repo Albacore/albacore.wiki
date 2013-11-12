@@ -11,11 +11,8 @@ end
 ```
 
 # Required Parameters
-_(none)_
 
-# Optional Parameters
-
-## Physical Path
+## Physical Path (or...)
 Specifies the physical path of the application to be compiled. If this parameter is missing, the IIS metabase is used to locate the application.
 
 ```ruby
@@ -28,6 +25,8 @@ The virtual path of the application to be compiled. If the Physical Path specifi
 ```ruby
 virtual_path = "/foo"
 ```
+
+# Optional Parameters
 
 ## Target Path
 Specifies the physical path to which the application is compiled. If not specified, the application is precompiled in-place.
