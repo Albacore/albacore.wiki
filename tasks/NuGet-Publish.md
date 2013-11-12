@@ -1,6 +1,7 @@
 Publishes the pushed NuGet package.
 
 ```ruby
+desc "Publish my project's nuget package"
 nugetpublish :publish do |n|
   n.command = "nuget.exe"
   n.id = "myproject"

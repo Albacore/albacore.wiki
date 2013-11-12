@@ -30,7 +30,7 @@
  * [[NDepend]]
  * [[NuGet Pack]]
  * [[NuGet Push]]
- * [[NuGet Publish|NugetPublish-Task]]
+ * [[NuGet Publish]]
  * [[NUnit]]
  * [[NuSpec]]
  * [[Output]]
