@@ -1,32 +1,27 @@
-Publishes the pushed nuget package.
-
-## How to use the NuGetPublish task
+Publishes the pushed NuGet package.
 
 ```ruby
- nugetpublish :nuget_publish do |nuget|
-    nuget.command = "nuget.exe"
-    nuget.id =  "Facebook"
-    nuget.version = "5.0.25.0"
-    nuget.apikey = "...."
-    nuget.source = "http://nuget.gw.symbolsource.org/Public/Nuget"
+nugetpublish :publish do |n|
+  n.command = "nuget.exe"
+  n.id = "myproject"
+  n.version = "1.0.0"
+  n.apikey = "abcsecretxyz"
+  n.source = "http://mynugetgallery.com"
 end
 ```
 
-##Required Properties
+# Required Parameters
 
-**id**
-Nuget package id.
+## ID & Version
+Nuget package id and version.
 
-**version**
-Nuget package version.
+# Optional Parameters
 
-##Optional Parameters
-
-**command**
+## Command
 The location of nuget.exe. (If not specified it will default to nuget.exe and search in the PATH environment variables).
 
-**apikey**
-Api key for the nuget server.
+## API Key
+The secret API key for the nuget server.
 
-**source**
+## Source
 If you want to push to nuget.org ignore this parameter. If you want to push to symbol source set it to "http://nuget.gw.symbolsource.org/Public/Nuget".
