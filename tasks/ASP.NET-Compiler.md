@@ -12,7 +12,7 @@ end
 
 # Required Parameters
 
-## Physical Path (or...)
+## Physical Path
 Specifies the physical path of the application to be compiled. If this parameter is missing, the IIS metabase is used to locate the application.
 
 ```ruby
