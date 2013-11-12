@@ -15,13 +15,6 @@ end
 
 # Required Parameters
 
-## Input File
-The input file is the name and location of an existing file that contains assembly information and attributes to be written to the output file. Each attribute can be overridden using the built in properties of this task.
-
-```ruby
-input_file = "source/CommonAssemblyInfo.cs"
-```
-
 ## Output File
 The output file is the name and location of the file that will have the assembly information and attributes written to it. The file with either be created, or overwritten.
 
@@ -30,6 +23,13 @@ output_file = "source/CommonAssemblyInfo.cs"
 ```
 
 # Optional Parameters
+
+## Input File
+The input file is the name and location of an existing file that contains assembly information and attributes to be written to the output file. Each attribute can be overridden using the built in properties of this task.
+
+```ruby
+input_file = "source/CommonAssemblyInfo.cs"
+```
 
 ## Version, File Version, & Informational Version
 The assembly, file version, and informational version information.
@@ -62,21 +62,15 @@ description = "Builds the Widgets from configuration settings."
 Determines whether or not an assembly is visible to the COM system, through COM interop.
 
 ```ruby
-com_visible = true
+com_visible
 com_guid = "00000000-0000-0000-0000-000000000000"
 ```
 
-## Language & Language Engine
+## Language
 Choose an output language: `F#`, `C#`, `C++.Net`, `VB.Net`
 
 ```ruby
 lanugage = "VB.Net"
-```
-
-Alternatively, provide a language engine explicitly: `FSharpEngine`, `CSharpEngine`, `CppCliEngine`, `VbNetEngine`
-
-```ruby
-lang_engine = VbNetEngine.new
 ```
 
 ## Custom Attributes
