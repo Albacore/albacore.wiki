@@ -135,6 +135,8 @@ custom_data = [
 
 ```ruby
 initial_comments = [
+  "// something required by your company lawyers",
+  "// can go here, like this"
 ]
 ```
 
