@@ -146,9 +146,7 @@ If you have an existing, common assembly info file it probably has all of the co
 
 ```ruby
 assemblyinfo :version do |x|
-  x.input_file = "source/CommonAssemblyInfo.cs"
-  x.output_file = "source/CommonAssemblyInfo.cs"
-  x.version = "1.0.0"
-  x.file_version = "1.0.0"
+  x.input_file = x.output_file = "source/CommonAssemblyInfo.cs"
+  x.version = x.file_version = "1.0.0"
 end
 ```
