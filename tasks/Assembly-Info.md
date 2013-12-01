@@ -1,4 +1,4 @@
-Create or version an `AssemblyInfo` file for all .NET project types. This task includes a set of built-in, optional properties corresponding to commonly set attributes.
+Create or version an Assembly Info file for all .NET project types. This task includes a set of built-in, optional properties corresponding to commonly set attributes.
 
 ```ruby
 desc "Create a sample assembly info file"
