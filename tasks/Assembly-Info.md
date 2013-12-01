@@ -163,12 +163,12 @@ For a mixed solution, you might start by writing each task, but that's not recom
 task :version => [:version_cs, :version_vb]
 
 assemblyinfo :version_cs do |cmd|
-  // ...
+  # ...
 end
 
 assemblyinfo :version_vb do |cmd|
   cmd.language = "VB.Net"
-  // ...
+  # ...
 end
 ```
 
@@ -181,12 +181,12 @@ assemblyinfos.each |file|
   assemblyinfo file do |cmd|
     cmd.input_file = cmd.output_file = file
     cmd.language = "VB.Net" if File.extname(file) == ".vb"
-    // ...
+    # ...
   end
 end
 
-// this task depends on the array of filenames, which we've
-// assigned as the individual task names, above.
+# this task depends on the array of filenames, which we've
+# assigned as the individual task names, above.
 desc "Version all of the assemblies"
 task :version => assemblyinfos
 ```
