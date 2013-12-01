@@ -92,5 +92,12 @@ Turn on compiler optimizations.
 optimize
 ```
 
+## Delay Sign
+The assembly is not fully signed when created.
+
+```ruby
+delay_sign
+```
+
 # Guidance
 _(none)_
