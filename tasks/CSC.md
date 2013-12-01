@@ -99,5 +99,20 @@ The assembly is not fully signed when created.
 delay_sign
 ```
 
+## Main
+The type that contains the entry point.
+
+```ruby
+main = "HelloWorld"
+```
+
+## Key File & Key Container
+The key file and container.
+
+```ruby
+key_file = "path/to/keyfile"
+key_container = "KeyContainer"
+```
+
 # Guidance
 _(none)_
