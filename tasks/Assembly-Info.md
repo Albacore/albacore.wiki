@@ -124,13 +124,6 @@ namespaces = [
 ]
 ```
 
-## Custom Data
-
-```ruby
-custom_data = [
-]
-```
-
 ## Initial Comments
 
 ```ruby
