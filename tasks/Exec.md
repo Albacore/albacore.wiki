@@ -1,4 +1,4 @@
-Run any arbitrary command, with parameters, from your rakefile.
+Run any arbitrary command from your rakefile.
 
 ```ruby
 desc "A description of whatever this command does"
@@ -14,7 +14,7 @@ end
 The command that you wish to use.
 
 ```ruby
-cmd.command = "whatever.exe"
+command = "whatever.exe"
 ```
 
 # Optional Parameters
@@ -23,15 +23,22 @@ cmd.command = "whatever.exe"
 Any valid parameter for your command, as an array.
 
 ```ruby
-cmd.parameters = ["-q", "-s"]
+parameters = ["-q", "-s"]
 ```
 
 ## Working Directory
 A working directory other than the current directory.
 
 ```ruby
-cmd.working_directory = "foo/bar"
+working_directory = "foo/bar"
 ```
 
 # Guidance 
-_(none)_
+
+This task is at the core of all of the tasks that wrap a native application (an `.exe`). So, they all have access to these properties, in case you really need to customize something. For example, if you want to use the msbuild on your environment's `PATH`, you can do this
+
+```ruby
+msbuild :build do |cmd|
+  cmd.command = "msbuild"
+end
+```
