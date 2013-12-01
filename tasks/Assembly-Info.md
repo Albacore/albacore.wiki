@@ -148,7 +148,7 @@ end
 
 ## Different Language Files
 
-If you have mixed or non-default assembly info files, you have to set the appropriate language "engine". Unfortunately, we didn't provide automatic selection (which would be simple, based on these techniques). For one or more non-default files, it's a simple assignment.
+If you have mixed or non-default assembly info files, you have to set the appropriate language "engine". Unfortunately, we didn't provide automatic selection (which would be simple, based on these techniques). For one non-default file, it's a simple assignment.
 
 ```ruby
 assemblyinfo :version do |cmd|
@@ -157,22 +157,22 @@ assemblyinfo :version do |cmd|
 end
 ```
 
-For a mixed solution, you might specify start by writing out all the tasks manually, but that's not recommended.
+For a mixed solution, you might start by writing each task, but that's not recommended.
 
 ```ruby
 task :version => [:version_cs, :version_vb]
 
 assemblyinfo :version_cs do |cmd|
-  cmd.language = "VB.Net"
   // ...
 end
 
 assemblyinfo :version_vb do |cmd|
+  cmd.language = "VB.Net"
   // ...
 end
 ```
 
-You probably want to use a file list glob pattern and create a task per file, assigning the language engine if it's non-default.
+You'll want to use a `FileList` pattern and create a task per file, assigning the language engine if it's non-default.
 
 ```ruby
 assemblyinfos = FileList["source/**/AssemblyInfo.*"]
