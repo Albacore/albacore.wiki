@@ -2,14 +2,14 @@ Create or version an `AssemblyInfo` file for all .NET project types. This task i
 
 ```ruby
 desc "Create a sample assembly info file"
-assemblyinfo :version do |x|
-  x.version = "1.0.0"
-  x.company_name = "ACME"
-  x.product_name = "Foo Suite"
-  x.title = "The Foo Assembly"
-  x.description = "A useful description of the assembly."
-  x.copyright = "(c) 2013 by ACME"
-  x.output_file = "source/AssemblyInfo.cs"
+assemblyinfo :version do |cmd|
+  cmd.version = "1.0.0"
+  cmd.company_name = "ACME"
+  cmd.product_name = "Foo Suite"
+  cmd.title = "The Foo Assembly"
+  cmd.description = "A useful description of the assembly."
+  cmd.copyright = "(c) 2013 by ACME"
+  cmd.output_file = "source/AssemblyInfo.cs"
 end
 ```
 
@@ -140,8 +140,8 @@ initial_comments = [
 If you have an existing, common assembly info file it probably has all of the company, description, and copyright information stored in it already. You probably only want to overwrite the version and file version. Just supply the same filename/location for the input and output file. Any property specified will be overwritten, the rest of the file will remain unchanged.
 
 ```ruby
-assemblyinfo :version do |x|
-  x.input_file = x.output_file = "source/CommonAssemblyInfo.cs"
-  x.version = x.file_version = "1.0.0"
+assemblyinfo :version do |cmd|
+  cmd.input_file = cmd.output_file = "source/CommonAssemblyInfo.cs"
+  cmd.version = cmd.file_version = "1.0.0"
 end
 ```
