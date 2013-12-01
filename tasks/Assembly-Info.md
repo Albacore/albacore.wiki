@@ -9,7 +9,7 @@ assemblyinfo :version do |x|
   x.title = "The Foo Assembly"
   x.description = "A useful description of the assembly."
   x.copyright = "(c) 2013 by ACME"
-  x.output_file = "source/AssemblyInfoExample.cs"
+  x.output_file = "source/AssemblyInfo.cs"
 end
 ```
 
