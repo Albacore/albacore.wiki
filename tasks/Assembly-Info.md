@@ -67,7 +67,7 @@ com_guid = "00000000-0000-0000-0000-000000000000"
 ```
 
 ## Language
-Choose an output language: `F#`, `C#`, `C++.Net`, `VB.Net`
+Choose an output language: `F#`, `C#`, `C++.Net`, `VB.Net`. Defaults to `C#`.
 
 ```ruby
 lanugage = "VB.Net"
@@ -144,4 +144,49 @@ assemblyinfo :version do |cmd|
   cmd.input_file = cmd.output_file = "source/CommonAssemblyInfo.cs"
   cmd.version = cmd.file_version = "1.0.0"
 end
+```
+
+## Different Language Files
+
+If you have mixed or non-default assembly info files, you have to set the appropriate language "engine". Unfortunately, we didn't provide automatic selection (which would be simple, based on these techniques). For one or more non-default files, it's a simple assignment.
+
+```ruby
+assemblyinfo :version do |cmd|
+  cmd.input_file = cmd.output_file = "source/CommonAssemblyInfo.vb"
+  cmd.language = "VB.Net"
+end
+```
+
+For a mixed solution, you might specify start by writing out all the tasks manually, but that's not recommended.
+
+```ruby
+task :version => [:version_cs, :version_vb]
+
+assemblyinfo :version_cs do |cmd|
+  cmd.language = "VB.Net"
+  // ...
+end
+
+assemblyinfo :version_vb do |cmd|
+  // ...
+end
+```
+
+You probably want to use a file list glob pattern and create a task per file, assigning the language engine if it's non-default.
+
+```ruby
+assemblyinfos = FileList["source/**/AssemblyInfo.*"]
+
+assemblyinfos.each |file|
+  assemblyinfo file do |cmd|
+    cmd.input_file = cmd.output_file = file
+    cmd.language = "VB.Net" if File.extname(file) == ".vb"
+    // ...
+  end
+end
+
+// this task depends on the array of filenames, which we've
+// assigned as the individual task names, above.
+desc "Version all of the assemblies"
+task :version => assemblyinfos
 ```
