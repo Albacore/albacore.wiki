@@ -43,14 +43,14 @@ updateable
 ```
 
 ## Force
-The task will overwrite the target directory if it already exists. Existing contents are lost. 
+Overwrite the target directory if it already exists, existing contents are lost. 
 
 ```ruby
 force
 ```
 
 ## Clean
-The precompiled application will be built clean. Any previously compiled components will be recompiled. 
+The application will be built clean. Any previously compiled components will be recompiled. 
 
 ```ruby
 clean
