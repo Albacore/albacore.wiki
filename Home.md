@@ -54,18 +54,16 @@ Most .NET projects have a shared `AssemblyInfo.cs` project where all of the stat
 
 ```ruby
 desc "Increment the file and assembly version"
-assemblyinfo :version do |asm|
-  asm.version = "1.0.0"
-  asm.file_version = "1.0.0"
-  asm.input_file = "AssemblyInfo.cs"
-  asm.output_file = "AssemblyInfo.cs"
+assemblyinfo :version do |cmd|
+  cmd.version = cmd.file_version = "1.0.0"
+  cmd.input_file = cmd.output_file = "source/AssemblyInfo.cs"
 end
 ```
 
 Obviously, we don't want the version number to be static. You may use [one of the Ruby gems][5] that provide version management in a `VERSION` file. You would assign the version to the gem's method.
 
 ```ruby
-asm.version = bump_version.to_s
+version = bump_version.to_s
 ```
 
 Or, maybe your build server manages your build number and you incorporate that into an overall version number. You can pass that to your rake command as an environment variable, right on the command line.
@@ -77,7 +75,7 @@ Or, maybe your build server manages your build number and you incorporate that i
 And read it off in your task
 
 ```ruby
-asm.version = ENV["version"] || "some.default.version.number"
+version = ENV["version"] || "some.default.version.number"
 ```
 
 ### Building
@@ -86,10 +84,10 @@ We'll do a basic Release configuration build using the `msbuild` task, which she
 
 ```ruby
 desc "Build the solution in the Release configuration"
-msbuild :build do |msb|
-  msb.solution = "MySolution.sln"
-  msb.targets = [:Clean, :Build]
-  msb.properties = {:Configuration => "Release"}
+msbuild :build do |cmd|
+  cmd.solution = "MySolution.sln"
+  cmd.targets = [:Clean, :Build]
+  cmd.properties = {Configuration: "Release"}
 end
 ```
 
@@ -99,16 +97,17 @@ Now, let's test those compiled assemblies. The `nunit` task knows how to generat
 
 ```ruby
 desc "Run all of the nunit test assemblies"
-nunit :test do |nunit|
-  nunit.command = "path/to/nunit-console.exe"
-  nunit.assemblies = FileList["**/bin/Release/*.Tests.dll"]
+nunit :test do |cmd|
+  cmd.command = "path/to/nunit-console.exe"
+  cmd.assemblies = FileList["**/bin/Release/*.Tests.dll"]
+  cmd.parameters = ["/nologo", "/noresults"]
 end
 ```
 
 But, wait, you shouldn't (and in some cases, can't) test without first building the assemblies. So, let's add the dependency.
 
 ```ruby
-nunit :test => [:build] do |nunit|
+nunit :test => [:build] do |cmd|
 ```
 
 ### Summary
@@ -121,24 +120,23 @@ require "albacore"
 task :default => [:version, :build, :test]
 
 desc "Increment the file and assembly version"
-assemblyinfo :version do |asm|
-  asm.version = ENV["version"] || "1.0.0"
-  asm.file_version = asm.version
-  asm.input_file = "AssemblyInfo.cs"
-  asm.output_file = asm.input_file
+assemblyinfo :version do |cmd|
+  cmd.version = cmd.file_version = ENV["version"] || "1.0.0"
+  cmd.input_file = cmd.output_file = "AssemblyInfo.cs"
 end
 
 desc "Build the solution in the Release configuration"
-msbuild :build do |msb|
-  msb.solution = "MySolution.sln"
-  msb.targets = [:Clean, :Build]
-  msb.properties = {:Configuration => "Release"}
+msbuild :build do |cmd|
+  cmd.solution = "MySolution.sln"
+  cmd.targets = [:Clean, :Build]
+  cmd.properties = {Configuration: "Release"}
 end
 
 desc "Run all of the nunit test assemblies"
-nunit :test => [:build] do |nunit|
-  nunit.command = "path/to/nunit-console.exe"
-  nunit.assemblies = FileList["**/bin/Release/*.Tests.dll"]
+nunit :test => [:build] do |cmd|
+  cmd.command = "path/to/nunit-console.exe"
+  cmd.assemblies = FileList["**/bin/Release/*.Tests.dll"]
+  cmd.parameters = ["/nologo", "/noresults"]
 end
 ```
 
