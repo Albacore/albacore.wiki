@@ -87,7 +87,7 @@ desc "Build the solution in the Release configuration"
 msbuild :build do |cmd|
   cmd.solution = "MySolution.sln"
   cmd.targets = [:Clean, :Build]
-  cmd.properties = {Configuration: "Release"}
+  cmd.properties = {:Configuration => "Release"}
 end
 ```
 
@@ -129,7 +129,7 @@ desc "Build the solution in the Release configuration"
 msbuild :build do |cmd|
   cmd.solution = "MySolution.sln"
   cmd.targets = [:Clean, :Build]
-  cmd.properties = {Configuration: "Release"}
+  cmd.properties = {:Configuration => "Release"}
 end
 
 desc "Run all of the nunit test assemblies"
