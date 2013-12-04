@@ -67,11 +67,11 @@ Sets the msbuild logging verbosity: `q[uiet]`, `m[inimal]`, `n[ormal]`, `d[etail
 verbosity = :minimal
 ```
 
-## Logger Module
+## Logger
 Sets the msbuild logger. Here is a common setting for the TeamCity msbuild logger (notice the Windows directory separator backslashes are _necessary_ here because they're passed into the logger using Reflection).
 
 ```ruby
-logger_module = "JetBrains.BuildServer.MSBuildLoggers.MSBuildLogger,C:\TeamCity\buildAgent\plugins\dotnetPlugin\bin\JetBrains.BuildServer.MSBuildLoggers.dll"
+logger = "JetBrains.BuildServer.MSBuildLoggers.MSBuildLogger,C:\TeamCity\buildAgent\plugins\dotnetPlugin\bin\JetBrains.BuildServer.MSBuildLoggers.dll"
 ```
 
 ## No Logo
