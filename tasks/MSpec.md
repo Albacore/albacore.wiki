@@ -40,3 +40,11 @@ The path for an HTML formatted test run report.
 ```ruby
 html_output = "bin/test-report.html"
 ```
+
+# Guidance
+
+Other mspec command-line runner switches can be provided via the `parameters` general property
+
+```ruby
+parameters = ["--teamcity"]
+```
