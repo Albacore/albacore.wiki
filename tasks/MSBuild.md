@@ -82,25 +82,22 @@ no_logo
 ```
 
 ## Other Switches
-There are many other command line options in msbuild.exe that are either plain switches, like
-
-```batch
-/noconsolelogger
-```
-
-or switches with values, like
+There are several other command line parameters that require values, like
 
 ```batch
 /toolsVersion:3.5
 ```
 
-You can provide a hash of these switches and their values as primitives or strings. Items with `true` values will be turned into "plain" switches.
+We don't want to support all of them, and you _could_ use the general `parameters` array, like this
 
 ```ruby
-other_switches = {
-  :noconsolelogger => true, 
-  :toolsVersion => 3.5
-}
+parameters = ["/toolsVersion:3.5"]
+```
+
+But we also provide a hash syntax
+
+```ruby
+other_switches = {:toolsVersion => 3.5}
 ```
 
 # Guidance
