@@ -21,7 +21,7 @@ command = File.join(ENV["VS100COMNTOOLS"], "../IDE/mstest.exe")
 The assemblies to test, accepts a single or multiple item array or a Rake `FileList`.
 
 ```ruby
-assemblies = ["bin/Release/Foo.Tests.dll", "bin/Release/Bar.Tests.dll]
+assemblies = ["bin/Release/Foo.Tests.dll", "bin/Release/Bar.Tests.dll"]
 ```
 
 or
