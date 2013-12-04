@@ -113,3 +113,6 @@ The directory to load SQL scripts specified by migrations from.
 ```ruby
 script_directory = "db/migrations"
 ```
+
+# Guidance
+_(none)_
