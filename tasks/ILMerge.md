@@ -4,8 +4,8 @@ ILMerge is a utility from Microsoft Research for merging multiple .NET assemblie
 desc "Merge A & B into the Master assembly"
 ilmerge :merge => [:build] do |cmd|
   cmd.command = "tools/ILMerge/ILMerge.exe"
-  cmd.assemblies = ["bin/AssemblyA.dll", "bin/AssemblyB.dll"]
-  cmd.output = "bin/Master.dll"
+  cmd.assemblies = ["bin/Release/AssemblyA.dll", "bin/Release/AssemblyB.dll"]
+  cmd.output = "bin/Release/Master.dll"
 end
 ```
 
@@ -42,4 +42,11 @@ target_platform = "v4"
 ```
 
 # Guidance
-_(none)_
+
+## Wildcards
+
+Ilmerge supports it's own wildcard matching if you provide the `/wildcard` switch and a glob-pattern in one of the `assemblies`. However, we don't support that switch yet, so use Rake `FileList`, which automatically expand to full paths (working around the need to support the wildcard switch, for now).
+
+```ruby
+assembiles = FileList["source/**/bin/Release/Foo*.dll"]
+```
