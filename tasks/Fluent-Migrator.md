@@ -61,7 +61,7 @@ verbose
 Output generated SQL to a file. Use the output filename to control the filename, otherwise `<assemblyname>.sql` is the default.
 
 ```ruby
-output = true
+output
 output_filename = "bin/migrations/migrate.sql"
 ```
 
