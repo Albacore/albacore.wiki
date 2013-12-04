@@ -1,11 +1,11 @@
-Simplify calling msbuild.exe
+Simplify calling msbuild.exe to build solutions, projects, and targets files.
 
 ```ruby
 desc "Run a simple clean/build"
-msbuild :msbuild do |b|
-  b.solution = "MySolution.sln"
-  b.targets = [:Clean, :Build]
-  b.properties = {:Configuration => "Debug"}
+msbuild :build do |cmd|
+  cmd.solution = "MySolution.sln"
+  cmd.targets = [:Clean, :Build]
+  cmd.properties = {:Configuration => "Debug"}
 end
 ```
 
@@ -15,7 +15,7 @@ end
 This is the solution, project, or target/tasks file that you are going to build or run a task from.
 
 ```ruby
-b.solution = "MySolution.sln"
+solution = "MySolution.sln"
 ```
 
 # Optional Parameters
@@ -24,14 +24,14 @@ b.solution = "MySolution.sln"
 You can specify any valid target(s) as an array. The order you write them is the order they are passed to msbuild and it's in charge of execution order.
 
 ```ruby
-b.targets = [:Rebuild]
+targets = [:Rebuild]
 ```
 
 ## Properties
 You can specify any valid MSBuild command line property, here, as a hash literal. The most common are `configuration`, `platform`, and `outputpath`, but are completely optional, so do not have built-in properties.
 
 ```ruby
-b.properties = {
+properties = {
   :Configuration => "Release",
   :Platform => "Any CPU",
   :OutputPath => (File.expand_path "bin/Release")
@@ -41,7 +41,7 @@ b.properties = {
 When using comma separated property values in JRuby
 
 ```ruby
-b.properties = {:NoWarn => "0067,0105"}
+properties = {:NoWarn => "0067,0105"}
 ```
 
 it may yield an error 
@@ -51,28 +51,28 @@ it may yield an error
 Spaces may be substituted as a workaround.
 
 ```ruby
-b.properties = {:NoWarn => "0067 0105"}
+properties = {:NoWarn => "0067 0105"}
 ```
 
 ## Verbosity
 Sets the msbuild logging verbosity: `q[uiet]`, `m[inimal]`, `n[ormal]`, `d[etailed]`, and `diag[nostic]`.
 
 ```ruby
-b.verbosity = :minimal
+verbosity = :minimal
 ```
 
 ## Logger Module
-Sets the msbuild logger. Here is a common setting for the TeamCity msbuild logger (notice the Windows directory separator backslashes are ok here).
+Sets the msbuild logger. Here is a common setting for the TeamCity msbuild logger (notice the Windows directory separator backslashes are _necessary_ here because they're passed into the logger using Reflection).
 
 ```ruby
-b.loggermodule = "JetBrains.BuildServer.MSBuildLoggers.MSBuildLogger,C:\TeamCity\buildAgent\plugins\dotnetPlugin\bin\JetBrains.BuildServer.MSBuildLoggers.dll"
+logger_module = "JetBrains.BuildServer.MSBuildLoggers.MSBuildLogger,C:\TeamCity\buildAgent\plugins\dotnetPlugin\bin\JetBrains.BuildServer.MSBuildLoggers.dll"
 ```
 
 ## No Logo
 Hides the startup banner and copyright message.
 
 ```ruby
-b.nologo
+no_logo
 ```
 
 ## Other Switches
@@ -91,13 +91,11 @@ or switches with values, like
 You can provide a hash of these switches and their values as primitives or strings. Items with `true` values will be turned into "plain" switches.
 
 ```ruby
-b.other_switches = {
+other_switches = {
   :noconsolelogger => true, 
   :toolsVersion => 3.5
 }
 ```
 
 # Guidance
-
-## Specify .NET Version
-You can specify the location of the MSBuild.exe that you wish to use. If you do not provide a location, then the task will default to using the MSBuild.exe that is included in the .NET 4.0 Framework.
+_(none)_
