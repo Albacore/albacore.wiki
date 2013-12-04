@@ -2,7 +2,7 @@ Run tests written with the MSpec test framework.
 
 ```ruby
 desc "Run all of the solution's specs"
-mspec :test do |cmd|
+mspec :test => [:build] do |cmd|
   cmd.command = "packages/Machine.Specifications.0.5.3.0/tools/mspec-clr4.exe"
   cmd.assemblies = FileList["bin/Release/*.Tests.dll"]
 end
