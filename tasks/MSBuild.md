@@ -43,7 +43,8 @@ Remember, these are the built-in or custom-defined msbuild properties that get p
 > msbuild ... /p:Configuration="Release" /p:Platform="Any CPU"
 ```
 
-When using comma separated property values in JRuby
+## JRuby Comma Separated Properties
+When using comma separated property values in JRuby, like
 
 ```ruby
 properties = {:NoWarn => "0067,0105"}
