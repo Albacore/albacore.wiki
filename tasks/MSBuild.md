@@ -28,7 +28,7 @@ targets = [:Rebuild]
 ```
 
 ## Properties
-You can specify any valid MSBuild command line property, here, as a hash literal. The most common are `configuration`, `platform`, and `outputpath`, but are completely optional, so do not have built-in properties.
+You can specify any valid MSBuild property, here, as a hash literal. The most common are `configuration`, `platform`, and `outputpath`, but are completely optional, so do not have built-in properties.
 
 ```ruby
 properties = {
@@ -36,6 +36,12 @@ properties = {
   :Platform => "Any CPU",
   :OutputPath => (File.expand_path "bin/Release")
 }
+```
+
+Remember, these are the built-in or custom-defined msbuild properties that get passed into the `/p:` or `/properties:` parameter. This will create something like the following on the command-line
+
+```cmd
+> msbuild ... /p:"Configuration=Release;Platform=Any CPU;OutputPath=x:/bin/Release"
 ```
 
 When using comma separated property values in JRuby
