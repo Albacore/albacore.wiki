@@ -2,11 +2,11 @@ Call NAnt tasks from within your rakefile.
 
 ```ruby
 desc "Run a sample build"
-nant :build do |n|
-  n.command = "tools/nant/nant.exe"
-  n.build_file = "MySolution.build"
-  n.properties = {:debug => true, "build.mode" => :fast}
-  n.targets = [:Clean, :Build, :Specs]
+nant :build do |cmd|
+  cmd.command = "tools/nant/nant.exe"
+  cmd.build_file = "MySolution.build"
+  cmd.properties = {:debug => true, "build.mode" => :fast}
+  cmd.targets = [:Clean, :Build, :Specs]
 end
 ```
 
@@ -16,7 +16,7 @@ end
 The location of the nant.exe.
 
 ```ruby
-n.command = "tools/nant/nant.exe"
+command = "tools/nant/nant.exe"
 ```
 
 # Optional Parameters
@@ -25,19 +25,29 @@ n.command = "tools/nant/nant.exe"
 The nant build file that specifies the target(s) you want to run. If you don't provide a valid nant build file, nant will try to use the first *.build file it finds in the current directory.
 
 ```ruby
-n.build_file = "MySolution.build"
+build_file = "MySolution.build"
 ```
 
 ## Properties
 Any valid NAnt command line property, as a hash literal.
 
 ```ruby
-n.properties = {:foo => "futz", :bar => "batz"}
+properties = {:foo => "futz", :bar => "batz"}
 ```
 
 ## Targets
 Any valid target for your NAnt build file, as an array.
 
 ```ruby
-n.targets = [:rebuild]
+targets = [:rebuild]
 ```
+
+## No Logo
+Hide the startup banner.
+
+```ruby
+no_logo
+```
+
+# Guidance
+_(none)_
