@@ -29,3 +29,22 @@ or
 ```ruby
 assemblies = FileList["bin/Release/*.Tests.dll"]
 ```
+
+# Optional Parameters
+
+## Tests
+A list of tests to run.
+
+```ruby
+tests = ["FooTest", "BarTest"]
+```
+
+## No Logo
+Hide the startup banner.
+
+```ruby
+no_logo
+```
+
+# Guidance
+_(none)_
