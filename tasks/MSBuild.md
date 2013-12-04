@@ -34,14 +34,13 @@ You can specify any valid MSBuild property, here, as a hash literal. The most co
 properties = {
   :Configuration => "Release",
   :Platform => "Any CPU",
-  :OutputPath => (File.expand_path "bin/Release")
 }
 ```
 
 Remember, these are the built-in or custom-defined msbuild properties that get passed into the `/properties:` parameter. This task will create one, quoted property parameter per key/value pair.
 
 ```cmd
-> msbuild ... /p:Configuration="Release" /p:Platform="Any CPU" /p:OutputPath="x:/bin/Release"
+> msbuild ... /p:Configuration="Release" /p:Platform="Any CPU"
 ```
 
 When using comma separated property values in JRuby
