@@ -14,7 +14,7 @@ end
 The mstest executable location varies between versions of Visual Studio and platform. In general, it can be located using the environment variable corresponding to your version of Visual Studio... `VSXXXCOMNTOOLS`.
 
 ```ruby
-command = File.join ENV["VS100COMNTOOLS"], "../IDE/mstest.exe"
+command = File.join(ENV["VS100COMNTOOLS"], "../IDE/mstest.exe")
 ```
 
 ## Assemblies
