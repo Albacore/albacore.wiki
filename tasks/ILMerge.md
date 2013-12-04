@@ -33,7 +33,13 @@ m.output = "bin/Master.dll"
 ```
 
 # Optional Parameters
-_(none)_
+
+## Target Platform
+Set the target platform, we don't know the full list of allowed values.
+
+```ruby
+target_platform = "v4"
+```
 
 # Guidance
 _(none)_
