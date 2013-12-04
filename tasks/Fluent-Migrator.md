@@ -1,7 +1,7 @@
 [FluentMigrator](https://github.com/schambers/fluentmigrator) is a database migration framework for .NET written in C#.
 
 ```ruby
-desc "Migrate db to latest version."
+desc "Migrate db to latest version"
 fluentmigrator :migrate => [:build] do |cmd|
   cmd.command = "path/to/migrate.exe"
   cmd.provider = "postgres"
