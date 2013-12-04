@@ -42,3 +42,7 @@ msbuild :build do |cmd|
   cmd.command = "msbuild"
 end
 ```
+
+## Use Framework Version
+
+_talk about the `use` method that accepts various framework identifiers and is used to find installation paths_
