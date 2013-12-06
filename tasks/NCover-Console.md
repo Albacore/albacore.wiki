@@ -11,7 +11,7 @@ ncoverconsole :coverage => [:build] do |cmd|
   cmd.command = "tools/ncover/NCover.Console.exe"
   cmd.output = {:xml => "out/coverage.xml"}
   cmd.working_directory = "out/coverage"
-  cmd.testrunner = nunit
+  cmd.test_runner = nunit
 end
 ```
 
@@ -33,19 +33,31 @@ nunit.command = "tools/nunit/nunit-console.exe"
 nunit.assemblies = ["bin/Release/MySolution.Tests.dll"]
 nunit.parameters = ["/noshadow"]
 
-testrunner = nunit
+test_runner = nunit
 ```
 
 # Optional Parameters
 
 ## Output
-The coverage output type and location: `:xml`, `:html`.
+The coverage output type and location, relative to the working directory: `:xml`, `:html`.
 
 ```ruby
 output = {:xml => "coverage.xml"}
 ```
 
-If you do not provide an `:xml` filename, a "coverage.xml" file will be produced in the current folder. If you do not provide an `:html` filename, no report will be generated. If you only specify a folder and do not provide a specific file name for the report, a "fullcoveragereport.html" file will be generated.
+If you do not provide an `:xml` file name, a "coverage.xml" file will be produced in the current folder. If you do not provide an `:html` file name, no report will be generated. If you only specify a folder and do not provide a specific file name for the report, a "fullcoveragereport.html" file will be generated.
+
+Not providing a value looks like an empty string or `nil`
+
+```ruby
+output = {:xml => ""}
+```
+
+or 
+
+```ruby
+output = {:xml => nil}
+```
 
 ## Working Directory
 You can set the working directory that NCover will use, with this option. This will help to ensure that files produced by the running tasks will be placed into the specified folder.
