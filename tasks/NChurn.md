@@ -93,6 +93,6 @@ include = "foo"
 Typically, under CI, you would want to use XML reporting with an XSLT, either one of your own or one provided.
 
 ```ruby
-report_as :xml
+report_as = :xml
 output = "out/churn.xml"
 ```
