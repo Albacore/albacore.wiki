@@ -4,7 +4,6 @@ Run [NChurn](http://github.com/jondot/nchurn) on your repository. This task can 
 desc "Check the churn on this repository"
 nchurn :churn do |c|
   c.command = "tools/nchurn/nchurn.exe"
-  c.working_directory = "."
   c.input "file.txt"
   c.output "out/churn-#{version}.txt"
   c.from (DateTime.now - 3) #=> 3 days ago
