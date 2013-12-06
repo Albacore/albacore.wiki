@@ -47,17 +47,7 @@ output = {:xml => "coverage.xml"}
 
 If you do not provide an `:xml` file name, a "coverage.xml" file will be produced in the current folder. If you do not provide an `:html` file name, no report will be generated. If you only specify a folder and do not provide a specific file name for the report, a "fullcoveragereport.html" file will be generated.
 
-Not providing a value looks like an empty string or `nil`
-
-```ruby
-output = {:xml => ""}
-```
-
-or 
-
-```ruby
-output = {:xml => nil}
-```
+Not providing a value means assigning an empty string or `nil`.
 
 ## Working Directory
 You can set the working directory that NCover will use, with this option. This will help to ensure that files produced by the running tasks will be placed into the specified folder.
