@@ -56,34 +56,38 @@ You can set the working directory that NCover will use, with this option. This w
 working_directory = "out/coverage"
 ```
 
-## Cover Assemblies
-An array of [assemblies to cover](http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#ias), using some basic regular expression syntax. 
+## Include Assemblies & Exclude Assemblies
+An array of [assemblies to cover](http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#ias), using some basic pattern matching (see the docs for more details). 
 
-```ruby
-cover_assemblies("MyProject.*", "MyOtherStuff.*")
 ```
-
-Or a simple array, with globbing
-
-```ruby
-cover_assemblies = ["MyProject.*", "MyOtherStuff.*"]
+include_assemblies = ["MyProject.*", "MyOtherStuff.*"]
+exclude_assemblies = ["DontUseThis.*"]
 ```
 
 Or a Rake `FileList`
 
 ```ruby
-cover_assemblies = FileList["**/bin/Release/MyProject.*.dll"]
+include_assemblies = FileList["**/bin/Release/MyProject.*.dll"]
 ```
 
-## Exclude Assemblies
-An array of [assemblies to ignore](http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#eas) in the coverage output, following the same rules as the cover assemblies property, above. This feature is only available if you are using NCover Complete.
-
-## Exclude Attributes
+## Include Attributes & Exclude Attributes
 An array of [attributes to ignore](http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#ea) in the coverage analysis. This can be assigned in the same way as the cover assemblies property, above. Namespaces, Classes, and Methods with an attribute that matches one of the regular expressions will be excluded from coverage.
+
+```ruby
+include_attributes = ["foo", "bar"]
+exclude_attributes = ["baz"]
+```
 
 ## Coverage
 The [types of coverage analysis](http://docs.ncover.com/ref/3-0/ncover-console/command-line/profiling-options#ct): `:Branch`, `:Symbol`, `:MethodVisits`, `:CyclomaticComplexity`.
 
 ```ruby
 coverage = [:Branch]
+```
+
+## No Registration
+Do not temporarily register the NCover DLL for the current user.
+
+```ruby
+no_registration
 ```
