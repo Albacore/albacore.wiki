@@ -2,7 +2,7 @@ Verify minimum code coverage and get more detailed reports for your CI build, th
 
 ```ruby
 desc "Check code coverage stats"
-ncoverreport :coveragereport => [:coverage] do |cmd|
+ncoverreport :coveragereport => [:build, :coverage] do |cmd|
   report = NCover::FullCoverageReport.new
   report.output_path = "out"
 
