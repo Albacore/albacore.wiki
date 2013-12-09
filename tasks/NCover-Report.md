@@ -47,11 +47,16 @@ reports = [report]
 ## Required Coverage
 The required level of code coverage for the various metrics that NCover supports: `NCover::SymbolCoverage`, `NCover::BranchCoverage`, `NCover::MethodCoverage`, and `NCover::CyclomaticComplexity`. 
 
+```ruby
+required_coverage = []
+```
+
  * Symbol, branch, & method coverage should have a `:minimum` value. If none is specified, zero (0) is assumed, which will allow any level of coverage to pass. If the minimum is not met, the task will fail. 
 
  * Cyclomatic complexity requires a `:maximum` value that, if not met, fails the task.
 
  * You may specify a coverage `:item_type`: `:View`, `:Namespace`, `:Module`, `Class`. The default, `:View`, aggregates all coverage data into a single value and reports on it directly.
+
 
 # Optional Parameters
 
