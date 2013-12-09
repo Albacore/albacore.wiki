@@ -52,3 +52,14 @@ The required level of code coverage for the various metrics that NCover supports
  * Cyclomatic complexity requires a `:maximum` value that, if not met, fails the task.
 
  * You may specify a coverage `:item_type`: `:View`, `:Namespace`, `:Module`, `Class`. The default, `:View`, aggregates all coverage data into a single value and reports on it directly.
+
+# Optional Parameters
+
+## Filters
+
+```ruby
+filters = []
+```
+
+# Guidance 
+_(none)_
