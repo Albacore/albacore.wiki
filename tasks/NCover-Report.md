@@ -31,12 +31,26 @@ coverage_files = ["out/coverage.xml"]
 ```
 
 ## Reports
-An array of reports that you want to run against the specified coverage files. You can run multiple reports in a single execution. Reports include (HTML only): `NCover::FullCoverageReport` & `NCover::SummaryReport`.
+The reports that you want to run against the specified coverage files: `NCover::FullCoverageReport` & `NCover::SummaryReport`.
 
 ```ruby
 reports = [
   NCover::FullCoverageReport.new(:output_path => "out")
 ]
+```
+
+### Output Path
+The path for this report.
+
+```ruby
+:output_path => "out"
+```
+
+### Report Type
+The report type: `:Html` & `:Xml`. This is already set in the concrete report types provided.
+
+```ruby
+:report_type => :Html
 ```
 
 ## Required Coverage
