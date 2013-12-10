@@ -3,17 +3,13 @@ Verify minimum code coverage and get more detailed reports for your CI build, th
 ```ruby
 desc "Check code coverage stats"
 ncoverreport :coveragereport => [:build, :coverage] do |cmd|
-  report = NCover::FullCoverageReport.new
-  report.output_path = "out"
-
   cmd.command = "tools/ncover/NCover.Reporting.exe"
   cmd.coverage_files = ["out/coverage.xml"]
-  cmd.reports = [report]
+  cmd.reports = [
+    NCover::FullCoverageReport.new(:output_path => "out")
+  ]
   cmd.required_coverage = [
-    NCover::SymbolCoverage.new(:minimum => 90),
     NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class),
-    NCover::MethodCoverage.new(:minimum => 100),
-    NCover::CyclomaticComplexity.new(:maximum => 30, :item_type => :Class)
   ]
 end
 ```
@@ -38,25 +34,41 @@ coverage_files = ["out/coverage.xml"]
 An array of reports that you want to run against the specified coverage files. You can run multiple reports in a single execution. Reports include (HTML only): `NCover::FullCoverageReport` & `NCover::SummaryReport`.
 
 ```ruby
-report = NCover::FullCoverageReport.new
-report.output_path = "out"
-
-reports = [report]
+reports = [
+  NCover::FullCoverageReport.new(:output_path => "out")
+]
 ```
 
 ## Required Coverage
-The required level of code coverage for the various metrics that NCover supports: `NCover::SymbolCoverage`, `NCover::BranchCoverage`, `NCover::MethodCoverage`, and `NCover::CyclomaticComplexity`. 
+The required level of code coverage: `NCover::SymbolCoverage`, `NCover::BranchCoverage`, `NCover::MethodCoverage`, and `NCover::CyclomaticComplexity`. Properties may be passed in the constructor as a hash parameter
 
 ```ruby
-required_coverage = []
+required_coverage = [
+  NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class)
+  NCover::CyclomaticComplexity.new(:maximum => 50, :item_type => :Class)
+]
 ```
 
- * Symbol, branch, & method coverage should have a `:minimum` value. If none is specified, zero (0) is assumed, which will allow any level of coverage to pass. If the minimum is not met, the task will fail. 
+### Minimum
+The minimum code coverage to meet or the task will fail, the default is zero (0). Applicable for Symbol, Branch, and Method coverage.
 
- * Cyclomatic complexity requires a `:maximum` value that, if not met, fails the task.
+```ruby
+:minimum => 90
+```
 
- * You may specify a coverage `:item_type`: `:View`, `:Namespace`, `:Module`, `Class`. The default, `:View`, aggregates all coverage data into a single value and reports on it directly.
+### Maximum
+The maximum complexity allowed or the task will fail. Applicable only to Cyclomatic Complexity.
 
+```ruby
+:maximum => 50
+```
+
+### Item Type
+How the coverage data is aggregated and reported: `:View` (default), `:Namespace`, `:Module`, `Class`. Applicable to all coverage types.
+
+```ruby
+:item_type => :Class
+```
 
 # Optional Parameters
 
