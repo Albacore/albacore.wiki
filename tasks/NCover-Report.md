@@ -87,9 +87,33 @@ How the coverage data is aggregated and reported: `:View` (default), `:Namespace
 # Optional Parameters
 
 ## Filters
+Post-coverage exclusions for filtering the coverage results: `NCover::AssemblyFilter`, `NCover::NamespaceFilter`, `NCover::ClassFilter`, `NCover::MethodFilter`, & `NCover::DocumentFilter`.
 
 ```ruby
-filters = []
+filters = [
+  NCover::AssemblyFilter.new(:filter => "myproject\\*")
+]
+```
+
+### Filter
+The text, wildcard pattern, or regex content for the filter.
+
+```ruby
+:filter => "myproject\\*"
+```
+
+### Filter Type
+The filter type: `:exclude` (default), `:include` (only in NCover Complete).
+
+```ruby
+:filter_type => :exclude
+```
+
+### Is Regex
+Tells NCover if the filter data is a regexp: `true` or `false` (default).
+
+```ruby
+:is_regex => true
 ```
 
 # Guidance 
