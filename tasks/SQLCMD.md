@@ -25,7 +25,7 @@ command = "path/to/sqlcmd.exe"
 # Optional Parameters
 
 ## Server & Database
-The name of the server and database to connect to and use.
+The name of the server and database to connect to and use. By default, sqlcmd uses the default instance on localhost.
 
 ```ruby
 server = "myserver"
@@ -46,7 +46,7 @@ username = "Someone"
 password = "FooBar"
 ```
 
-Or, you can login with Windows integrated security
+Or, you can login with Windows integrated security. Without any authentication parameters, sqlcmd uses a trusted connection implicitly, so this is often not required at all.
 
 ```ruby
 trusted_connection
