@@ -32,6 +32,12 @@ server = "MyServer"
 database = "MyDatabase"
 ```
 
+If you have to pass an instance name, it requires a backslash. So, it must be escaped, by using a double-backslash.
+
+```ruby
+server = "myserver\\myinstance"
+```
+
 ## Username & Password OR Trusted Connection
 The username and password to connect as.
 
