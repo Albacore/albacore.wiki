@@ -4,10 +4,10 @@ Run SQL scripts & commands using SQL Server's sqlcmd.exe application. This task 
 desc "Create the initial database"
 sqlcmd :create do |cmd|
   cmd.command = "path/to/sqlcmd.exe"
-  cmd.server = "MyServer"
-  cmd.database = "MyDatabase"
-  cmd.username = "MyUser"
-  cmd.password = "SecretPassword"
+  cmd.server = "myserver"
+  cmd.database = "somedatabase"
+  cmd.username = "username"
+  cmd.password = "password"
   cmd.variables = {:db_name => "Albacore"}
   cmd.scripts = ["create.sql", "update.sql"]
 end
@@ -28,8 +28,8 @@ command = "path/to/sqlcmd.exe"
 The name of the server and database to connect to and use.
 
 ```ruby
-server = "MyServer"
-database = "MyDatabase"
+server = "myserver"
+database = "somedatabase"
 ```
 
 If you have to pass an instance name, it requires a backslash. So, it must be escaped, by using a double-backslash.
