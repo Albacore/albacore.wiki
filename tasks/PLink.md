@@ -42,7 +42,7 @@ commands = [
 # Optional Parameters
 
 ## Port
-The port on the remote host to connect to.
+The port on the remote host to connect to (`22`, by default)
 
 ```ruby
 port = 1234
