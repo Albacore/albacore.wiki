@@ -5,6 +5,8 @@ desc "Run all nunit tests"
 nunit :test => [:build] do |cmd|
   cmd.command = "tools/nunit/nunit-console.exe"
   cmd.assemblies = ["bin/Release/MyTests.dll"]
+  cmd.results_path = "out/test-report.xml"
+  cmd.no_logo
 end
 ```
 
