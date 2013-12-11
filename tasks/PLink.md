@@ -62,5 +62,12 @@ The path to the key for connecting securely to the remote host.
 key = "path/to/keyfile"
 ```
 
+## Verbose
+Run plink with verbose output.
+
+```ruby
+verbose
+```
+
 # Guidance
 _(none)_
