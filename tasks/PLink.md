@@ -7,7 +7,7 @@ plink :unpack do |cmd|
   cmd.port = "1234"
   cmd.user = "username"
   cmd.key = "path/to/keyfile"
-  cmd.remote_commands = [
+  cmd.commands = [
     "cd /webapp/", 
     "unzip website.zip"
   ]
@@ -30,11 +30,11 @@ The remote host to connect to.
 host = "mywebserver"
 ```
 
-## Remote Commands
+## Commands
 The commands to execute on the remote host.
 
 ```ruby
-remote_commands = [
+commands = [
   "unzip website.zip"
 ]
 ```
