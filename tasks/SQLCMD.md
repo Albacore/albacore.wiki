@@ -72,3 +72,11 @@ Sometimes you want to disable variable substitution, especially useful when exec
 ```ruby
 ignore_variables
 ```
+
+## Batch Abort & Severity
+Often used together, this causes sqlcmd to exit with an error level. It must meet or exceed the severity threshold if one is provided.
+
+```ruby
+batch_abort
+severity = 1
+```
