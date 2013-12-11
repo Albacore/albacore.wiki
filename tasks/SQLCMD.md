@@ -65,3 +65,10 @@ The [script files](http://msdn.microsoft.com/en-us/library/ms162773.aspx) for sq
 ```ruby
 scripts = ["script1.sql", "script2.sql"]
 ```
+
+## Ignore Variables
+Sometimes you want to disable variable substitution, especially useful when executing commands with built-in variables (may SQL Server Agent queries require this switch).
+
+```ruby
+ignore_variables
+```
