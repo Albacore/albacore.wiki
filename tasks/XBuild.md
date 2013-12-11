@@ -1,10 +1,10 @@
 Like, msbuild, but for Linux/mono.
 
 ```ruby
-xbuild :build do |x|
-  x.solution = "MySolution.sln"
-  x.targets = [:Clean, :Build]
-  x.properties = {:Configuration => "Release"}
+xbuild :build do |cmd|
+  cmd.solution = "MySolution.sln"
+  cmd.targets = [:Clean, :Build]
+  cmd.properties = {:Configuration => "Release"}
 end
 ```
 
@@ -14,7 +14,7 @@ end
 The location of the solution file.
 
 ```ruby
-x.solution = "MySolution.sln"
+solution = "MySolution.sln"
 ```
 
 # Optional Parameters
@@ -23,19 +23,19 @@ x.solution = "MySolution.sln"
 An array of valid msbuild targets for this solution.
 
 ```ruby
-x.targets = [:Clean, :Build]
+targets = [:Clean, :Build]
 ```
 
 ## Properties
 A hash of any other valid key/value properties.
 
 ```ruby
-x.properties = {:Configuration => "Release"}
+properties = {:Configuration => "Release"}
 ```
 
 ## Verbosity
 The built-in verbosity of the xbuild application (same as in the [[msbuild]] task).
 
 ```ruby
-x.verbosity = "minimal"
+verbosity = "minimal"
 ```
