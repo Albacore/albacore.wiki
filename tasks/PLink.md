@@ -7,15 +7,60 @@ plink :unpack do |cmd|
   cmd.port = "1234"
   cmd.user = "username"
   cmd.key = "path/to/keyfile"
-  cmd.remote_commands = ["cd /webapp/", "unzip website.zip"]
+  cmd.remote_commands = [
+    "cd /webapp/", 
+    "unzip website.zip"
+  ]
 end
 ```
 
 # Required Parameters
 
+## Command
+The path to the plink application.
+
+```ruby
+command = "path/to/plink.exe"
+```
+
+## Host
+The remote host to connect to.
+
+```ruby
+host = "mywebserver"
+```
+
+## Remote Commands
+The commands to execute on the remote host.
+
+```ruby
+remote_commands = [
+  "unzip website.zip"
+]
+```
 
 # Optional Parameters
 
+## Port
+The port on the remote host to connect to.
+
+```ruby
+port = 1234
+```
+
+## User
+The user to connect as on the remote host.
+
+```ruby
+user = "username"
+```
+
+## Key
+The path to the key for connecting securely to the remote host.
+
+```ruby
+key = "path/to/keyfile"
+```
 
 # Guidance
 _(none)_
