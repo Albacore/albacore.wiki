@@ -19,7 +19,7 @@ command = "tools/ndepend/NDepend.Console.exe"
 ```
 
 ## Project File
-The location of the NDepend project file.
+The location of the NDepend project file. NDepend requires the _full_ filepath, but we'll take care of that for you.
 
 ```ruby
 project_file = "source/NDepend/NDepend.ndproj"
