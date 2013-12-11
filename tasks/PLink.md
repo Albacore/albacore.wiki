@@ -35,6 +35,7 @@ The commands to execute on the remote host.
 
 ```ruby
 commands = [
+  "cd /webapp/", 
   "unzip website.zip"
 ]
 ```
