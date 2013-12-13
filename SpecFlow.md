@@ -39,7 +39,7 @@ _(none)_
 ## Multiple Projects
 If you want to run the same SpecFlow report for multiple projects, there's an easy way. We didn't mess with this one, like the XUnit test runner, which also only supports one assembly per command line invocation (internally, we loop over the assemblies and run a shell command per).
 
-For a list of your projects, define a the task in a loop
+Define a separate task for each of your acceptance test projects and you can use the Rake `FileList` to make the matching easy.
 
 ```ruby
 acceptance_tests = FileList["source/**/*.AcceptanceTests.csproj"]
@@ -50,5 +50,13 @@ acceptance_tests.each do |proj|
     cmd.report = :nunitexecutionreport
     cmd.project = proj
   end
+end
+```
+
+This way, you can also depend on the whole set of acceptance test reporting tasks easily
+
+```ruby
+output :out => acceptance_tests do |out|
+  # ...
 end
 ```
