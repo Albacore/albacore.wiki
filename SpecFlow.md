@@ -32,6 +32,23 @@ project = "source/AcceptanceTests/AcceptanceTests.csproj"
 ```
 
 # Optional Parameters
+_(none)_
 
 # Guidance
-_(none)_
+
+## Multiple Projects
+If you want to run the same SpecFlow report for multiple projects, there's an easy way. We didn't mess with this one, like the XUnit test runner, which also only supports one assembly per command line invocation (internally, we loop over the assemblies and run a shell command per).
+
+For a list of your projects, define a the task in a loop
+
+```ruby
+acceptance_tests = FileList["source/**/*.AcceptanceTests.csproj"]
+
+acceptance_tests.each do |proj|
+  specflow proj => [:test] do |cmd|
+    cmd.command = "tools/specflow/specflow.exe"
+    cmd.report = :nunitexecutionreport
+    cmd.project = proj
+  end
+end
+```
