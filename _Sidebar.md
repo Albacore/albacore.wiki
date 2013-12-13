@@ -17,6 +17,7 @@
  * [[ASP.NET Compiler]]
  * [[Assembly Info]]
  * [[CSC]]
+ * [[Docu]]
  * [[Exec]]
  * [[Fluent Migrator]]
  * [[ILMerge]]
