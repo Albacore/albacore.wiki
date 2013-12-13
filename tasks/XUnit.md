@@ -18,7 +18,7 @@ command = "tools/xunit/xunit.console.exe"
 ```
 
 ## Assemblies
-One or more assemblies, containing `[Fact]`s, for xunit to run, as an array or Rake `FileList`.
+One or more assemblies, containing `[Fact]`s, for xunit to run, as an array or Rake `FileList`. XUnit's console runner supports one assembly per run, so this command will be once for each assembly. Please pay attention to how that affects the Output Path and the Continue on Error option.
 
 ```ruby
 assemblies = FileList["**/bin/Release/*.Tests.dll"]
@@ -27,10 +27,17 @@ assemblies = FileList["**/bin/Release/*.Tests.dll"]
 # Optional Parameters
 
 ## Output Path
-The type of output and the location of the file to write: `:html`, `xml`, `:nunit`.
+The type of output and the location of the file to write: `:html`, `xml`, `:nunit`. If one assembly is specified, this will be unchanged. If multiple assemblies are specified, the output filename will have the current assembly count appended (1-based), like `"out/output_1.html`.
 
 ```ruby
 output_path = {:html => "out/output.html"}
+```
+
+## Continue on Error
+Because of XUnit's one-assembly-per-run rule, it might be desirable to run _all_ of your test assemblies and manually check the failure status, instead of having Rake fail/stop early.
+
+```ruby
+continue_on_error
 ```
 
 # Guidance
