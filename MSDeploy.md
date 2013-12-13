@@ -26,3 +26,7 @@ exec :deploy do |cmd|
   cmd.parameters = ["/Y"]
 end
 ```
+
+There are other methods for building the package, including something with publish profiles, different targets, and even setting the output path (useful for multiple website projects). We'd like to collect canonical examples here.
+
+We'd also like to collect some examples on manually determining success/failure, because, as it stands, the basic exec task above will always "pass".
