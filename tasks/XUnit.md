@@ -27,7 +27,7 @@ assemblies = FileList["**/bin/Release/*.Tests.dll"]
 # Optional Parameters
 
 ## Output Path
-The type of output and the location of the file to write: `:html`, `xml`, `:nunit`. If one assembly is specified, this will be unchanged. If multiple assemblies are specified, the output filename will have the current assembly count appended (1-based), like `"out/output_1.html`.
+The type of output and the location of the file to write: `:html`, `xml`, & `:nunit`. If one assembly is specified, this will be unchanged. If multiple assemblies are specified, the output filename will have the current assembly count appended (1-based), like `"out/output_1.html`.
 
 ```ruby
 output_path = {:html => "out/output.html"}
