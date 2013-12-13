@@ -39,7 +39,6 @@
  * [[SpecFlow]]
  * [[SQLCMD]]
  * [[UnZip]]
- * [[VSS]]
  * [[XBuild]]
  * [[XUnit]]
  * [[Zip]]
