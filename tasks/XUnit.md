@@ -33,3 +33,6 @@ The type of output and the location of the file to write: `:html`, `xml`, `:nuni
 output_path = {:html => "out/output.html"}
 ```
 
+# Guidance
+_(none)_
+
