@@ -26,13 +26,10 @@ assemblies = FileList["**/bin/Release/*.Tests.dll"]
 
 # Optional Parameters
 
-## Options
-Other options, should be deprecated in favor of the built-in `parameters`.
-
-## HTML Output
-The folder where xunit will write an HTML report.
+## Output Path
+The type of output and the location of the file to write: `:html`, `xml`, `:nunit`.
 
 ```ruby
-html_output = "out"
+output_path = {:html => "out/output.html"}
 ```
 
