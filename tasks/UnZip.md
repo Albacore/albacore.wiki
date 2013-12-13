@@ -2,10 +2,10 @@ Unzip files in a ZIP archive.
 
 ```ruby
 desc "Unzip this killer archive"
-unzip :unzip do |unzip|
-  unzip.file = "archive.zip"
-  unzip.destination = File.dirname __FILE__
-  unzip.force
+unzip :unzip do |zip|
+  zip.file = "archive.zip"
+  zip.destination = File.dirname __FILE__
+  zip.force
 end
 ```
 
@@ -15,14 +15,14 @@ end
 The source ZIP archive filename.
 
 ```ruby
-unzip.file = "archive.zip"
+file = "archive.zip"
 ```
 
 ## Destination
 Where to extract the ZIP archive to.
 
 ```ruby
-unzip.destination = File.dirname __FILE__
+destination = File.dirname __FILE__
 ```
 
 # Optional Parameters
@@ -31,7 +31,8 @@ unzip.destination = File.dirname __FILE__
 Clean the destination.
 
 ```ruby
-zip.force
+force
 ```
 
 # Guidance
+_(none)_
