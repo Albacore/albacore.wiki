@@ -36,9 +36,3 @@ The folder where xunit will write an HTML report.
 html_output = "out"
 ```
 
-## Skip Test Failures
-Prevent Rake from aborting the build when an xunit test fails. This is useful in CI scenarios.
-
-```ruby
-skip_test_failures
-```
