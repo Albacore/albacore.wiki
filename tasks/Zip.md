@@ -2,58 +2,50 @@ Package files into a ZIP archive.
 
 ```ruby
 zip :zip => [:build] do |zip|
-  zip.directories_to_zip = ["lib", "spec"]
-  zip.additional_files = ["README.md"]
-  zip.output_file = "source.zip"
-  zip.output_path = File.dirname __FILE__
+  zip.dirs = ["lib", "spec"]
+  zip.files = ["README.md"]
+  zip.output_path = "out/source.zip"
   zip.exclusions = [/_PublishedWebsites/, /\.pdb$/]
 end
 ```
 
 # Required Parameters
 
-## Directories to Zip
-An array of directories to be included in the archive.
+## Output Path
+The location for the resulting ZIP archive.
 
 ```ruby
-directories_to_zip = ["lib", "spec"]
-```
-
-## Output File
-The filename of the resulting ZIP archive.
-
-```ruby
-output_file = "source.zip"
+output_path = "out/source.zip"
 ```
 
 # Optional Parameters
 
-## Additional Files
-While zipping complete directories solves one problem, there are times when you need to include other files such as release notes within the zip as well. 
+## Dirs
+The directories to be included in this archive (all files, recursively)
 
 ```ruby
-additional_files = ["README.md", "LICENSE"]
+dirs = ["lib", "spec"]
 ```
 
-## Output Path
-If no path provided, the first path provided for directories_to_zip property will be used. 
+## Files
+There are times when you need to include other files, like release notes. 
 
 ```ruby
-output_path = "out"
+files = ["README.md", "LICENSE"]
 ```
 
 ## Exclusions
-Exclude files matching one of the given exclusion pattern (`Regexp`s).
+Exclude files matching one of the given exclusion pattern, including static paths, glob patterns, and Regexps.
 
 ```ruby
 exclusions = [/_PublishedWebsites/, /\.pdb$/]
 ```
 
-## Flatten Zip
+## Flatten
 Ignore the directory structure of the input directories.
 
 ```ruby
-flatten_zip
+flatten
 ```
 
 # Guidance
