@@ -33,6 +33,13 @@ file "README.md"
 file "legal/LICENSE.txt", :as => "LICENSE"
 ```
 
+## Keep To
+Do not overwrite files in the destination.
+
+```ruby
+keep_to
+```
+
 ## ERB
 An alternative to the XML transformations provided by the Microsoft tooling.
 
