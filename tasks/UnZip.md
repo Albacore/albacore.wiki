@@ -4,7 +4,7 @@ Unzip files in a ZIP archive.
 desc "Unzip this killer archive"
 unzip :unzip do |zip|
   zip.file = "archive.zip"
-  zip.destination = File.dirname __FILE__
+  zip.destination = "path/to/foo"
   zip.force
 end
 ```
@@ -19,16 +19,16 @@ file = "archive.zip"
 ```
 
 ## Destination
-Where to extract the ZIP archive to.
+Where to extract the ZIP archive to. For the current directory, which should be the directory containing the rakefile, use `"."`. If you've managed to change directories, use `File.dirname __FILE__`, instead.
 
 ```ruby
-destination = File.dirname __FILE__
+destination = "path/to/foo"
 ```
 
 # Optional Parameters
 
 ## Force
-Clean the destination.
+Overwrite existing files at the extraction destination.
 
 ```ruby
 force
