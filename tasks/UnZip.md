@@ -19,7 +19,7 @@ file = "archive.zip"
 ```
 
 ## Destination
-Where to extract the ZIP archive to. For the current directory, which should be the directory containing the rakefile, use `"."`. If you've managed to change directories, use `File.dirname __FILE__`, instead.
+Where to extract the ZIP archive to. For the current directory, which should be the directory containing the rakefile, use `"."`. If you've managed to change directories, use `File.dirname __FILE__` to find the rakefile directory, instead.
 
 ```ruby
 destination = "path/to/foo"
