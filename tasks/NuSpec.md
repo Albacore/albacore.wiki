@@ -31,7 +31,7 @@ version = "1.0.0"
 ```
 
 ## Authors
-An array of the authors of the package code (versus the package `owners`).
+The authors of the package contents (versus the `owners` of the package container itself).
 
 ```ruby
 authors = ["Some Author"]
