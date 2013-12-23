@@ -4,15 +4,15 @@ Create a NUSPEC file that conforms to [the NuSpec specification](http://docs.nug
 desc "Create a NuSpec for this project"
 nuspec :nuspec do |spec|
   spec.output_file = "myproject.nuspec"
+  spec.working_directory = "out/package"
   spec.id = "myproject"
   spec.version = "1.0.0"
   spec.authors = ["The Authors"]
   spec.title = "My Project"
   spec.description = "This is the description of my package."
-  spec.license_url = "http://example.com/license"
   spec.project_url = "http://example.com"
+  spec.license_url = "http://example.com/license"
   spec.dependency "Autofac", "2.4.3.700"
-  spec.working_directory = "out/package"
   spec.file "tools/*.exe", "tools"
   spec.framework_assembly "System.CoreEx", "net40"
   spec.framework_assembly "System.Reactive", "net40"
