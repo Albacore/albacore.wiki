@@ -1,4 +1,4 @@
-Create a NUSPEC file that conforms to [the NuSpec specification](http://docs.nuget.org/docs/reference/nuspec-reference). 
+Create a .nuspec file that conforms to [the NuSpec specification](http://docs.nuget.org/docs/reference/nuspec-reference). 
 
 ```ruby
 desc "Create a NuSpec for this project"
