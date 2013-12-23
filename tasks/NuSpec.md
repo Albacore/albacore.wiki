@@ -3,6 +3,7 @@ Create a NUSPEC file that conforms to [the NuSpec specification](http://docs.nug
 ```ruby
 desc "Create a NuSpec for this project"
 nuspec :nuspec do |spec|
+  spec.output_file = "myproject.nuspec"
   spec.id = "myproject"
   spec.version = "1.0.0"
   spec.authors = ["The Authors"]
@@ -13,7 +14,6 @@ nuspec :nuspec do |spec|
   spec.project_url = "http://example.com"
   spec.dependency "Autofac", "2.4.3.700"
   spec.working_directory = "Build/Deploy"
-  spec.output_file = "myproject.nuspec"
   spec.file "tools/*.exe", "tools"
   spec.framework_assembly "System.CoreEx", "net40"
   spec.framework_assembly "System.Reactive", "net40"
@@ -21,6 +21,13 @@ end
 ```
 
 # Required Parameters
+
+## Output File
+The location of the resulting nuspec file.
+
+```ruby
+output_file = "myproject.nuspec"
+```
 
 ## ID & Version
 This is the unique identifier and version associated with the package.
