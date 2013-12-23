@@ -65,32 +65,72 @@ END
 ## Title
 A human friendly title of the package.
 
+```ruby
+title = ""
+```
+
 ## Owners
-A comma separated list of the package creators.
+A list of the package creators.
+
+```ruby
+owners = ["John Doe"]
+```
 
 ## Summary
 A summary of the package.
 
+```ruby
+summary = "A summary of the package."
+```
+
 ## Language
-A locale ID for the package, such as en-us
+A locale ID for the package, such as `en-us`.
+
+```ruby
+language = "en-us"
+```
 
 ## Project URL
 A URL for the home page of the package.
 
+```ruby
+project_url = "http://myproject.com"
+```
+
 ## Icon URL
 A URL for the image to use as the icon for the package.  
+
+```ruby
+icon_url = "http://myproject.com/icon.ico"
+```
 
 ## License URL
 A link to the license that the package is under.
 
+```ruby
+license_url = "http://myproject.com/license"
+```
+
 ## Require License Acceptance
-A boolean value that specifies whether the client needs to ensure that the package license is accepted before the package is installed.
+Ensure that the package license is accepted before the package is installed.
+
+```ruby
+require_license_acceptance
+```
 
 ## Tags
-A space delimited list of tags and keywords that describe the package.
+A list of tags and keywords that describe the package.
+
+```ruby
+tags = ["foo", "bar"]
+```
 
 ## Copyright
-A short copyright statement
+A short copyright statement.
+
+```ruby
+copyright = ""
+```
 
 ## File
 Add a file or file(s) to be included in the package. The first parameter accepts [wildcards](http://docs.nuget.org/docs/creating-packages/configuration-file-and-source-code-transformations) according to the rules. And the second identifies the name or directory within the package.
