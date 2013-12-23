@@ -2,21 +2,21 @@ Create a NUSPEC file that conforms to [the NuSpec specification](http://nuget.co
 
 ```ruby
 desc "Create a NuSpec for this project"
-nuspec :nuspec do |n|
-  n.id = "myproject"
-  n.version = "1.0.0"
-  n.authors = ["The Authors"]
-  n.title = "My Project"
-  n.description = "This is the description of my package."
-  n.language = "en-US"
-  n.license_url = "http://example.com/license"
-  n.project_url = "http://example.com"
-  n.dependency "Autofac", "2.4.3.700"
-  n.working_directory = "Build/Deploy"
-  n.output_file = "myproject.nuspec"
-  n.file "tools/*.exe", "tools"
-  n.framework_assembly "System.CoreEx", "net40"
-  n.framework_assembly "System.Reactive", "net40"
+nuspec :nuspec do |spec|
+  spec.id = "myproject"
+  spec.version = "1.0.0"
+  spec.authors = ["The Authors"]
+  spec.title = "My Project"
+  spec.description = "This is the description of my package."
+  spec.language = "en-US"
+  spec.license_url = "http://example.com/license"
+  spec.project_url = "http://example.com"
+  spec.dependency "Autofac", "2.4.3.700"
+  spec.working_directory = "Build/Deploy"
+  spec.output_file = "myproject.nuspec"
+  spec.file "tools/*.exe", "tools"
+  spec.framework_assembly "System.CoreEx", "net40"
+  spec.framework_assembly "System.Reactive", "net40"
 end
 ```
 
@@ -26,22 +26,22 @@ end
 This is the unique identifier and version associated with the package.
 
 ```ruby
-n.id = "myproject"
-n.version = "1.0.0"
+id = "myproject"
+version = "1.0.0"
 ```
 
 ## Authors
 An array of the authors of the package code (versus the package `owners`).
 
 ```ruby
-n.authors = ["Some Author"]
+authors = ["Some Author"]
 ```
 
 ## Description
 A full text description of the package.
 
 ```ruby
-n.description = <<END
+description = <<END
 This is a really long, multi-line
 description of my project.
 END
@@ -83,19 +83,19 @@ A short copyright statement
 Add a file or file(s) to be included in the package. The first parameter accepts [wildcards](http://docs.nuget.org/docs/creating-packages/configuration-file-and-source-code-transformations) according to the rules. And the second identifies the name or directory within the package.
 
 ```ruby
-n.file "tools/*.exe", "tools"
+file "tools/*.exe", "tools"
 ```
 
 ## Dependency
 Add a dependent package by ID and (optional) version, using the normal [version range specification](http://nuget.codeplex.com/wikipage?title=Version%20Range%20Specification).
 
 ```ruby
-n.dependency "foo", "~>1.0"
+dependency "foo", "~>1.0"
 ```
 
 ## Framework Assembly
 Add a framework assembly by name and target framework, including: `net40`, `net35`, `net20`, `mono`, `wp7`.
 
 ```ruby
-n.framework_assembly "System.Reactive", "net40"
+framework_assembly "System.Reactive", "net40"
 ```
