@@ -41,6 +41,12 @@ authors = ["Some Author"]
 A full text description of the package.
 
 ```ruby
+description = "The package description here."
+```
+
+A long-form, line-wrapping description can be provided using Ruby's `heredoc` syntax.
+
+```ruby
 description = <<END
 This is a really long, multi-line
 description of my project.
