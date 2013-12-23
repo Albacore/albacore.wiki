@@ -99,3 +99,13 @@ Add a framework assembly by name and target framework, including: `net40`, `net3
 ```ruby
 framework_assembly "System.Reactive", "net40"
 ```
+
+## Pretty Formatting
+Write the file with "pretty" whitespace.
+
+```ruby
+pretty_formatting
+```
+
+# Guidance
+_(none)_
