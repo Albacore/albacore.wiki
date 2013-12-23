@@ -9,11 +9,10 @@ nuspec :nuspec do |spec|
   spec.authors = ["The Authors"]
   spec.title = "My Project"
   spec.description = "This is the description of my package."
-  spec.language = "en-US"
   spec.license_url = "http://example.com/license"
   spec.project_url = "http://example.com"
   spec.dependency "Autofac", "2.4.3.700"
-  spec.working_directory = "Build/Deploy"
+  spec.working_directory = "out/package"
   spec.file "tools/*.exe", "tools"
   spec.framework_assembly "System.CoreEx", "net40"
   spec.framework_assembly "System.Reactive", "net40"
@@ -84,10 +83,10 @@ summary = "A summary of the package."
 ```
 
 ## Language
-A locale ID for the package, such as `en-us`.
+A locale ID for the package, such as `en-US`.
 
 ```ruby
-language = "en-us"
+language = "en-US"
 ```
 
 ## Project URL
