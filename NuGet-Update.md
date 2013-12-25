@@ -3,6 +3,8 @@ Update one or more NuGet packages.
 ```ruby
 nugetupdate :update do |cmd|
   cmd.command = "path/to/nuget.exe"
+  cmd.input_file = "MySolution.sln"
+  cmd.safe
 end
 ```
 
