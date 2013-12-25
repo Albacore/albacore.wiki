@@ -1,8 +1,8 @@
-Create a nuget package from the nuspec file.
+Create a NuGet package from a nuspec file.
 
 ```ruby
 desc "Create the nuget package"
-nugetpack :pack do |cmd|
+nugetpack :pack => [:build] do |cmd|
   cmd.command = "path/to/nuget.exe"
   cmd.nuspec = "myproject.nuspec"
   cmd.base_folder = "working"
