@@ -56,3 +56,6 @@ Generate a symbols package.
 ```ruby
 symbols
 ```
+
+# Guidance
+_(none)_
