@@ -1,6 +1,7 @@
 Install a NuGet package.
 
 ```ruby
+desc "Install required packages"
 nugetinstall :install do |cmd|
   cmd.command = "path/to/nuget.exe"
   cmd.package = "foo"
