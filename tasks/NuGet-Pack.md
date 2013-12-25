@@ -2,29 +2,29 @@ Create a nuget package from the nuspec file.
 
 ```ruby
 desc "Create the nuget package"
-nugetpack :pack do |n|
-  n.command = "path/to/nuget.exe"
-  n.nuspec = "myproject.nuspec"
-  n.base_folder = "working"
-  n.output = "build"
-  n.symbols = true
+nugetpack :pack do |cmd|
+  cmd.command = "path/to/nuget.exe"
+  cmd.nuspec = "myproject.nuspec"
+  cmd.base_folder = "working"
+  cmd.output = "build"
+  cmd.symbols
 end
 ```
 
 # Required Parameters
 
 ## Command
-The location of the nuget command line application. (This task will search for "nuget.exe" on the PATH, but it should search for "nuget" without an extension to account for application shims, like Chocolatey's BAT files).
+The location of the nuget command line application.
 
 ```ruby
-n.command = "path/to/nuget.exe"
+command = "path/to/nuget.exe"
 ```
 
-## NuSpec
+## Nuspec
 This is the location of the nuspec file.
 
 ```ruby
-n.nuspec = "myproject.nuspec"
+nuspec = "myproject.nuspec"
 ```
 
 # Optional Parameters
@@ -32,12 +32,27 @@ n.nuspec = "myproject.nuspec"
 ## Output
 Specifies the directory for the created NuGet file.
 
+```ruby
+output = "build"
+```
+
 ## Base Folder
 The base path of the files defined in the nuspec file.
 
-## Symbols
-Specifies whether to generate a symbols package.
+```ruby
+base_folder = "working"
+```
+
+## Properties
+List of properties for this package (for templates).
 
 ```ruby
-n.symbols = true
+properties = {:foo => "foo", :bar => "bar"}
+```
+
+## Symbols
+Generate a symbols package.
+
+```ruby
+symbols
 ```
