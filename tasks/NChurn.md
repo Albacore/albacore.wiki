@@ -10,7 +10,7 @@ nchurn :churn do |cmd|
   cmd.churn = 4
   cmd.top = 10
   cmd.report_as = :xml
-  cmd.env_path = "c:/tools"
+  cmd.env_paths = ["c:/tools"]
   cmd.adapter = :git
   cmd.exclude = "exe"
   cmd.include = "foo"
@@ -71,11 +71,11 @@ Return this number of records.
 top = 10
 ```
 
-## Env Path
-Add this path to your environment's `PATH`, to access tools, like `svn.exe`.
+## Env Paths
+Add these paths to your environment's `PATH`, to access tools, like `svn.exe`.
 
 ```ruby
-env_path = "c:/tools"
+env_paths = ["c:/tools"]
 ```
 
 ## Exclude & Include
