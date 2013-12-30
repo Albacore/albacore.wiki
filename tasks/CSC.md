@@ -30,7 +30,7 @@ output = "bin/MyProject.dll"
 ```
 
 ## Target
-The type of output to create. See the [MSDN documentation](http://msdn.microsoft.com/en-us/library/6h25dztx(v=VS.100).aspx) for a complete list.
+The type of output to create: `exe`, `winexe`, `library`, `module`, `appcontainerexe`, `winmdobj`.
 
 ```ruby
 target = :library
@@ -112,6 +112,13 @@ The key file and container.
 ```ruby
 key_file = "path/to/keyfile"
 key_container = "KeyContainer"
+```
+
+## No Logo
+Hide the startup banner and logo.
+
+```ruby
+no_logo
 ```
 
 # Guidance
