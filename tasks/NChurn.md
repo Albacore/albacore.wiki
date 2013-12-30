@@ -35,14 +35,14 @@ Get input from a file instead of a revision system query.
 input = "file.txt"
 ```
 
-You should specify the correct revision system: `auto` (default), `tfs`, `svn`, `git`, `hg`.
+You should specify the correct revision system: `:auto` (default), `:tfs`, `:svn`, `:git`, `:hg`.
 
 ```ruby
 adapter = :git
 ```
 
 ## Output & Report As
-Output to the specified file in one of the supported styles: `table` (default), `xml`, `csv`.
+Output to the specified file in one of the supported styles: `:table` (default), `:xml`, `:csv`.
 
 ```ruby
 report_as = :xml
