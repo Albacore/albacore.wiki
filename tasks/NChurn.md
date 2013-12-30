@@ -8,7 +8,6 @@ nchurn :churn do |cmd|
   cmd.output = "out/churn-#{version}.txt"
   cmd.from = (DateTime.now - 3) #=> 3 days ago
   cmd.churn = 4
-  cmd.churn_precent = 30
   cmd.top = 10
   cmd.report_as = :xml
   cmd.env_path = "c:/tools"
