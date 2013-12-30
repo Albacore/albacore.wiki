@@ -77,5 +77,12 @@ The compiled assemblies will be given fixed names.
 fixed_names
 ```
 
+## No Logo
+Hide the startup banner.
+
+```ruby
+no_logo
+```
+
 # Guidance
 _(none)_
