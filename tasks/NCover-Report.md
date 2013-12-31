@@ -5,12 +5,8 @@ desc "Check code coverage stats"
 ncoverreport :coveragereport => [:build, :coverage] do |cmd|
   cmd.command = "tools/ncover/NCover.Reporting.exe"
   cmd.coverage_files = ["out/coverage.xml"]
-  cmd.reports = [
-    NCover::FullCoverageReport.new(:output_path => "out")
-  ]
-  cmd.required_coverage = [
-    NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class),
-  ]
+  cmd.reports = [NCover::FullCoverageReport.new(:output_path => "out")]
+  cmd.required_coverage = [NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class)]
 end
 ```
 
