@@ -41,7 +41,7 @@ keep_to
 ```
 
 ## ERB
-An alternative to the XML transformations provided by the Microsoft tooling.
+Transform ERB templates, as an alternative to the XML transformations provided by the Microsoft tooling.
 
 ```ruby
 erb  "template.config", :as => "other.config", :locals => {:password => "xyz"}
