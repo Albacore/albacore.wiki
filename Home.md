@@ -14,7 +14,7 @@ task :default => [:build, :test]
 A typical task is a "block" of code that is only executed when you ask rake or when rake is required, by dependencies, to execute it. Tasks can be described (`desc "a description"`) so that they can be summarized with `rake --tasks` or `rake -T`.
 
 ```ruby
-desc "Build the release configuration with MSBuild"
+desc "Build the solution in Release mode"
 task :build do 
   system "msbuild.exe MySolution.sln /target:Build /property:Configuration=Release"
 end
