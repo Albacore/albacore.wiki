@@ -1,6 +1,9 @@
-_I'm slowly taking over this page for all Albacore 1.0 "global" configuration information_
+There are a handful of global configuration options you should be aware of.
 
-Configure Albacore and tasks in a centralized location, ensuring you do not have to repeat configuration for individual tasks.
+ * [Logging|]
+ * [Global Configuration|]
+ * [YAML Configuration|]
+ * [CI Servers|]
 
 # Logging
 
