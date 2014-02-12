@@ -3,8 +3,8 @@ Run [static code analysis](http://www.ndepend.com/NDependConsole.aspx) using NDe
 ```ruby
 desc "Perform static analysis"
 ndepend :analyze do |cmd|
-  cmd.command = "tools/ndepend/NDepend.Console.exe"
-  cmd.project_file = "source/NDepend/NDepend.ndproj"
+  cmd.command = "path/to/ndependconsole"
+  cmd.project_file = "path/to/ndepend/proj"
   cmd.parameters = ["/silent"]
 end
 ```
@@ -15,14 +15,14 @@ end
 The location of the NDepend console application.
 
 ```ruby
-command = "tools/ndepend/NDepend.Console.exe"
+command = "path/to/ndependconsole"
 ```
 
 ## Project File
 The location of the NDepend project file. NDepend requires the _full_ filepath, but we'll take care of that for you.
 
 ```ruby
-project_file = "source/NDepend/NDepend.ndproj"
+project_file = "path/to/ndepend/proj"
 ```
 
 # Optional Parameters
