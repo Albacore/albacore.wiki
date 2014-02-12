@@ -3,7 +3,6 @@ Run SQL scripts & commands using SQL Server's sqlcmd.exe application. This task 
 ```ruby
 desc "Create the initial database"
 sqlcmd :create do |cmd|
-  cmd.command = "path/to/sqlcmd.exe"
   cmd.server = "myserver"
   cmd.database = "somedatabase"
   cmd.username = "username"
@@ -14,13 +13,6 @@ end
 ```
 
 # Required Parameters
-
-## Command
-The location of the sqlcmd executable.
-
-```ruby
-command = "path/to/sqlcmd.exe"
-```
 
 # Optional Parameters
 
