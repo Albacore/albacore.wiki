@@ -3,7 +3,7 @@ Run tests written with the MSpec test framework.
 ```ruby
 desc "Run all of the solution's specs"
 mspec :test => [:build] do |cmd|
-  cmd.command = "packages/Machine.Specifications.0.5.3.0/tools/mspec-clr4.exe"
+  cmd.command = "path/to/mspec"
   cmd.assemblies = FileList["bin/Release/*.Tests.dll"]
 end
 ```
@@ -12,23 +12,17 @@ end
 
 ## Command
 
-The location of the mspec console runner. If downloaded from NuGet, it looks something like this (adjust for the version and kind of runner, there are several).
+The location of the mspec console runner.
 
 ```ruby
-command = "packages/Machine.Specifications.0.5.3.0/tools/mspec-clr4.exe"
+command = "path/to/mspec"
 ```
 
 ## Assemblies
-You must provide at least one assembly for mspec to run, but this property accepts an array.
+You must provide at least one assembly for mspec to run, but this property accepts an array or a Rake `FileList`
 
 ```ruby
-assemblies = ["Foo.Tests.dll", "Bar.Tests.dll"]
-```
-
-Or a Rake `FileList`
-
-```ruby
-assemblies = FileList["bin/Release/*.Tests.dll"]
+assemblies = FileList["wildcard/path/to/assemblies"]
 ```
 
 # Optional Parameters
@@ -38,7 +32,7 @@ assemblies = FileList["bin/Release/*.Tests.dll"]
 The path for an HTML formatted test run report.
 
 ```ruby
-html_output = "bin/test-report.html"
+html_output = "path/to/report"
 ```
 
 # Guidance
