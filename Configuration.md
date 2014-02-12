@@ -17,7 +17,7 @@ For example, given the following task declaration
 ```ruby
 foo :foo do |cmd|
   cmd.command = "path/to/foo"
-  cmd.connection = "default-connection"
+  cmd.connection = "override-connection"
 end
 ```
 
@@ -32,7 +32,7 @@ The resulting configuration will be
 
 ```ruby
 command    #=> "path/to/foo"
-connection #=> "my-connection
+connection #=> "override-connection
 ```
 
 You can call also call the `configure` method to explicitly provide a configuration file.
