@@ -33,11 +33,11 @@ file "README.md"
 file "legal/LICENSE.txt", :as => "LICENSE"
 ```
 
-## Keep To
+## Preserve
 Do not overwrite files in the destination.
 
 ```ruby
-keep_to
+preserve
 ```
 
 ## ERB
