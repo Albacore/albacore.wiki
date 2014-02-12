@@ -9,7 +9,7 @@ assemblyinfo :version do |cmd|
   cmd.title = "The Foo Assembly"
   cmd.description = "A useful description of the assembly."
   cmd.copyright = "(c) 2013 by ACME"
-  cmd.output_file = "source/AssemblyInfo.cs"
+  cmd.output_file = "path/to/AssemblyInfo.cs"
 end
 ```
 
@@ -19,7 +19,7 @@ end
 The output file is the name and location of the file that will have the assembly information and attributes written to it. The file with either be created, or overwritten.
 
 ```ruby
-output_file = "source/CommonAssemblyInfo.cs"
+output_file = "path/to/AssemblyInfo.cs"
 ```
 
 # Optional Parameters
@@ -28,7 +28,7 @@ output_file = "source/CommonAssemblyInfo.cs"
 The input file is the name and location of an existing file that contains assembly information and attributes to be written to the output file. Each attribute can be overridden using the built in properties of this task.
 
 ```ruby
-input_file = "source/CommonAssemblyInfo.cs"
+input_file = "path/to/AssemblyInfo.cs"
 ```
 
 ## Version, File Version, & Informational Version
@@ -141,7 +141,7 @@ If you have an existing, common assembly info file it probably has all of the co
 
 ```ruby
 assemblyinfo :version do |cmd|
-  cmd.input_file = cmd.output_file = "source/CommonAssemblyInfo.cs"
+  cmd.input_file = cmd.output_file = "path/to/AssemblyInfo.cs"
   cmd.version = cmd.file_version = "1.0.0"
 end
 ```
@@ -152,7 +152,7 @@ If you have mixed or non-default assembly info files, you have to set the approp
 
 ```ruby
 assemblyinfo :version do |cmd|
-  cmd.input_file = cmd.output_file = "source/CommonAssemblyInfo.vb"
+  cmd.input_file = cmd.output_file = "path/to/AssemblyInfo.vb"
   cmd.language = "VB.Net"
 end
 ```
@@ -175,7 +175,7 @@ end
 You'll want to use a `FileList` pattern and create a task per file, assigning the language engine if it's non-default.
 
 ```ruby
-assemblyinfos = FileList["source/**/AssemblyInfo.*"]
+assemblyinfos = FileList["wildcard/paths/to/AssemblyInfo.*"]
 
 assemblyinfos.each |file|
   assemblyinfo file do |cmd|
