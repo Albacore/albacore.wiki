@@ -3,9 +3,9 @@
 ```ruby
 desc "Migrate db to latest version"
 fluentmigrator :migrate => [:build] do |cmd|
-  cmd.command = "path/to/migrate.exe"
+  cmd.command = "path/to/migrate"
   cmd.provider = "postgres"
-  cmd.target = "Migrations/bin/Release/Migrations.dll"
+  cmd.target = "path/to/migrations"
   cmd.connection = "Server=localhost;Port=5000;Database=Fluentm"
   cmd.verbose
 end
@@ -17,7 +17,7 @@ end
 The location of the console runner executable.
 
 ```ruby
-command = "path/to/migrate.exe"
+command = "path/to/migrate"
 ```
 
 ## Provider
@@ -31,7 +31,7 @@ provider = "postgres"
 The assembly containing the migrations you want to execute.
 
 ```ruby
-target = "Migrations/bin/Release/Migrations.dll"
+target = "path/to/migrations"
 ```
 
 ## Connection
