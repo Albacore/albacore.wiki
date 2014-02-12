@@ -3,7 +3,7 @@ Simplify calling msbuild.exe to build solutions, projects, and targets files.
 ```ruby
 desc "Run a simple clean/build"
 msbuild :build do |cmd|
-  cmd.solution = "MySolution.sln"
+  cmd.solution = "path/to/solution"
   cmd.targets = [:Clean, :Build]
   cmd.properties = {:Configuration => "Debug"}
 end
@@ -15,7 +15,7 @@ end
 This is the solution, project, or target/tasks file that you are going to build or run a task from.
 
 ```ruby
-solution = "MySolution.sln"
+solution = "path/to/solution"
 ```
 
 # Optional Parameters
