@@ -39,3 +39,6 @@ The built-in verbosity of the xbuild application (same as in the [[msbuild]] tas
 ```ruby
 verbosity = "minimal"
 ```
+
+# Guidance
+_(none)_
