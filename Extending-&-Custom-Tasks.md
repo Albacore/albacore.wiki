@@ -77,6 +77,18 @@ You can pick the name of your custom task method, instead of having it assigned 
 TaskName = :fizz
 ```
 
+You should now be able to write a task like
+
+```ruby
+require "albacore"
+require "albacore-foo"
+
+foo :whatever do |foo|
+  foo.bar = "bar"
+  foo.baz = "baz"
+end
+```
+
 ## Global & YAML Configuration
 
 To have your custom task participate in Albacore's global configuration block or YAML configuration, you need to jump through a few hoops (the API is a little wonky and, honestly, I'm not sure how much of this is necessary, but I know this style "just works")...
