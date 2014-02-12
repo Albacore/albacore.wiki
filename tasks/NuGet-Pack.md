@@ -3,44 +3,36 @@ Create a NuGet package from a nuspec file.
 ```ruby
 desc "Create the nuget package"
 nugetpack :pack => [:build] do |cmd|
-  cmd.command = "path/to/nuget.exe"
-  cmd.nuspec = "myproject.nuspec"
-  cmd.base_folder = "working"
-  cmd.output = "build"
+  cmd.nuspec = "path/to/nuspec"
+  cmd.base_path = "base/path"
+  cmd.output_directory = "path/to/out/dir"
   cmd.symbols
 end
 ```
 
 # Required Parameters
 
-## Command
-The location of the nuget command line application.
-
-```ruby
-command = "path/to/nuget.exe"
-```
-
 ## Nuspec
 This is the location of the nuspec file.
 
 ```ruby
-nuspec = "myproject.nuspec"
+nuspec = "path/to/nuspec"
 ```
 
 # Optional Parameters
 
-## Output
+## Output Directory
 Specifies the directory for the created NuGet file.
 
 ```ruby
-output = "build"
+output_directory = "path/to/out/dir"
 ```
 
-## Base Folder
+## Base Path
 The base path of the files defined in the nuspec file.
 
 ```ruby
-base_folder = "working"
+base_folder = "base/path"
 ```
 
 ## Properties
