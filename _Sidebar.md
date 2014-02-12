@@ -8,6 +8,7 @@
 
 ### Albacore 1.0.0
 
+ * [[Home|]]
  * [[Configuration|]]
  * [[Extending|Custom-Tasks]]
 
