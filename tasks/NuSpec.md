@@ -3,8 +3,7 @@ Create a .nuspec file that conforms to [the NuSpec specification](http://docs.nu
 ```ruby
 desc "Create a NuSpec for this project"
 nuspec :nuspec do |spec|
-  spec.output_file = "myproject.nuspec"
-  spec.working_directory = "out/package"
+  spec.output_file = "path/to/nuspec"
   spec.id = "myproject"
   spec.version = "1.0.0"
   spec.authors = ["The Authors"]
@@ -25,7 +24,7 @@ end
 The location of the resulting nuspec file.
 
 ```ruby
-output_file = "myproject.nuspec"
+output_file = "path/to/nuspec"
 ```
 
 ## ID & Version
