@@ -1,6 +1,6 @@
-[[Home|]]
-[[Editing the Wiki|How-To-Edit-this-Wiki-Locally]]
-[[Who's Who|Who's Using Albacore]]
+ * [[Home|]]
+ * [[Editing the Wiki|How-To-Edit-this-Wiki-Locally]]
+ * [[Who's Who|Who's Using Albacore]]
 
 ### Albacore 2.0.0
 
