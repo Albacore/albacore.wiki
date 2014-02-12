@@ -56,7 +56,7 @@ Most .NET projects have a shared `AssemblyInfo.cs` project where all of the stat
 desc "Increment the file and assembly version"
 assemblyinfo :version do |cmd|
   cmd.version = cmd.file_version = "1.0.0"
-  cmd.input_file = cmd.output_file = "path/to/AssemblyInfo.cs"
+  cmd.input_file = cmd.output_file = "source/AssemblyInfo.cs"
 end
 ```
 
@@ -75,7 +75,7 @@ Or, maybe your build server manages your build number and you incorporate that i
 And read it off in your task
 
 ```ruby
-version = ENV["version"] || "0.0.0.0"  #=> some default version
+version = ENV["version"] || "some.default.version.number"
 ```
 
 ### Building
@@ -85,7 +85,7 @@ We'll do a basic Release configuration build using the `msbuild` task, which she
 ```ruby
 desc "Build the solution in the Release configuration"
 msbuild :build do |cmd|
-  cmd.solution = "path/to/solution"
+  cmd.solution = "MySolution.sln"
   cmd.targets = [:Clean, :Build]
   cmd.properties = {:Configuration => "Release"}
 end
@@ -98,8 +98,8 @@ Now, let's test those compiled assemblies. The `nunit` task knows how to generat
 ```ruby
 desc "Run all of the nunit test assemblies"
 nunit :test do |cmd|
-  cmd.command = "path/to/nunitconsole"
-  cmd.assemblies = FileList["wildcard/path/to/assemblies"]
+  cmd.command = "path/to/nunit-console.exe"
+  cmd.assemblies = FileList["**/bin/Release/*.Tests.dll"]
   cmd.parameters = ["/nologo", "/noresults"]
 end
 ```
@@ -122,20 +122,20 @@ task :default => [:version, :build, :test]
 desc "Increment the file and assembly version"
 assemblyinfo :version do |cmd|
   cmd.version = cmd.file_version = ENV["version"] || "1.0.0"
-  cmd.input_file = cmd.output_file = "path/to/AssemblyInfo.cs"
+  cmd.input_file = cmd.output_file = "AssemblyInfo.cs"
 end
 
 desc "Build the solution in the Release configuration"
 msbuild :build do |cmd|
-  cmd.solution = "path/to/solution"
+  cmd.solution = "MySolution.sln"
   cmd.targets = [:Clean, :Build]
   cmd.properties = {:Configuration => "Release"}
 end
 
 desc "Run all of the nunit test assemblies"
 nunit :test => [:build] do |cmd|
-  cmd.command = "path/to/nunitconsole"
-  cmd.assemblies = FileList["wildcard/path/to/assemblies"]
+  cmd.command = "path/to/nunit-console.exe"
+  cmd.assemblies = FileList["**/bin/Release/*.Tests.dll"]
   cmd.parameters = ["/nologo", "/noresults"]
 end
 ```
