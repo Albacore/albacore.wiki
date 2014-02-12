@@ -3,8 +3,8 @@ Verify minimum code coverage and get more detailed reports for your CI build, th
 ```ruby
 desc "Check code coverage stats"
 ncoverreport :coveragereport => [:build, :coverage] do |cmd|
-  cmd.command = "tools/ncover/NCover.Reporting.exe"
-  cmd.coverage_files = ["out/coverage.xml"]
+  cmd.command = "path/to/ncoverreport"
+  cmd.coverage_files = ["path/to/coverage/file"]
   cmd.reports = [NCover::FullCoverageReport.new(:output_path => "out")]
   cmd.required_coverage = [NCover::BranchCoverage.new(:minimum => 90, :item_type => :Class)]
 end
@@ -16,14 +16,14 @@ end
 The location of the NCover.Reporting.exe executable.
 
 ```ruby
-command = "tools/ncover/NCover.Reporting.exe"
+command = "path/to/ncoverreport"
 ```
 
 ## Coverage Files
 An array of XML coverage files that were produced by the [[NCover console]] task.
 
 ```ruby
-coverage_files = ["out/coverage.xml"]
+coverage_files = ["path/to/coverage/file"]
 ```
 
 ## Reports
