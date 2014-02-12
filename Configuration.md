@@ -15,7 +15,7 @@ Albacore will automatically search for a configuration files named after the dow
 For example, given the following task declaration
 
 ```ruby
-customtask :foo do |cmd|
+foo :foo do |cmd|
   cmd.command = "path/to/foo"
   cmd.connection = "default-connection"
 end
@@ -38,7 +38,7 @@ connection #=> "my-connection
 You can call also call the `configure` method to explicitly provide a configuration file.
 
 ```ruby
-customtask :foo do |cmd|
+foo :foo do |cmd|
   cmd.command = "path/to/foo"
   cmd.configure "path/to/yaml/"
 end
