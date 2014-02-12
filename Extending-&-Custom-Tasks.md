@@ -34,3 +34,38 @@ Now, for the breakdown...
  * `@logger` - comes along with the `include`
 
 # Command-Line Tasks
+
+Tasks that execute a command line application (`exe`, `bat`, or whatever else is executable in your shell) start with the same stuff, but need a little bit more.
+
+```ruby
+require "albacore"
+
+class Foo
+  include Albacore::Task
+  include Albacore::RunCommand
+
+  attr_accessor :bar, :baz
+
+  def initialize()
+    @bar = "whatever"
+  end
+
+  def execute()
+    @logger.debug "tell me something interesting"
+
+    # ... setup the cli properties! ...
+    p = []
+    p << @bar if @bar
+    p << "/baz \"#{@baz}\"" if @baz
+
+    run_command("foo", p)
+  end
+end
+```
+
+And, the statements of interest here are...
+
+ * `include Albacore::RunCommand` - provides access to the `run_command` and other methods of interest
+ * `p = []; p << @bar` - you need to build up the parameters to your command, make the strings work and quote and escape whatever is necessary, we'll take care of `@command`, `@working_directory`, and `@parameters` for you
+ * `result = run_command(...)` - actually run the command!
+
