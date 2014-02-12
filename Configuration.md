@@ -27,8 +27,22 @@ You can set default configurations for a task-type in the Albacore global config
 
 ```ruby
 Albacore.configure do |config|
-  config.msbuild.command = File.join(ENV["PROGRAMFILES"], "Microsoft/MSBuild/bin/msbuild.exe")
+  config.msbuild.command = File.join(ENV["PROGRAMFILES"], "Microsoft Build Tools/bin/msbuild.exe")
 end
+```
+
+Now, any task declaration of that type will have the configuration set already, so
+
+```ruby
+msbuild :foo do |cmd|
+  # ...
+end
+```
+
+Does not need a `command` property and, in fact, it will evaluate to the value from the global block
+
+```ruby
+command #=> "C:/Program Files/Microsoft Build Tools/bin/msbuild.exe"
 ```
 
 # YAML Configuration
