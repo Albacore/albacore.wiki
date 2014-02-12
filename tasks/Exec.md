@@ -3,7 +3,8 @@ Run any arbitrary command from your rakefile.
 ```ruby
 desc "A description of whatever this command does"
 exec :whatever do |cmd|
-  cmd.command = "whatever.exe"
+  cmd.working_directory = "path/to/working/dir"
+  cmd.command = "foo"
   cmd.parameters = ["-q"]
 end
 ```
@@ -11,10 +12,22 @@ end
 # Required Parameters
 
 ## Command
-The command that you wish to use.
+The command that you wish to use. This can be a relative path, for example, to a tool checked into your repository
 
 ```ruby
-command = "whatever.exe"
+command = "path/to/command"
+```
+
+Or an absolute path, for example, to a tool that's installed machine-wide (you may want to use environment variables and `File` methods to ensure system independence)
+
+```ruby
+command = File.join(ENV["PROGRAMFILES"], "path/to/command/install")
+```
+
+Or, if the tool is on your environment `PATH`, whether directly (some tool's `bin` directory) or via a "shim" (like a `bat` file that redirects the call), you can just put the name in
+
+```ruby
+command = "foo"
 ```
 
 # Optional Parameters
