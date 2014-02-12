@@ -2,8 +2,6 @@ _I'm slowly taking over this page for all Albacore 1.0 "global" configuration in
 
 Configure Albacore and tasks in a centralized location, ensuring you do not have to repeat configuration for individual tasks.
 
-# Global Configuration
-
 # Logging
 
 You can configure a global logging level in the Albacore global configuration block. The only option is `:verbose`, actually. Any other value sets it back to "normal". Generally, the reason to set `:verbose` is to see the exact command that is being executed for one of the CLI tasks.
@@ -20,6 +18,16 @@ Apparently, you can control the log level of each task, individually.
 foo :foo do |cmd|
   foo.command = "path/to/foo"
   foo.log_level = :verbose
+end
+```
+
+# Global Task Configuration
+
+You can set default configurations for a task-type in the Albacore global configuration block (`nunit` is a "type" and `nunit :foo do; end` is a "declaration" or an "instance" of a task, if you will). Any specific configuration in a task declaration will override these defaults.
+
+```ruby
+Albacore.configure do |config|
+  config.msbuild.command = File.join(ENV["PROGRAMFILES"], "Microsoft/MSBuild/bin/msbuild.exe")
 end
 ```
 
