@@ -15,7 +15,7 @@ end
 The command that you wish to use. This can be a relative path, for example, to a tool checked into your repository
 
 ```ruby
-command = "path/to/command"
+command = "relative/path/to/command"
 ```
 
 Or an absolute path, for example, to a tool that's installed machine-wide (you may want to use environment variables and `File` methods to ensure system independence)
