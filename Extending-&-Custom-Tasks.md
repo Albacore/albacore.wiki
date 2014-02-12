@@ -1,8 +1,6 @@
 It's now easier than ever to create your own tasks that take advantage of the Albacore infrastructure.
 
-# Arbitrary Ruby Tasks
-
-Start with the following skeleton of a standard Ruby class (in or out of a module, we don't follow good module guidelines here). I'll explain what each part is for and show you where to put your custom code.
+Start with the following skeleton to build a task that executes any arbitrary Ruby code (in or out of a module, we don't follow good module guidelines here). I'll explain what each part is for and show you where to put your custom code.
 
 ```ruby
 require "albacore"
@@ -33,9 +31,7 @@ Now, for the breakdown...
  * `def execute()` - a parameterless `execute` method is required and will be run by Albacore
  * `@logger` - comes along with the `include`
 
-# Command-Line Tasks
-
-Tasks that execute a command line application (`exe`, `bat`, or whatever else is executable in your shell) start with the same stuff, but need a little bit more.
+Tasks that execute a command line application need a little bit more (`exe`, `bat`, or whatever else is executable in your shell).
 
 ```ruby
 require "albacore"
