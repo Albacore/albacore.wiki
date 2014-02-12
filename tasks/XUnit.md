@@ -3,9 +3,9 @@ Run tests written with the XUnit test framework.
 ```ruby
 desc "Run xunit tests"
 xunit :test => [:build] do |cmd|
-  cmd.command = "tools/xunit/xunit.console.exe"
+  cmd.command = "path/to/xunitconsole"
   cmd.assembly = "path/to/test/assembly"
-  cmd.output_path = {:xml => "out/test-results.xml"}
+  cmd.output_path = {:xml => "path/to/results"}
 end
 ```
 
@@ -15,7 +15,7 @@ end
 The location of the xunit console executable.
 
 ```ruby
-command = "tools/xunit/xunit.console.exe"
+command = "path/to/xunitconsole"
 ```
 
 ## Assembly
@@ -31,7 +31,7 @@ assembly = "path/to/test/assembly"
 The type of output and the location of the file to write: `:html`, `xml`, & `:nunit`. If one assembly is specified, this will be unchanged. If multiple assemblies are specified, the output filename will have the current assembly count appended (1-based), like `"out/output_1.html`.
 
 ```ruby
-output_path = {:xml => "out/test-results.xml"}
+output_path = {:xml => "path/to/results"}
 ```
 
 # Guidance
