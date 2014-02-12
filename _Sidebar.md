@@ -1,7 +1,11 @@
  * [[Home|]]
- * [[Edit the Wiki Locally|How-To-Edit-this-Wiki-Locally]]
+ * [[Editing the Wiki|How-To-Edit-this-Wiki-Locally]]
 
-**Meta & Config**
+### Albacore 2.0.0
+
+ * _coming soon!_
+
+### Albacore 1.0.0
 
  * [[Build-Server Integration|Build-Server-Integration]]
  * [[Command Line Task Options|Command-Line-Task-Options]]
@@ -12,7 +16,7 @@
  * [[Task Arguments and Rakefile Parameters|Task-Arguments-And-Rakefile-Parameters]]
  * [[YAML Configuration|YAMLConfig]]
 
-**Tasks**
+#### Tasks
 
  * [[ASP.NET Compiler]]
  * [[Assembly Info]]
