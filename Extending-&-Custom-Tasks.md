@@ -65,8 +65,6 @@ And, the statements of interest here are...
  * `p = []; p << @bar` - you need to build up the parameters to your command, make the strings work and quote and escape whatever is necessary, we'll take care of `@command`, `@working_directory`, and `@parameters` for you
  * `result = run_command(...)` - actually run the command!
 
-# Other Considerations
-
 You can make some properties required by using a guard-clause in the `execute` method, like 
 
 ```ruby
@@ -79,7 +77,7 @@ You can pick the name of your custom task method, instead of having it assigned 
 TaskName = :fizz
 ```
 
-# Global & YAML Configuration
+## Global & YAML Configuration
 
 To have your custom task participate in Albacore's global configuration block or YAML configuration, you need to jump through a few hoops (the API is a little wonky and, honestly, I'm not sure how much of this is necessary, but I know this style "just works")...
 
