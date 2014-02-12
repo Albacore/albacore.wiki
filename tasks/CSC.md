@@ -3,7 +3,6 @@ Run the C# compiler directly, to compile your code and build your projects.
 ```ruby
 desc "Manually compile this project"
 csc :build do |cmd|
-  cmd.command = "path/to/csc"
   cmd.compile = ["file1", "file2", ..., "fileN"]
   cmd.out = "path/to/output/target"
   cmd.target = :library
