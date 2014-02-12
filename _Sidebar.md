@@ -12,7 +12,6 @@
  * [[Command Line Task Options|Command-Line-Task-Options]]
  * [[Configuration|]]
  * [[Custom Tasks|Custom-Tasks]]
- * [[Logging Options|Logging-Options]]
 
 #### Tasks
 
