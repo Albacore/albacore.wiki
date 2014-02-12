@@ -2,7 +2,7 @@ Connect to a remote PuTTY SSH Server and execute commands.
 
 ```ruby
 plink :unpack do |cmd|
-  cmd.command = "path/to/plink.exe"
+  cmd.command = "path/to/plink"
   cmd.host = "mywebserver"
   cmd.port = "1234"
   cmd.user = "username"
@@ -20,7 +20,7 @@ end
 The path to the plink application.
 
 ```ruby
-command = "path/to/plink.exe"
+command = "path/to/plink"
 ```
 
 ## Host
