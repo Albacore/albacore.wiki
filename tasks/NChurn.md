@@ -3,14 +3,14 @@ Run [NChurn](http://github.com/jondot/nchurn) on your repository. This task can 
 ```ruby
 desc "Check the churn on this repository"
 nchurn :churn do |cmd|
-  cmd.command = "tools/nchurn/nchurn.exe"
-  cmd.input = "file.txt"
-  cmd.output = "out/churn-#{version}.txt"
+  cmd.command = "path/to/nchurn"
+  cmd.input = "path/to/input"
+  cmd.output = "path/to/output"
   cmd.from = (DateTime.now - 3) #=> 3 days ago
   cmd.churn = 4
   cmd.top = 10
   cmd.report_as = :xml
-  cmd.env_paths = ["c:/tools"]
+  cmd.env_paths = ["some/bin/path"]
   cmd.adapter = :git
   cmd.exclude = "exe"
   cmd.include = "foo"
@@ -20,10 +20,10 @@ end
 # Required Parameters
 
 ## Command
-The location of the nchurn.exe application.
+The location of the nchurn command line application.
 
 ```ruby
-command = "tools/nchurn/nchurn.exe"
+command = "path/to/nchurn"
 ```
 
 # Optional Parameters
@@ -32,7 +32,7 @@ command = "tools/nchurn/nchurn.exe"
 Get input from a file instead of a revision system query.
 
 ```ruby
-input = "file.txt"
+input = "path/to/input"
 ```
 
 You should specify the correct revision system: `:auto` (default), `:tfs`, `:svn`, `:git`, `:hg`.
@@ -46,7 +46,7 @@ Output to the specified file in one of the supported styles: `:table` (default),
 
 ```ruby
 report_as = :xml
-output = "out/churn-#{version}.txt"
+output = "path/to/output"
 ```
 
 ## From
@@ -75,7 +75,7 @@ top = 10
 Add these paths to your environment's `PATH`, to access tools, like `svn.exe`.
 
 ```ruby
-env_paths = ["c:/tools"]
+env_paths = ["some/bin/path"]
 ```
 
 ## Exclude & Include
@@ -93,5 +93,5 @@ Typically, under CI, you would want to use XML reporting with an XSLT, either on
 
 ```ruby
 report_as = :xml
-output = "out/churn.xml"
+output = "path/to/output"
 ```
