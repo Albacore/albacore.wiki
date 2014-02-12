@@ -3,9 +3,9 @@ Run tests written with the NUnit test framework.
 ```ruby
 desc "Run all nunit tests"
 nunit :test => [:build] do |cmd|
-  cmd.command = "tools/nunit/nunit-console.exe"
-  cmd.assemblies = ["bin/Release/MyTests.dll"]
-  cmd.results_path = "out/test-report.xml"
+  cmd.command = "path/to/nunitconsole"
+  cmd.assemblies = FileList["wildcard/path/to/assemblies"]
+  cmd.results_path = "path/to/results"
   cmd.no_logo
 end
 ```
@@ -16,14 +16,14 @@ end
 The location of the nunit console executable.
 
 ```ruby
-command = "tools/nunit/nunit-console.exe"
+command = "path/to/nunitconsole"
 ```
 
 ## Assemblies
 One or more assemblies containing `[TestFixture]`s for nunit to run. You can use a simple array or a Rake `FileList`.
 
 ```ruby
-assemblies = FileList["bin/Release/*.Tests.dll"]
+assemblies = FileList["wildcard/path/to/assemblies"]
 ```
 
 # Optional Parameters
@@ -32,7 +32,7 @@ assemblies = FileList["bin/Release/*.Tests.dll"]
 The output path for the results XML file that NUnit always generates.
 
 ```ruby
-results_path = "out/test-report.xml"
+results_path = "path/to/results"
 ```
 
 ## No Logo
