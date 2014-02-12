@@ -8,6 +8,42 @@ Configure Albacore and tasks in a centralized location, ensuring you do not have
 
 # YAML Configuration
 
+Most tasks can be configured via an external YAML file. The main scenario is when you want to check-in the `Rakefile`, but use per-environment configurations. For example, you could use YAML configuration to control connection strings on database tasks (local machine vs. build server).
+
+Albacore will automatically search for a configuration files named after the down-cased task name being executed. If it finds one, it will auto-configure the task, then apply any configuration from the task declaration.
+
+For example, given the following task declaration
+
+```ruby
+customtask :foo do |cmd|
+  cmd.command = "path/to/foo"
+  cmd.connection = "default-connection"
+end
+```
+
+And the following configuration file, `foo.yml`
+
+```ruby
+---
+connection = "my-connection"
+```
+
+The resulting configuration will be 
+
+```ruby
+command    #=> "path/to/foo"
+connection #=> "my-connection
+```
+
+You can call also call the `configure` method to explicitly provide a configuration file.
+
+```ruby
+customtask :foo do |cmd|
+  cmd.command = "path/to/foo"
+  cmd.configure "path/to/yaml/"
+end
+```
+
 # Archive/Rewrite
 
 h2. Setting Configuration Options
