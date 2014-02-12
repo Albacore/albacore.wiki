@@ -33,10 +33,10 @@ command = "foo"
 # Optional Parameters
 
 ## Parameters
-Any valid parameter for your command, as an array.
+Any valid parameter for your command, as an array, you are responsible for any quoting necessary (especially when inserting file paths or anything that may have spaces).
 
 ```ruby
-parameters = ["-q", "-s"]
+parameters = ["/S", "/File \"path/to/file\""]
 ```
 
 ## Working Directory
