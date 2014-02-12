@@ -25,7 +25,9 @@ command = "tools/ncover/ncover.console.exe"
 ```
 
 ## Test Runner
-NCover analyzes code that is being executed through a test runner. Test runners need to provide a `get_command_line` method that returns a string. The string returned from this method will be passed directly into this command. The only test runner available, at this time, is NUnit.
+NCover analyzes code that is being executed through a test runner. Test runners need to provide a `get_command_line` method that returns a string. The string returned from this method will be passed directly into this command. 
+
+Supported runners (tasks): `nunit`, `mstest`, `mspec`, `xunit`
 
 ```ruby
 nunit = NUnitTestRunner.new
