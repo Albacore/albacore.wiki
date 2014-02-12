@@ -13,7 +13,6 @@
  * [[Custom Tasks|Custom-Tasks]]
  * [[Logging Options|Logging-Options]]
  * [[Sample Usages|Sample-Usages]]
- * [[Task Arguments and Rakefile Parameters|Task-Arguments-And-Rakefile-Parameters]]
  * [[YAML Configuration|YAMLConfig]]
 
 #### Tasks
