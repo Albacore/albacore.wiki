@@ -57,12 +57,12 @@ Show the SQL statements generated and execution time in the console.
 verbose
 ```
 
-## Output & Output Filename
+## Out & Out File
 Output generated SQL to a file. Use the output filename to control the filename, otherwise `<assemblyname>.sql` is the default.
 
 ```ruby
-output
-output_filename = "bin/migrations/migrate.sql"
+out
+out_file = "path/to/generated/sql"
 ```
 
 ## Namespace
