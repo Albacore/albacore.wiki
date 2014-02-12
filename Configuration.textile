@@ -1,4 +1,14 @@
+_I'm slowly taking over this page for all Albacore 1.0 "global" configuration information_
+
 Configure Albacore and tasks in a centralized location, ensuring you do not have to repeat configuration for individual tasks.
+
+# Global Configuration
+
+# Logging
+
+# YAML Configuration
+
+# Archive/Rewrite
 
 h2. Setting Configuration Options
 
