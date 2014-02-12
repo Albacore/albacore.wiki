@@ -12,7 +12,7 @@ class Foo
 
   attr_accessor :bar, :baz
 
-  def initialize(bar = "bar")
+  def initialize(bar = "whatever")
     @bar = bar
   end
 
