@@ -35,4 +35,16 @@ output_path = {:xml => "out/test-results.xml"}
 ```
 
 # Guidance
-_(none)_
+
+## Multiple Test Assemblies
+
+You, unfortunately, must write a task per test assembly, and, I don't think you can depend on Rake's `FileList` because your build might be creating these assemblies (and they wouldn't exist at the time)
+
+So, be careful not to do this... 
+
+```ruby
+xunit_assemblies = FileList["path/to/assemblies/with/wildcards"]
+xunit_assemblies.each do |name|
+  xunit.assembly = name
+end
+```
