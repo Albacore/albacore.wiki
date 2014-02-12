@@ -69,3 +69,16 @@ And, the statements of interest here are...
  * `p = []; p << @bar` - you need to build up the parameters to your command, make the strings work and quote and escape whatever is necessary, we'll take care of `@command`, `@working_directory`, and `@parameters` for you
  * `result = run_command(...)` - actually run the command!
 
+# Other Considerations
+
+You can make some properties required by making a guard-clause in the `execute` method, like 
+
+```ruby
+raise "foo requires #bar" unless @bar
+```
+
+You can pick the name of your custom task method, instead of having it assigned from the `class` name, provide this line inside your class
+
+```ruby
+TaskName = :fizz
+```
