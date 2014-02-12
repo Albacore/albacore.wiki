@@ -71,7 +71,7 @@ And, the statements of interest here are...
 
 # Other Considerations
 
-You can make some properties required by making a guard-clause in the `execute` method, like 
+You can make some properties required by using a guard-clause in the `execute` method, like 
 
 ```ruby
 raise "foo requires #bar" unless @bar
