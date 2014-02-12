@@ -85,3 +85,32 @@ foo :foo do |cmd|
   cmd.configure "path/to/yaml/"
 end
 ```
+
+# CI Servers
+
+Most of the time, Rake is executed from the directory containing the `Rakefile` and that's the best/easiest option. It's great if it happens automatically. Then, you can configure your tasks with short, relative file paths, like `tools/nunit/nunit-console.exe`, where that `tools/` directory is checked into your repository root.
+
+However, some CI servers, in particular, are a pain in the ass and run Rake from a different working directory. If you have a setup like this, you'll need to use some of the Ruby `File` methods to manipulate all of your paths.
+
+First, understand the special `__FILE__` variable in Ruby:
+
+ * `__FILE__`: the "relative" path to the file from the current execution directory
+
+Then, this code will get you the absolute directory containing your `Rakefile`
+
+```ruby
+File.expand_path(File.dirname(__FILE__))
+```
+
+And, you can use this and `File.join` throughout your task configurations to fix all of your paths.
+
+```ruby
+here = File.expand_path(File.dirname(__FILE__))
+
+foo :foo do |cmd|
+  cmd.command = File.join(here, "path/to/foo")
+end
+```
+
+While these recommendations will also work in the "good" scenario, avoid them until you need them because of all the clutter they introduce.
+
