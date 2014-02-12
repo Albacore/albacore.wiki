@@ -2,27 +2,19 @@ Push a NuGet package online.
 
 ```ruby
 nugetpush :push => [:pack] do |cmd|
-  cmd.command = "path/to/nuget.exe"
-  cmd.package = "myproject.nupkg"
-  cmd.apikey = "abcsecretsxyz"
+  cmd.package = "path/to/nupkg"
+  cmd.api_key = "abcsecretsxyz"
   cmd.source = "http://nuget.gw.symbolsource.org/Public/Nuget"
 end
 ```
 
 # Required Parameters
 
-## Command
-The location of the nuget command line application.
-
-```ruby
-command = "path/to/nuget.exe"
-```
-
 ## Package
 The location of the NuGet package.
 
 ```ruby
-package = "myproject.nupkg"
+package = "path/to/nupkg"
 ```
 
 # Optional Parameters
@@ -31,7 +23,7 @@ package = "myproject.nupkg"
 The API key to push to the NuGet server.
 
 ```ruby
-apikey = "abcsecretxyz"
+api_key = "abcsecretxyz"
 ```
 
 ## Source
