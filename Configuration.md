@@ -6,6 +6,23 @@ Configure Albacore and tasks in a centralized location, ensuring you do not have
 
 # Logging
 
+You can configure a global logging level in the Albacore global configuration block. The only option is `:verbose`, actually. Any other value sets it back to "normal". Generally, the reason to set `:verbose` is to see the exact command that is being executed for one of the CLI tasks.
+
+```ruby
+Albacore.configure do |config|
+  config.log_level = :verbose
+end
+```
+
+Apparently, you can control the log level of each task, individually.
+
+```ruby
+foo :foo do |cmd|
+  foo.command = "path/to/foo"
+  foo.log_level = :verbose
+end
+```
+
 # YAML Configuration
 
 Most tasks can be configured via an external YAML file. The main scenario is when you want to check-in the `Rakefile`, but use per-environment configurations. For example, you could use YAML configuration to control connection strings on database tasks (local machine vs. build server).

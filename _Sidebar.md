@@ -9,6 +9,7 @@
 ### Albacore 1.0.0
 
  * [[Build-Server Integration|Build-Server-Integration]]
+ * [[Command Line Task Options|Command-Line-Task-Options]]
  * [[Configuration|]]
  * [[Custom Tasks|Custom-Tasks]]
 
