@@ -1,5 +1,6 @@
  * [[Home|]]
  * [[Editing the Wiki|How-To-Edit-this-Wiki-Locally]]
+ * [[Who's Who|Who's Using Albacore]]
 
 ### Albacore 2.0.0
 
@@ -12,7 +13,6 @@
  * [[Configuration|]]
  * [[Custom Tasks|Custom-Tasks]]
  * [[Logging Options|Logging-Options]]
- * [[Sample Usages|Sample-Usages]]
  * [[YAML Configuration|YAMLConfig]]
 
 #### Tasks
