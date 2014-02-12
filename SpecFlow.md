@@ -43,7 +43,6 @@ Define a separate task for each of your acceptance test projects and you can use
 
 ```ruby
 acceptance_tests = FileList["source/**/*.AcceptanceTests.csproj"]
-
 acceptance_tests.each do |proj|
   specflow proj => [:test] do |cmd|
     cmd.command = "tools/specflow/specflow.exe"
