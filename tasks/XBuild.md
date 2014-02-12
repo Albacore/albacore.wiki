@@ -2,7 +2,7 @@ Like, msbuild, but for Linux/mono.
 
 ```ruby
 xbuild :build do |cmd|
-  cmd.solution = "MySolution.sln"
+  cmd.solution = "path/to/solution"
   cmd.targets = [:Clean, :Build]
   cmd.properties = {:Configuration => "Release"}
 end
@@ -14,7 +14,7 @@ end
 The location of the solution file.
 
 ```ruby
-solution = "MySolution.sln"
+solution = "path/to/solution"
 ```
 
 # Optional Parameters
