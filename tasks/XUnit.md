@@ -46,7 +46,7 @@ xunit_assemblies.each do |name|
   xunit name do |cmd|
     cmd.command = "xunit"
     cmd.assembly = name
-    cmd.output_path = {:html => "#{File.basename(name).html}}
+    cmd.output_path = {:html => "#{File.basename(name).html}"}
   end
 end
 ```
