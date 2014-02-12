@@ -82,3 +82,30 @@ You can pick the name of your custom task method, instead of having it assigned 
 ```ruby
 TaskName = :fizz
 ```
+
+# Global & YAML Configuration
+
+To have your custom task participate in Albacore's global configuration block or YAML configuration, you need to jump through a few hoops (the API is a little wonky and, honestly, I'm not sure how much of this is necessary, but I know this style "just works")...
+
+```ruby
+require "albacore"
+
+module FooConfig
+  include Albacore::Configuration
+
+  def self.fooconfig()
+     @config ||= OpenStruct.new.extend(OpenStructToHash).extend(Foo)
+  end
+
+  def foo()
+    config || = FooConfig.fooconfig()
+    yield(config) if block_given?
+    config
+  end
+end
+
+class Foo
+  # in addition to all the other parts (above)
+  include FooConfig
+end
+```
