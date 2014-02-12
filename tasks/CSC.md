@@ -5,7 +5,7 @@ desc "Manually compile this project"
 csc :build do |cmd|
   cmd.command = "path/to/csc"
   cmd.compile = ["file1", "file2", ..., "fileN"]
-  cmd.ouput = "path/to/output/target"
+  cmd.out = "path/to/output/target"
   cmd.target = :library
   cmd.debug
   cmd.define = [:foo, :bar]
@@ -23,11 +23,11 @@ An array of files to compile.
 compile = ["file1", "file2"]
 ```
 
-## Output
+## Out
 The file to output, including extension: `exe` or `dll`. 
 
 ```ruby
-output = "path/to/output/target"
+out = "path/to/output/target"
 ```
 
 ## Target
