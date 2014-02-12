@@ -10,7 +10,7 @@
 
  * [[Home|]]
  * [[Configuration|]]
- * [[Extending|Custom-Tasks]]
+ * [[Extending|Extending-&-Custom-Tasks]]
 
 #### Tasks
 
