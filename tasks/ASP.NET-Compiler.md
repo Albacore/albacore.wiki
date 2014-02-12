@@ -3,8 +3,9 @@ You can run the ASP.NET Compiler on your web projects.
 ```ruby
 desc "Compile the website"
 aspnetcompiler :compile => [:build] do |cmd|
-  cmd.physical_path = "source/MyWebApplication"
-  cmd.target_path = "bin/MyWebApplication"
+  cmd.command = "path/to/aspnet_compiler"
+  cmd.physical_path = "path/to/webapp"
+  cmd.target_path = "path/to/target"
   cmd.updateable
   cmd.force
 end
