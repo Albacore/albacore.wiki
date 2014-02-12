@@ -12,8 +12,8 @@ class Foo
 
   attr_accessor :bar, :baz
 
-  def initialize(bar = "whatever")
-    @bar = bar
+  def initialize()
+    @bar = "whatever"
   end
 
   def execute()
@@ -25,12 +25,12 @@ end
 
 Now, for the breakdown...
 
- * `require "albacore"` - ensures you have the Albacore library loaded
- * `class Foo` - the down-cased name of your class will be your task name (for example, `foo :foo do; end`)
- * `include Albacore::Task` - does all of the magic Albacore infrastructure stuff (including making a task name out of your class's name)
- * `attr_accessor :bar, :baz` - the properties the user will set in the declaration of your task in their `Rakefile`
- * `def initialize()` - must have a parameterless, or all optional parameters, constructor.
- * `def execute()` - parameterless `execute` method will be run by the Albacore infrastructure
- * `@logger` - you have access to a logger, thanks to the `include`
+ * `require "albacore"` - load the entire Albacore library
+ * `class Foo` - this will become the name of your custom task (down-cased)
+ * `include Albacore::Task` - magic Albacore infrastructure stuff
+ * `attr_accessor :bar, :baz` - user configurable properties 
+ * `def initialize()` - a parameterless constructor is required, default values can be assigned in the body of the constructor
+ * `def execute()` - a parameterless `execute` method is required and will be run by Albacore
+ * `@logger` - comes along with the `include`
 
 # Command-Line Tasks
