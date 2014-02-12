@@ -104,8 +104,8 @@ module FooConfig
   end
 end
 
+# in addition to all the other parts (above)
 class Foo
-  # in addition to all the other parts (above)
   include FooConfig
 
   def initialize()
