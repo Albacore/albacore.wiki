@@ -5,11 +5,11 @@ desc "Manually compile this project"
 csc :build do |cmd|
   cmd.command = "path/to/csc"
   cmd.compile = ["file1", "file2", ..., "fileN"]
-  cmd.ouput = "myproject.dll"
+  cmd.ouput = "path/to/output/target"
   cmd.target = :library
   cmd.debug
   cmd.define = [:foo, :bar]
-  cmd.doc = "path/to/docfile.xml"
+  cmd.doc = "path/to/docfile"
   cmd.optimize
 end
 ```
@@ -27,7 +27,7 @@ compile = ["file1", "file2"]
 The file to output, including extension: `exe` or `dll`. 
 
 ```ruby
-output = "bin/MyProject.dll"
+output = "path/to/output/target"
 ```
 
 ## Target
@@ -83,7 +83,7 @@ define = [:foo, :bar]
 Produce XML documentation at this location. 
 
 ```ruby
-doc = "path/to/docfile.xml"
+doc = "path/to/docfile"
 ```
 
 ## Optimize
