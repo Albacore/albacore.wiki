@@ -18,7 +18,7 @@ class Foo
 
   def execute()
     @logger.debug "tell me something interesting"
-    # ... do something with your attributes! ...
+    # ... do something! ...
   end
 end
 ```
