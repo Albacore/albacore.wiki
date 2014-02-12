@@ -5,7 +5,7 @@ desc "Run all of the solution's specs"
 mspec :test => [:build] do |cmd|
   cmd.command = "path/to/mspec"
   cmd.assemblies = FileList["wildcard/path/to/assemblies"]
-  cmd.results_path = {:html => "path/to/output"}
+  cmd.results_path = {:html => "path/to/results"}
 end
 ```
 
@@ -33,7 +33,7 @@ assemblies = FileList["wildcard/path/to/assemblies"]
 The path to the formatted test run report, supports: `:xml` & `:html`
 
 ```ruby
-results_path = {:html => "path/to/report"}
+results_path = {:html => "path/to/results"}
 ```
 
 # Guidance
