@@ -107,5 +107,10 @@ end
 class Foo
   # in addition to all the other parts (above)
   include FooConfig
+
+  def initialize()
+    super()
+    update_attributes(foo.to_hash)
+  end
 end
 ```
