@@ -4,13 +4,13 @@ Run code coverage analysis through NCover 3's NCover Console app.
 desc "Run code coverage analysis"
 ncoverconsole :coverage => [:build] do |cmd|
   nunit = NUnitTestRunner.new
-  nunit.command = "tools/nunit/nunit-console.exe"
-  nunit.assemblies = ["bin/Release/MySolution.Tests.dll"]
+  nunit.command = "path/to/nunit"
+  nunit.assemblies = FileList["wildcard/path/to/assemblies"]
   nunit.options = ["/noshadow"]
 
-  cmd.command = "tools/ncover/NCover.Console.exe"
-  cmd.output = {:xml => "out/coverage.xml"}
-  cmd.working_directory = "out/coverage"
+  cmd.command = "path/to/ncoverconsole"
+  cmd.output = {:xml => "path/to/output"}
+  cmd.working_directory = "path/to/working/dir"
   cmd.test_runner = nunit
 end
 ```
@@ -21,7 +21,7 @@ end
 The location of the ncover.console executable. This can be an absolute or relative path, and should include the executable name.
 
 ```ruby
-command = "tools/ncover/ncover.console.exe"
+command = "path/to/ncoverconsole"
 ```
 
 ## Test Runner
@@ -31,8 +31,8 @@ Supported runners (tasks): `nunit`, `mstest`, `mspec`, `xunit`
 
 ```ruby
 nunit = NUnitTestRunner.new
-nunit.command = "tools/nunit/nunit-console.exe"
-nunit.assemblies = ["bin/Release/MySolution.Tests.dll"]
+nunit.command = "path/to/nunit"
+nunit.assemblies = FileList["wildcard/path/to/assemblies"]
 nunit.parameters = ["/noshadow"]
 
 test_runner = nunit
@@ -44,7 +44,7 @@ test_runner = nunit
 The coverage output type and location, relative to the working directory: `:xml`, `:html`.
 
 ```ruby
-output = {:xml => "coverage.xml"}
+output = {:xml => "path/to/output"}
 ```
 
 If you do not provide an `:xml` file name, a "coverage.xml" file will be produced in the current folder. If you do not provide an `:html` file name, no report will be generated. If you only specify a folder and do not provide a specific file name for the report, a "fullcoveragereport.html" file will be generated.
@@ -69,7 +69,7 @@ exclude_assemblies = ["DontUseThis.*"]
 Or a Rake `FileList`
 
 ```ruby
-include_assemblies = FileList["**/bin/Release/MyProject.*.dll"]
+include_assemblies = FileList["wildcard/path/to/assemblies"]
 ```
 
 ## Include Attributes & Exclude Attributes
@@ -93,3 +93,6 @@ Do not temporarily register the NCover DLL for the current user.
 ```ruby
 no_registration
 ```
+
+# Guidance
+_(none)_
