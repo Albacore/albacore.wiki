@@ -5,7 +5,7 @@ desc "Merge A & B into the Master assembly"
 ilmerge :merge => [:build] do |cmd|
   cmd.command = "path/to/ilmerge"
   cmd.assemblies = FileList["wildcard/path/to/assemblies"]
-  cmd.output = "path/to/output/assembly"
+  cmd.out = "path/to/output/assembly"
 end
 ```
 
@@ -15,21 +15,21 @@ end
 The filename & location of the ilmerge executable.
 
 ```ruby
-m.command = "path/to/ilmerge"
+command = "path/to/ilmerge"
 ```
 
 ## Assemblies
 A list of all input assemblies, including path, as an array or Rake `FileList`.
 
 ```ruby
-m.assemblies = FileList["wildcard/path/to/assemblies"]
+assemblies = FileList["wildcard/path/to/assemblies"]
 ```
 
-## Output
+## Out
 The name of the merged assembly, including path.
 
 ```ruby
-m.output = "path/to/output/assembly"
+out = "path/to/output/assembly"
 ```
 
 # Optional Parameters
