@@ -1,4 +1,4 @@
-Run any arbitrary command from your rakefile.
+Run any arbitrary command from your rakefile. All tasks that just wrap a command line application will inherit the properties from this task, even if they aren't documented (it gets kind of redundant).
 
 ```ruby
 desc "A description of whatever this command does"
