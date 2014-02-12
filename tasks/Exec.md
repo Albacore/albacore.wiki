@@ -50,4 +50,4 @@ working_directory = "foo/bar"
 
 ## Use Framework Version
 
-_talk about the `use` method that accepts various framework identifiers and is used to find installation paths_
+We need to talk about the _use_ method that is attached to some task's configurations.
