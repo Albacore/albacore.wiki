@@ -25,7 +25,7 @@ And the following configuration file, `foo.yml`
 
 ```ruby
 ---
-connection = "my-connection"
+connection: "my-connection"
 ```
 
 The resulting configuration will be 
