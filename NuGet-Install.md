@@ -3,7 +3,6 @@ Install a NuGet package.
 ```ruby
 desc "Install required packages"
 nugetinstall :install do |cmd|
-  cmd.command = "path/to/nuget.exe"
   cmd.package = "foo"
   cmd.verion = "1.0"
   cmd.prerelease
@@ -11,13 +10,6 @@ end
 ```
 
 # Required Parameters
-
-## Command
-The location of the nuget application.
-
-```ruby
-command = "path/to/nuget.exe"
-```
 
 ## Package
 The name of the nuget package to install.
