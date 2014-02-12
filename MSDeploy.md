@@ -22,7 +22,7 @@ You can define an `exec` task that runs the built msdeploy `cmd` file.
 
 ```ruby
 exec :deploy do |cmd|
-  cmd.command = "source/mywebsite/obj/package/Release/mywebsite.deploy.cmd"
+  cmd.command = "path/to/deploy.cmd"
   cmd.parameters = ["/Y"]
 end
 ```
