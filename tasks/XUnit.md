@@ -5,7 +5,7 @@ desc "Run xunit tests"
 xunit :test => [:build] do |cmd|
   cmd.command = "path/to/xunitconsole"
   cmd.assembly = "path/to/test/assembly"
-  cmd.output_path = {:xml => "path/to/results"}
+  cmd.results_path = {:xml => "path/to/results"}
 end
 ```
 
@@ -27,11 +27,11 @@ assembly = "path/to/test/assembly"
 
 # Optional Parameters
 
-## Output Path
+## Results Path
 The type of output and the location of the file to write: `:html`, `xml`, & `:nunit`. If one assembly is specified, this will be unchanged. If multiple assemblies are specified, the output filename will have the current assembly count appended (1-based), like `"out/output_1.html`.
 
 ```ruby
-output_path = {:xml => "path/to/results"}
+results_path = {:xml => "path/to/results"}
 ```
 
 # Guidance
