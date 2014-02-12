@@ -48,4 +48,5 @@ erb  "template.config", :as => "other.config", :locals => {:password => "xyz"}
 ```
 
 # Guidance
-_(none)_
+
+**Be very careful with this task.** Try not to use it to move files to remote shares or anything. It essentially runs **`rm -rf <destination>`** if you do not specify `preserve`. Test it locally, a lot.
