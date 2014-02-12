@@ -3,7 +3,7 @@ Run jagregory's docu console application to create csharp project documentation.
 ```ruby
 desc "Generate project documentation"
 docu :doc => [:build] do |cmd|
-  cmd.command = "path/to/docu.exe"
+  cmd.command = "path/to/docu"
   cmd.assemblies = FileList["bin/Release/MyProject.*.dll"]
   cmd.xml_files = FileList["source/**/bin/Release/*Docs*.xml"]
 end
@@ -15,7 +15,7 @@ end
 The location of the docu console application.
 
 ```ruby
-command = "path/to/docu.exe"
+command = "path/to/docu"
 ```
 
 # Optional Parameters
