@@ -21,7 +21,7 @@ command = "relative/path/to/command"
 Or an absolute path, for example, to a tool that's installed machine-wide (you may want to use environment variables and `File` methods to ensure system independence)
 
 ```ruby
-command = File.join(ENV["PROGRAMFILES"], "path/to/command/install")
+command = File.join(ENV["PROGRAMFILES"], "partial/path/to/command/install")
 ```
 
 Or, if the tool is on your environment `PATH`, whether directly (some tool's `bin` directory) or via a "shim" (like a `bat` file that redirects the call), you can just put the name in
