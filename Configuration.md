@@ -1,9 +1,9 @@
 There are a handful of global configuration options you should be aware of.
 
- * [Logging|]
- * [Global Configuration|]
- * [YAML Configuration|]
- * [CI Servers|]
+ * [Logging|https://github.com/Albacore/albacore/wiki/Configuration#Logging]
+ * [Global Configuration|https://github.com/Albacore/albacore/wiki/Configuration#Global-Configuration]
+ * [YAML Configuration|https://github.com/Albacore/albacore/wiki/Configuration#YAML-Configuration]
+ * [CI Servers|https://github.com/Albacore/albacore/wiki/Configuration#CI-Servers]
 
 # Logging
 
