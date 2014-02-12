@@ -13,7 +13,6 @@
  * [[Configuration|]]
  * [[Custom Tasks|Custom-Tasks]]
  * [[Logging Options|Logging-Options]]
- * [[YAML Configuration|YAMLConfig]]
 
 #### Tasks
 
