@@ -17,7 +17,7 @@ end
 Specifies the physical path of the application to be compiled. If this parameter is missing, the IIS metabase is used to locate the application.
 
 ```ruby
-physical_path = "source/MyWebApplication"
+physical_path = "path/to/webapp"
 ```
 
 ## Virtual Path
@@ -33,7 +33,7 @@ virtual_path = "/foo"
 Specifies the physical path to which the application is compiled. If not specified, the application is precompiled in-place.
 
 ```ruby
-target_path = "bin/MyWebApplication"
+target_path = "path/to/target"
 ```
 
 ## Updateable
