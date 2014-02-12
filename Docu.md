@@ -4,8 +4,8 @@ Run jagregory's docu console application to create csharp project documentation.
 desc "Generate project documentation"
 docu :doc => [:build] do |cmd|
   cmd.command = "path/to/docu"
-  cmd.assemblies = FileList["bin/Release/MyProject.*.dll"]
-  cmd.xml_files = FileList["source/**/bin/Release/*Docs*.xml"]
+  cmd.assemblies = FileList["wildard/path/to/assemblies"]
+  cmd.xml_files = FileList["wildcard/path/to/xml/files"]
 end
 ```
 
@@ -24,14 +24,15 @@ command = "path/to/docu"
 The assemblies to document.
 
 ```ruby
-assemblies = FileList["bin/Release/MyProject.*.dll"]
+assemblies = FileList["wildard/path/to/assemblies"]
 ```
 
 ## XML Files
 Some sort of XML files to process (I can't find documentation on this option).
 
 ```ruby
-xml_files = FileList["source/**/bin/Release/*Docs*.xml"]
+xml_files = FileList["wildard/path/to/xml/files"]
 ```
 
 # Guidance
+_(none)_
