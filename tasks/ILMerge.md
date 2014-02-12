@@ -3,20 +3,12 @@ ILMerge is a utility from Microsoft Research for merging multiple .NET assemblie
 ```ruby
 desc "Merge A & B into the Master assembly"
 ilmerge :merge => [:build] do |cmd|
-  cmd.command = "path/to/ilmerge"
   cmd.assemblies = FileList["wildcard/path/to/assemblies"]
   cmd.out = "path/to/output/assembly"
 end
 ```
 
 # Required Parameters
-
-## Command
-The filename & location of the ilmerge executable.
-
-```ruby
-command = "path/to/ilmerge"
-```
 
 ## Assemblies
 A list of all input assemblies, including path, as an array or Rake `FileList`.
