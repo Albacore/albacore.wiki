@@ -2,9 +2,9 @@ Run the SpecFlow test runner.
 
 ```ruby
 specflow :test_report => [:test] do |cmd|
-  cmd.command = "tools/specflow/specflow.exe"
+  cmd.command = "path/to/specflow"
   cmd.report = :nunitexecutionreport
-  cmd.project = "source/AcceptanceTests/AcceptanceTests.csproj"
+  cmd.project = "path/to/proj"
 end
 ```
 
@@ -14,7 +14,7 @@ end
 The path to the specflow console runner.
 
 ```ruby
-command = "tools/specflow/specflow.exe"
+command = "path/to/specflow"
 ```
 
 ## Report
@@ -28,7 +28,7 @@ report = :nunitexecutionreport
 The project file containing the feature files.
 
 ```ruby
-project = "source/AcceptanceTests/AcceptanceTests.csproj"
+project = "path/to/proj"
 ```
 
 # Optional Parameters
