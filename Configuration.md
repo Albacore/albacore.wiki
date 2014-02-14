@@ -1,9 +1,9 @@
 There are a handful of global configuration options you should be aware of.
 
  * [Logging](#Logging)
- * [Global Configuration](https://github.com/Albacore/albacore/wiki/Configuration#Global-Configuration)
- * [YAML Configuration](https://github.com/Albacore/albacore/wiki/Configuration#YAML-Configuration)
- * [CI Servers](https://github.com/Albacore/albacore/wiki/Configuration#CI-Servers)
+ * [Global Task Configuration](#Global-Task-Configuration)
+ * [YAML Configuration](#YAML-Configuration)
+ * [CI Servers](#CI-Servers)
 
 <a name="Logging"/>
 # Logging
@@ -25,6 +25,7 @@ foo :foo do |cmd|
 end
 ```
 
+<a name="Global-Task-Configuration"/>
 # Global Task Configuration
 
 You can set default configurations for a task-type in the Albacore global configuration block (`nunit` is a "type" and `nunit :foo do; end` is a "declaration" or an "instance" of a task, if you will). Any specific configuration in a task declaration will override these defaults.
@@ -49,6 +50,7 @@ Does not need a `command` property and, in fact, it will evaluate to the value f
 command #=> "C:/Program Files/Microsoft Build Tools/bin/msbuild.exe"
 ```
 
+<a name="YAML-Configuration"/>
 # YAML Configuration
 
 Most tasks can be configured via an external YAML file. The main scenario is when you want to check-in the `Rakefile`, but use per-environment configurations. For example, you could use YAML configuration to control connection strings on database tasks (local machine vs. build server).
