@@ -89,6 +89,7 @@ foo :foo do |cmd|
 end
 ```
 
+<a name="CI-Servers"/>
 # CI Servers
 
 Most of the time, Rake is executed from the directory containing the `Rakefile` and that's the best/easiest option. It's great if it happens automatically. Then, you can configure your tasks with short, relative file paths, like `tools/nunit/nunit-console.exe`, where that `tools/` directory is checked into your repository root.
