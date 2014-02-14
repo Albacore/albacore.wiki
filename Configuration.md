@@ -1,10 +1,11 @@
 There are a handful of global configuration options you should be aware of.
 
- * [Logging](https://github.com/Albacore/albacore/wiki/Configuration#Logging)
+ * [Logging](#Logging)
  * [Global Configuration](https://github.com/Albacore/albacore/wiki/Configuration#Global-Configuration)
  * [YAML Configuration](https://github.com/Albacore/albacore/wiki/Configuration#YAML-Configuration)
  * [CI Servers](https://github.com/Albacore/albacore/wiki/Configuration#CI-Servers)
 
+<a name="Logging"/>
 # Logging
 
 You can configure a global logging level in the Albacore global configuration block. The only option is `:verbose`, actually. Any other value sets it back to "normal". Generally, the reason to set `:verbose` is to see the exact command that is being executed for one of the CLI tasks.
