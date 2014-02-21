@@ -4,7 +4,7 @@ Install a NuGet package.
 desc "Install required packages"
 nugetinstall :install do |cmd|
   cmd.package = "foo"
-  cmd.verion = "1.0"
+  cmd.version = "1.0"
   cmd.prerelease
 end
 ```
