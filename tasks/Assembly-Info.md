@@ -37,7 +37,7 @@ The assembly, file version, and informational version information.
 ```ruby
 version = "1.0.0"
 file_version = "1.0.0"
-information_version = "1.0.0+build.9000"
+informational_version = "1.0.0+build.9000"
 ```
 
 ## Company Name, Product Name, Copyright, & Trademark
