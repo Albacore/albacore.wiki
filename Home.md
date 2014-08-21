@@ -21,3 +21,11 @@ Tools are auxilliary items in albacore. They do not have the same amount of
 testing and are more often one-off utilities. Most of these should be moved to
 being commands in an albacore binary.
 
+## How is it compared to v1.0?
+
+While you might take a look to the right and see that v1 has many more task
+types, v1 has a 1-1 mapping between something to be done and a declaration in
+the Rakefile. For v2 we've decided to move towards making it as quick and easy
+to create .Net and Mono projects of just the right size where Albacore takes
+care of all the heavy lifting - as such, in v2 the task types are much smarter
+about what they do. We garantuee you will feel pleased.
