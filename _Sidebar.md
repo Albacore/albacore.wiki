@@ -8,8 +8,7 @@
  * [[build]]
  * [[nugets_pack]]
  * [[nugets_restore]]
- * [[asmver]]
- * [[asmver_files]]
+ * [[asmver and asmver_files]]
  * [[test_runner]]
  * [[nugets_authentication]]
  * [[appspecs]]
@@ -22,6 +21,7 @@
 
  * [[csprojfiles]]
  * [[zippy]]
+ * [[Debugging Scripts]]
 
 #### Project Ideas
 
