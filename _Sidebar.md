@@ -4,11 +4,11 @@
 
 ### Albacore 2.0.0
 
- * _coming soon!_
+
 
 ### Albacore 1.0.0
 
- * [[Home|]]
+ * [[Home|v1-Home]]
  * [[Configuration|]]
  * [[Extending|Extending-&-Custom-Tasks]]
 
