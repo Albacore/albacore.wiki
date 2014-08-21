@@ -1,10 +1,38 @@
- * [[Home|]]
- * [[Editing the Wiki|]]
- * [[Who's Who|Who's Using Albacore]]
-
 ### Albacore 2.0.0
 
+ * [[Home]]
+ * [[Albacore DSL]]
 
+#### Task Types
+
+ * [[build]]
+ * [[nugets_pack]]
+ * [[nugets_restore]]
+ * [[asmver]]
+ * [[asmver_files]]
+ * [[test_runner]]
+ * [[nugets_authentication]]
+ * [[appspecs]]
+
+#### Tasks
+
+ * [[Versionizer]]
+
+#### Tools
+
+ * [[csprojfiles]]
+ * [[zippy]]
+
+#### Project Ideas
+
+Free for all!
+
+ * [[Project Ideas]]
+
+#### Wiki Editing
+
+ * [[Editing the Wiki|]]
+ * [[Who's Who|Who's Using Albacore]]
 
 ### Albacore 1.0.0
 
@@ -12,7 +40,7 @@
  * [[Configuration|]]
  * [[Extending|Extending-&-Custom-Tasks]]
 
-#### Tasks
+#### Task Types
 
  * [[ASP.NET Compiler]]
  * [[Assembly Info]]
