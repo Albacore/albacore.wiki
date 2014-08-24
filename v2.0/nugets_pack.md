@@ -15,6 +15,8 @@ nugets_pack :create_nugets do |p|
 end
 ```
 
+The available metadata properties are [in the nuspec specification](http://docs.nuget.org/docs/reference/nuspec-reference). Translate the camel case property to snake case. You can also browse the [albacore code](https://github.com/Albacore/albacore/blob/master/lib/albacore/nuget_model.rb#L48) to a list.
+
 #### nugets_pack Config##no_project_dependencies
 
 Cancel following of references between projects that cause nugets_pack to find and add as nuget dependencies, linked projects.
