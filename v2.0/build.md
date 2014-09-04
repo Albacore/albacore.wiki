@@ -1,3 +1,5 @@
+The `build` command replaces the `msbuild` command from previous versions of Albacore.
+
 ``` ruby
 require 'albacore'
 build :compile_this do |b|
@@ -11,5 +13,13 @@ build :compile_this do |b|
   # b.be_quiet                                 # opposite of the above
   b.no_logo                                    # no Microsoft/XBuild header output
 end
+```
 
+If you want the `build` command to package the solution for web deployment, add the following properties:
+
+```ruby
+msb.prop 'UseWPP_CopyWebApplication', 'true' # applies the web.config transforms for the build config
+msb.prop 'PipelineDependsOnBuild', 'false' # makes it so you can package without building first
+msb.prop 'webprojectoutputdir', '../deploy/' # the directory to write the published files to
+msb.prop 'outdir', 'bin/' # the directory of your bin files for the project
 ```
