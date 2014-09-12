@@ -1,6 +1,6 @@
 I got a legacy codebase; how can I upgrade it to use the latest version of albacore?
 
-Let's take this verbose, badly structured Rakefile as an example:
+Let's take this verbose Rakefile as an example:
 
 ``` ruby
 COPYRIGHT = "Copyright 2012 Chris Patterson, Dru Sellers, Travis Smith, All rights reserved."
