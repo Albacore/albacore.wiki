@@ -23,11 +23,10 @@
  * [[zippy]]
  * [[Debugging Scripts]]
 
-#### Project Ideas
-
-Free for all!
+#### Miscellaneous
 
  * [[Project Ideas]]
+ * [[Upgrading from v1.0]]
 
 #### Wiki Editing
 
