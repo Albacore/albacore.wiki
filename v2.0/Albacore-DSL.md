@@ -13,3 +13,16 @@ follows:
    in and a block of ruby to execute in that work dir and returns the return
    value of block.
 
+### `#system` example
+
+``` ruby
+system 'tools/nunit-console.exe', 'my.dll, clr_command: true
+```
+
+This will run the 'bash script':
+
+``` bash
+mono tools/nunit-console.exe my.dll
+```
+
+on unix, and without `mono` on Windows.
