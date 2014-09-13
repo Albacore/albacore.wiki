@@ -16,7 +16,7 @@ follows:
 ### `#system` example
 
 ``` ruby
-system 'tools/nunit-console.exe', 'my.dll, clr_command: true
+system 'tools/nunit-console.exe', 'my.dll', clr_command: true
 ```
 
 This will run the 'bash script':
