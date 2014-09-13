@@ -1,5 +1,7 @@
 I got a legacy codebase; how can I upgrade it to use the latest version of albacore?
 
+You can see the work in progress at [feature/albacore2](https://github.com/Topshelf/Topshelf/tree/feature/albacore2/src).
+
 Let's take this verbose Rakefile as an example:
 
 ``` ruby
@@ -376,9 +378,53 @@ task :default => [:clean, :nuget_restore, :compile, :package]
 
 is identical in v2. So far we have:
 
-**TBD**
+Rakefile:
 
-Next follows a solution version file:
+``` ruby
+require 'bundler/setup'
+
+require 'albacore'
+require 'albacore/tasks/versionizer'
+
+Albacore::Tasks::Versionizer.new :versioning
+```
+
+Gemfile:
+
+```
+source 'https://rubygems.org
+gem 'albacore', '~> 2.0.0'
+```
+
+Next follows a solution version file, but before that, let's have a look at the project files. All of them contain this crap that doesn't work cross-platform:
+
+``` xml
+     <FileAlignment>512</FileAlignment>
+     <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
+     <RestorePackages>true</RestorePackages>
+   </PropertyGroup>
+   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+     <PlatformTarget>x86</PlatformTarget>
+@@ -83,12 +81,4 @@
+     <Folder Include="Properties\" />
+   </ItemGroup>
+   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+   <Import Project="$(SolutionDir)\.nuget\nuget.targets" />
+```
+
+Remove anything nuget, and also `<SolutionDir ...` and `<RestorePackages...`, because we're going to do that in a better way with albacore:
+
+``` ruby
+desc 'restore all nugets as per the packages.config files'
+nugets_restore :restore do |p|
+  p.out = 'src/packages'
+  p.exe = 'tools/NuGet.exe'
+end
+```
+
+And then that's done for all projects.
+
+Now, the solution version file:
 
 ``` ruby
 desc "Update the common version information for the build. You can call this task without building."
@@ -394,6 +440,22 @@ assemblyinfo :global_version do |asm|
   asm.copyright = COPYRIGHT
   asm.output_file = 'src/SolutionVersion.cs'
   asm.namespaces "System", "System.Reflection", "System.Runtime.InteropServices"
+end
+```
+
+We'll ignore the `asmver_files` task type, and use the equivalent, [`asmver`](https://github.com/Albacore/albacore/wiki/asmver-and-asmver_files) task type:
+
+``` ruby
+asmver :asmver => :versioning do |a|
+  a.file_path  = 'src/SolutionVersion.cs'
+  a.namespace  = 'Topshelf'
+  a.attributes assembly_title: 'Topshelf',
+               assembly_version: ENV['LONG_VERSION'],
+               assembly_file_version: ENV['LONG_VERSION'],
+               assembly_informational_version: ENV['BUILD_VERSION'],
+               assembly_copyright: "Copyright #{Time.now.year} Chris Patterson, Dru Sellers, Travis Smith, All rights reserved.",
+               assembly_description: 'Topshelf is an open source project for hosting services without friction. By referencing Topshelf, your console application *becomes* a service installer with a comprehensive set of command-line options for installing, configuring, and running your application as a service.',
+               com_visible: false
 end
 ```
 
