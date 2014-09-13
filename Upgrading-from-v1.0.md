@@ -459,4 +459,6 @@ asmver :asmver => :versioning do |a|
 end
 ```
 
+As you can see I haven't written the CLSCompliant attribute as I have never in my 11 years of doing .Net seen a use-case for it and different languages routinely stamp all over its semantics - the virtual machine is the definition of what's compliant and what's not; there are two of them: .Net 4.5 (CLR 4.special) and Mono 3.x with now and they are the yardsticks.
+
 **TBD**
