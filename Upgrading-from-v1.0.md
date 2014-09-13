@@ -311,4 +311,90 @@ It contains these concepts, in order:
 
 We're going to improve on it a bit.
 
-TBD
+The first part of the file is:
+
+``` ruby
+COPYRIGHT = "Copyright 2012 Chris Patterson, Dru Sellers, Travis Smith, All rights reserved."
+
+require File.dirname(__FILE__) + "/build_support/BuildUtils.rb"
+require File.dirname(__FILE__) + "/build_support/util.rb"
+include FileTest
+require 'albacore'
+require File.dirname(__FILE__) + "/build_support/versioning.rb"
+```
+
+This is a bad way of writing it because a) it's unidiomatic - instead `require_relative` should be used: `require_relative 'build_support/build_utils'` (and snake_case should be used for the file names instead of PascalCase).
+
+That's not as interesting as how the functionality can be made. I'm going to ignore utils, as that's mostly helper functions, which are better suited as pull-requests towards this repository or as a piece of the 'Albacore::Tools' namespace.
+
+`versioning.rb` is my own creation, by an early self. It's been incorporated into v2.0 with `require 'albacore/tasks/versionizer'` -- and you can create a **Task** with:
+
+``` ruby
+Albacore::Tasks::Versionizer.new :versioning
+```
+
+which you now can depend on.
+
+Continuing:
+
+``` ruby
+PRODUCT = 'Topshelf'
+CLR_TOOLS_VERSION = 'v4.0.30319'
+OUTPUT_PATH = 'bin/Release'
+```
+
+These ruby constants are better defined in the appspecs; with a loop to avoid repetitions (after all all rake files are pure ruby with some helper methods thrown into the global scope). And output path is better specified in the XXproj files of your project, having more *semantic sounding* environment variables defined with `build.prop 'CI_SIGN_AUTHENTICODE', '\\share\corp.pfx'` or similar - letting the individual project files handle the output. This is especially important as MsBuild/XBuild copies the DLLs around from the original output folder, and hence it is very hard to get the full copying + signing + modifying + ilmerging + whatever done **after** the project has finished building. Have a look at how latest [Logary](https://github.com/logary/logary) handles signing with Authenticode to get an idea of this.
+
+``` ruby
+props = {
+  :src => File.expand_path("src"),
+  :nuget => File.join(File.expand_path("src"), ".nuget", "nuget.exe"),
+  :output => File.expand_path("build_output"),
+  :artifacts => File.expand_path("build_artifacts"),
+  :lib => File.expand_path("lib"),
+  :projects => ["Topshelf"],
+  :keyfile => File.expand_path("Topshelf.snk")
+}
+```
+
+Having 'global vars collected in a hash map' is something I played with initially, because it 'feels good to have it in a single place' - but again, the cohesion you lose isn't worth it, and you can avoid repeating yourself through looping and the new `.appspec` and reading of XXproj file support instead.
+
+Note how we now have two confusing concepts of *output path*. In general, you need to keep your outputs immutable; this means that you should **absolutely not** build everything into a single folder through MsBuild, but rather, after the execution has finished, move everything *once!, no overwriting of identical files*, to its final resting place. While Albacore doesn't provide similar functionality as Haskell's Shake, it helps thinking about files as immutable and writing code to the same extent.
+
+The keyfile should be specified in the XXproj files, not in this has map, unless there are automated facilities in place for replacing that keyfile during build.
+
+The next:
+
+``` ruby
+
+desc "Cleans, compiles, il-merges, unit tests, prepares examples, packages zip"
+task :all => [:default, :package]
+
+desc "**Default**, compiles and runs tests"
+task :default => [:clean, :nuget_restore, :compile, :package]
+```
+
+is identical in v2. So far we have:
+
+**TBD**
+
+Next follows a solution version file:
+
+``` ruby
+desc "Update the common version information for the build. You can call this task without building."
+assemblyinfo :global_version do |asm|
+  # Assembly file config
+  asm.product_name = PRODUCT
+  asm.description = "Topshelf is an open source project for hosting services without friction. By referencing Topshelf, your console application *becomes* a service installer with a comprehensive set of command-line options for installing, configuring, and running your application as a service."
+  asm.version = FORMAL_VERSION
+  asm.file_version = FORMAL_VERSION
+  asm.custom_attributes :AssemblyInformationalVersion => "#{BUILD_VERSION}",
+    :ComVisibleAttribute => false,
+    :CLSCompliantAttribute => true
+  asm.copyright = COPYRIGHT
+  asm.output_file = 'src/SolutionVersion.cs'
+  asm.namespaces "System", "System.Reflection", "System.Runtime.InteropServices"
+end
+```
+
+**TBD**
