@@ -16,7 +16,7 @@ end
 
 desc 'build service packages from all the appspecs'
 appspecs :services => :compile do |as|
-  as.files = Dir.glob '**/.appspec', File::FNM_DOTMATCH
+  as.files = Dir.glob 'svc.web/.appspec', File::FNM_DOTMATCH
   as.out   = 'build'
 end
 
@@ -74,8 +74,8 @@ to find it and create a package from it, but it can't easily find the project
 that corresponds to it, because it's not next to the csproj file.
 
 This is where `project_path` comes in; make it something like
-`../CSharpWeb.csproj` in the .appspec file and then albacore knows where to get
-the data from.
+`CSharpWeb.csproj` in the .appspec file and then albacore knows where to get
+the data from. The project file is relative to where the appspec is.
 
 **provider** - `defaults` or `iis_site` -- needs to be specified currently if
 you're building a site -- a nice PR would be to discover that from the project
@@ -89,6 +89,6 @@ type.
 ---
 authors: Intelliplan Employees
 provider: iis_site
-project_path: ../CMDB.Web.csproj
+project_path: CMDB.Web.csproj
 ```
 
