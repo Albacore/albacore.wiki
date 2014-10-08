@@ -2,6 +2,7 @@
 
  * [[Home]]
  * [[Albacore DSL]]
+ * [[Albacore binary]]
 
 #### Task Types
 
