@@ -1,1 +1,1 @@
-TBD
+TBD: I haven't needed multiple private nuget repositories yet -- can extend this task type with code from https://github.com/Albacore/albacore/blob/master/lib/albacore/task_types/nugets_restore.rb#L113
