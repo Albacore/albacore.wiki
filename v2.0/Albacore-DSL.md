@@ -15,7 +15,7 @@ follows:
 
 ### Calling `#system`
 
-Signature: `system(cmd, [cmd args], [Hash(opts)], [block|ok,status|])`
+Signature: `system(cmd, [cmd args], [Hash(opts)], [block|ok,status|] => bool) => (ok : bool)|| output`
 
 returns false if system command was `ok == false or if bad exit code
 
