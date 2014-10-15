@@ -2,7 +2,7 @@ When you `require 'albacore'` you will get a few methods added and available for
 use within your Rakefile, these are specified in CrossPlatformCmd, and are as
 follows:
 
- - `#system` : (processPath : string) -> (arguments : string array)
+ - `#system` (see fuller doc below)
  - `#sh` : same as above
  - `#shie` : same as above
  - `#which` : (binaryName : string) -> (path : string)
@@ -12,6 +12,14 @@ follows:
  - `#chdir (work_dir : ?string) (block : Block<unit, x>) : x` - takes a string work dir to be
    in and a block of ruby to execute in that work dir and returns the return
    value of block.
+
+### Calling `#system`
+
+Signature: `system(cmd, [cmd args], [Hash(opts)], [block|ok,status|])`
+
+returns false if system command was `ok == false or if bad exit code
+
+otherwise returns or the output as a string
 
 ### `#system` example
 
