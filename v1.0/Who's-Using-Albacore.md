@@ -3,7 +3,6 @@
  * https://github.com/haf/NLog.RabbitMQ
  * https://github.com/JunctionBoxca/Rest-In-Practise-Product-Catalog-Service
  * https://github.com/MassTransit/MassTransit
- * https://github.com/DarthFubuMVC/fubumvc
  * https://github.com/shawnmclean/SimpleCrypto.net
  * https://github.com/shawnmclean/Mandrill-dotnet
  * https://github.com/domaindrivendesign/domaindrivendesign
