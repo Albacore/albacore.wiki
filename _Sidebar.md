@@ -1,4 +1,4 @@
-### Albacore 2.0.0
+### Albacore 2.x
 
  * [[Home]]
  * [[Albacore DSL]]
@@ -17,6 +17,7 @@
 #### Tasks
 
  * [[Versionizer]]
+ * [[Release]]
 
 #### Tools
 
