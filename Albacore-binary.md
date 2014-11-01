@@ -1,0 +1,1 @@
+The albacore binary is used as: `albacore init`.
