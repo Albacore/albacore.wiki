@@ -29,6 +29,7 @@
 
  * [[Project Ideas]]
  * [[Upgrading from v1.0]]
+ * [[Albacore Module API]]
 
 #### Wiki Editing
 
