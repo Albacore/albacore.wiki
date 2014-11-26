@@ -1,0 +1,1 @@
+ - `Albacore.#windows?` - returns true if we're on Windows, false otherwise.
