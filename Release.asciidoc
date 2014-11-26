@@ -1,6 +1,7 @@
 Used as follows:
 
 ```
+require 'albacore/tasks/release'
 Albacore::Tasks::Release.new :release,
                              pkg_dir: 'build/pkg',
                              depend_on: :create_nugets,
