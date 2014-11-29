@@ -24,7 +24,7 @@ b.prop 'webprojectoutputdir', '../deploy/' # the directory to write the publishe
 b.prop 'outdir', 'bin/' # the directory of your bin files for the project
 ```
 
-### Even more on `#prop`
+### Adding parameters to the command
 
 So for example, if you're migrating from v1.0 and your configuration looks like this
 
