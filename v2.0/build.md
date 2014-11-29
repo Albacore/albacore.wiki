@@ -35,20 +35,14 @@ msbuild :clean => [logs] do |msb|
 end
 ```
 
-You can write it like:
+then, this configuration object (`msb`) includes [`CmdConfig`](http://www.rubydoc.info/gems/albacore/2.3.1/Albacore/CmdConfig) which lets you set arbitrary parameters to pass to commands:
 
 ``` ruby
 build :clean => 'logs' do |msb|
-  msb.prop 'flp', "LogFile=#{File.join(logs, 'clean.log')};Verbosity=Detailed;PerformanceSummary"
-  msb.prop 'fl', 'true'
-  msb.prop 'nr', 'false'
+  msb.add_parameter "/flp:LogFile=#{File.join(logs, 'clean.log')};Verbosity=Detailed;PerformanceSummary"
+  msb.add_parameter '/fl:true'
+  msb.add_parameter '/nr:false'
 end
-```
-
-Furthermore, this configuration includes [CmdConfig](http://www.rubydoc.info/gems/albacore/2.3.1/Albacore/CmdConfig) which lets you set arbitrary parameters to pass to commands:
-
-``` ruby
-msb.add_parameter "/mycustom:oh-yeah"
 ```
 
 The code is also very readable and well documented: https://github.com/Albacore/albacore/blob/master/lib/albacore/task_types/build.rb#L57
