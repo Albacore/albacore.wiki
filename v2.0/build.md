@@ -50,3 +50,5 @@ Furthermore, this configuration includes [CmdConfig](http://www.rubydoc.info/gem
 ``` ruby
 msb.add_parameter "/mycustom:oh-yeah"
 ```
+
+The code is also very readable and well documented: https://github.com/Albacore/albacore/blob/master/lib/albacore/task_types/build.rb#L57
