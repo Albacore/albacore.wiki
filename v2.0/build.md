@@ -24,9 +24,7 @@ b.prop 'webprojectoutputdir', '../deploy/' # the directory to write the publishe
 b.prop 'outdir', 'bin/' # the directory of your bin files for the project
 ```
 
-### More specific configuration
-
-This configuration includes [CmdConfig](http://www.rubydoc.info/gems/albacore/2.3.1/Albacore/CmdConfig) which lets you set arbitrary parameters to pass to commands.
+### Even more on `#prop`
 
 So for example, if you're migrating from v1.0 and your configuration looks like this
 
@@ -45,4 +43,10 @@ build :clean => 'logs' do |msb|
   msb.prop 'fl', 'true'
   msb.prop 'nr', 'false'
 end
+```
+
+Furthermore, this configuration includes [CmdConfig](http://www.rubydoc.info/gems/albacore/2.3.1/Albacore/CmdConfig) which lets you set arbitrary parameters to pass to commands:
+
+``` ruby
+msb.add_parameter "/mycustom:oh-yeah"
 ```
