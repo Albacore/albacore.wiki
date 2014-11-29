@@ -23,3 +23,26 @@ b.prop 'PipelineDependsOnBuild', 'false' # makes it so you can package without b
 b.prop 'webprojectoutputdir', '../deploy/' # the directory to write the published files to
 b.prop 'outdir', 'bin/' # the directory of your bin files for the project
 ```
+
+### More specific configuration
+
+This configuration includes [CmdConfig](http://www.rubydoc.info/gems/albacore/2.3.1/Albacore/CmdConfig) which lets you set arbitrary parameters to pass to commands.
+
+So for example, if you're migrating from v1.0 and your configuration looks like this
+
+``` ruby
+msbuild :clean => [logs] do |msb|
+  ...
+  msb.other_switches = {:fl => true, :flp => "LogFile=#{logs}/clean.log;Verbosity=Detailed;PerformanceSummary", :nr => false}
+end
+```
+
+You can write it like:
+
+``` ruby
+build :clean => 'logs' do |msb|
+  msb.prop 'flp', "LogFile=#{File.join(logs, 'clean.log')};Verbosity=Detailed;PerformanceSummary"
+  msb.prop 'fl', 'true'
+  msb.prop 'nr', 'false'
+end
+```
