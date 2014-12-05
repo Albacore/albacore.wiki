@@ -1,6 +1,6 @@
 [[http://albacorebuild.net/images/AlbacoreLogo3.png]] 
 
-Albacore v2.0 is a professional quality suite of Rake tasks for building .NET or Mono based systems. You can use our specialized *tasks* to create the build of your choice. You can jump right into the list of tasks by following the links on the right. The [README.md](https://github.com/Albacore/albacore#getting-started) in the main repo has a quick start. There's [API documentation available](http://rubydoc.info/gems/albacore/2.0.0/frames).
+Albacore v2.0 is a professional quality suite of Rake tasks for building .NET or Mono based systems. You can use our specialized *tasks* to create the build of your choice. You can jump right into the list of tasks by following the links on the right. The [README.md](https://github.com/Albacore/albacore#getting-started) in the main repo has a quick start. There's [API documentation available](http://www.rubydoc.info/gems/albacore/).
 
 ## Task Types
 
