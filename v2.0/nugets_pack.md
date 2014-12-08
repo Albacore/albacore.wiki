@@ -1,5 +1,6 @@
 ``` ruby
 nugets_pack :create_nugets do |p|
+  p.configuration = 'Release'
   p.files   = FileList['src/**/*.{csproj,fsproj,nuspec}'].
     exclude(/Tests/)
   p.out     = 'build/pkg'
