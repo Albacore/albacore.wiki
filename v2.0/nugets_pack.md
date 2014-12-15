@@ -1,3 +1,9 @@
+This task type will automatically construct nuget packages for each of the projects you've given it as an Enumerable (the assignment to `#files`).
+
+It will use the metadata that's already available in the xxproj-file to construct the nuget metadata, instead of forcing you to populate a `nuspec` file manually.
+
+You can override the metadata by setting values inside `#with_metadata`.
+
 ``` ruby
 nugets_pack :create_nugets do |p|
   p.configuration = 'Release'
