@@ -4,6 +4,8 @@ It will use the metadata that's already available in the xxproj-file to construc
 
 You can override the metadata by setting values inside `#with_metadata`.
 
+The project's `<Name />` element will map to the `id` and `title` nuspec attributes, unless an `Id` element has been given, in which case it will map to the `id` nuspec attribute, and `<Title />` to the `title` nuspec attribute.
+
 ``` ruby
 nugets_pack :create_nugets do |p|
   p.configuration = 'Release'
