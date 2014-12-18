@@ -42,6 +42,9 @@ asmver_files :assembly_info do |a|
         'MyCorp.Core' => 'This is a an assembly to handle the core stuff'
       }[attrs[:assembly_title]]
     end
+
+    # you MUST return the new Config instance to use
+    conf
   end
 end
 ```
