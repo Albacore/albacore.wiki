@@ -34,6 +34,8 @@ asmver_files :assembly_info do |a|
   # optional, given an Albacore::Project and the configuration hash of the AsmVer task type
   # example:
   a.handle_config do |proj, conf|
+    conf.namespace = conf.namespace + ".Extra"
+
     conf.change_attributes do |attrs|
       attrs[:assembly_description] = {
         'MyCorp.Subassembly' => 'This is a an assembly to handle TLS authentication',
