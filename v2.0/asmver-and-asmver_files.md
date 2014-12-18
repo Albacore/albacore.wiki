@@ -31,11 +31,15 @@ asmver_files :assembly_info do |a|
                assembly_file_version: ENV['LONG_VERSION'],
                assembly_informational_version: ENV['BUILD_VERSION']
 
-  # optional, not widely supported yet, as there's no way to read the attributes
-  # file an issue if you have a use-case
+  # optional, given an Albacore::Project and the configuration hash of the AsmVer task type
+  # example:
   a.handle_config do |proj, conf|
-    # do something with configuration
-    # conf.attributes ...
+    conf.change_attributes do |attrs|
+      attrs[:assembly_description] = {
+        'MyCorp.Subassembly' => 'This is a an assembly to handle TLS authentication',
+        'MyCorp.Core' => 'This is a an assembly to handle the core stuff'
+      }[attrs[:assembly_title]]
+    end
   end
 end
 ```
