@@ -17,6 +17,6 @@ nugets_restore :restore do |p|
 end
 ```
 
-As for what sources are used, if you have added sources to your local NuGet installation; either in `%APPDATA%/NuGet` or through Visual Studio or through `~/.config/NuGet/NuGet.Config`, then NuGet it will have added that source to your global config file at the locations just described.
+As for what sources are used; by default sources are saved either in `%APPDATA%/NuGet` or in `~/.config/NuGet/NuGet.Config`, and NuGet.exe will use them.
 
 If you want to only use a single source, ensure that you clean our the 'global state' that NuGet sets, or use paket, which is the default for `albacore init` and ensure `paket.dependencies` only contain the locations you want to be queried.
