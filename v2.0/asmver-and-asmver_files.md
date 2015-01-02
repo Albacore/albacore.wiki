@@ -12,6 +12,7 @@ asmver :asmver do |a|
     assembly_version: '0.1.2',                # generates: [<AssemblyVersion("0.1.2")>]
     my_product_attr: 'Hello world',           # generates: [<MyProductAttr("Hello World")>]
   a.out        = StringIO.new     # optional, don't use it this way: takes an IO/Stream
+  a.using 'System' # optional, can be called multiple times to add more using-directives
 end
 ```
 
@@ -46,6 +47,7 @@ asmver_files :assembly_info do |a|
     # you MUST return the new Config instance to use
     conf
   end
+  a.using 'System' # optional, can be called multiple times to add more using-directives
 end
 ```
 
