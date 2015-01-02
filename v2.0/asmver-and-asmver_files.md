@@ -49,4 +49,14 @@ asmver_files :assembly_info do |a|
 end
 ```
 
+### The `CLSCompliantAttribute`
 
+You can feed the system a non-snake-case symbol in this case:
+
+``` ruby
+# ...
+  a.attributes assembly_description: "My wonderful lib",
+               assembly_configuration: 'RELEASE',
+               CLSCompliant: true
+# ...
+```
