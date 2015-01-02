@@ -49,7 +49,7 @@ asmver_files :assembly_info do |a|
 end
 ```
 
-### The `CLSCompliantAttribute`
+##### The `CLSCompliantAttribute`
 
 You can feed the system a non-snake-case symbol in this case:
 
