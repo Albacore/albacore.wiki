@@ -14,6 +14,7 @@ nugets_restore :restore do |p|
   #p.include_official = true         # optional, default false, but NuGet uses NuGet.Config, or you can...
                                      # ...set the source like above to the official nuget
   p.exclude_version                  # optional (not recommended): exclude version number in directory name where NuGet package will be restored
+  p.no_cache                         # optional - disable using the machine cache.
 end
 ```
 
