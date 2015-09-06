@@ -22,7 +22,7 @@ As for what sources are used; by default sources are saved either in `%APPDATA%/
 
 If you want to only use a single source, ensure that you clean our the 'global state' that NuGet sets, or use paket, which is the default for `albacore init` and ensure `paket.dependencies` only contain the locations you want to be queried.
 
-#### if you have nuget-gem installed
+#### if you have nuget gem installed
 Instead of having nuget in your source you can depend on the [nuget gem](https://rubygems.org/gems/nuget/)
 So in the above example you can replace "p.exe" with "p.nuget_gem_exe":
 ``` ruby
