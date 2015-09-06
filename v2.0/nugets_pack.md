@@ -29,3 +29,19 @@ The available metadata properties are [in the nuspec specification](http://docs.
 #### nugets_pack Config##no_project_dependencies
 
 Cancel following of references between projects that cause nugets_pack to find and add as nuget dependencies, linked projects.
+
+#### if you have nuget-gem installed
+Instead of having nuget in your source you can depend on the [nuget gem](https://rubygems.org/gems/nuget/)
+So in the above example you can replace "p.exe" with "p.nuget_gem_exe":
+``` ruby
+nugets_pack :create_nugets do |p|
+  ...
+  p.nuget_gem_exe
+  ...
+end
+```
+And in your gemfile add the line:
+```
+gem 'nuget'
+```
+in addition to albacore.
