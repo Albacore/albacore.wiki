@@ -21,3 +21,19 @@ end
 As for what sources are used; by default sources are saved either in `%APPDATA%/NuGet` or in `~/.config/NuGet/NuGet.Config`, and NuGet.exe will use them.
 
 If you want to only use a single source, ensure that you clean our the 'global state' that NuGet sets, or use paket, which is the default for `albacore init` and ensure `paket.dependencies` only contain the locations you want to be queried.
+
+#### if you have nuget-gem installed
+Instead of having nuget in your source you can depend on the [nuget gem](https://rubygems.org/gems/nuget/)
+So in the above example you can replace "p.exe" with "p.nuget_gem_exe":
+``` ruby
+nugets_restore :restore do |p|
+  ...
+  p.nuget_gem_exe
+  ...
+end
+```
+And in your gemfile add the line:
+```
+gem 'nuget'
+```
+in addition to albacore.
