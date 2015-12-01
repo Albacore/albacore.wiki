@@ -17,6 +17,7 @@ nugets_pack :create_nugets do |p|
     m.description = 'A cool nuget'
     m.authors = 'Henrik'
     m.version = ENV['NUGET_VERSION']
+    m.add_dependency "NugetId", "[1.0.0)"
   end
   p.with_package do |p|
     p.add_file 'file/relative/to/proj', 'lib/net40'
