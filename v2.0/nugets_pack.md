@@ -31,6 +31,14 @@ The available metadata properties are [in the nuspec specification](http://docs.
 
 Cancel following of references between projects that cause nugets_pack to find and add as nuget dependencies, linked projects.
 
+#### building a nuget symbol package
+``` ruby
+nugets_pack :create_nugets do |p|
+  ...
+  p.gen_symbols
+  ...
+end
+```
 #### if you have nuget gem installed
 Instead of having nuget in your source you can depend on the [nuget gem](https://rubygems.org/gems/nuget/)
 So in the above example you can replace "p.exe" with "p.nuget_gem_exe":
