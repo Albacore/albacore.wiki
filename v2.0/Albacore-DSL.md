@@ -1,5 +1,5 @@
 When you `require 'albacore'` you will get a few methods added and available for
-use within your Rakefile, these are specified in CrossPlatformCmd, and are as
+use within your Rakefile, these are specified in [CrossPlatformCmd](https://github.com/Albacore/albacore/blob/master/lib/albacore/cross_platform_cmd.rb), and are as
 follows:
 
  - `#system` (see fuller doc below)
