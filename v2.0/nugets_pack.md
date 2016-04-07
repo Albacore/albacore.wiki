@@ -13,6 +13,9 @@ nugets_pack :create_nugets do |p|
     exclude(/Tests/)
   p.out     = 'build/pkg'
   p.exe     = 'buildsupport/NuGet.exe'
+  # This line will leave the nuspec so you can inspect and verify it, take it out if you don't want the nuspec file to
+  # stay around.
+  p.leave_nuspec
   p.with_metadata do |m|
     m.description = 'A cool nuget'
     m.authors = 'Henrik'
