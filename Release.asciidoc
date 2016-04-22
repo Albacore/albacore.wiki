@@ -13,19 +13,19 @@ Albacore::Tasks::Release.new :release,
 
 Takes following options:
 
- - *pkg_dir*: path to directory where nugets end up
- - *nuget_exe*: path to nuget.exe file
- - *nuget_source*: https-source or otherwise where to push the nuget
- - *clr_command*: if you have redirected NuGet.exe to something that your operating system can run on its own, give false here, otherwise true and it will work out of the box
- - *depend_on*: a symbol or array of symbol for the tasks that the release-task you create depend on
- - *semver*: an optional semver-instance (see the `semver` gem) - otherwise subscribes to the :build_version message type with `Albacore.subscribe` and gets it from e.g. the `Versioniser` task.
- - *api_key*: an API key for the nuget source the package will be pushed to
- - *block*: an optional ruby block which package hashes are passed through. The available elements of the hash are:
-   - *:path*: the path to the nupkg
-   - *:id_version*: an `Albacore::NugetModel::IdVersion` object for the nupkg
-   - *:nuget_source*: override for the nuget_source option specified above
-   - *:api_key*: override for the api_key option specified above
-   - *:clr_command*: override for the clr_command option specified above
+- *pkg_dir*: path to directory where nugets end up
+- *nuget_exe*: path to nuget.exe file
+- *nuget_source*: https-source or otherwise where to push the nuget
+- *clr_command*: if you have redirected NuGet.exe to something that your operating system can run on its own, give false here, otherwise true and it will work out of the box
+- *depend_on*: a symbol or array of symbol for the tasks that the release-task you create depend on
+- *semver*: an optional semver-instance (see the `semver` gem) - otherwise subscribes to the :build_version message type with `Albacore.subscribe` and gets it from e.g. the `Versioniser` task.
+- *api_key*: an API key for the nuget source the package will be pushed to
+- *block*: an optional ruby block which package hashes are passed through. The available elements of the hash are:
+  * *:path*: the path to the nupkg
+  * *:id_version*: an `Albacore::NugetModel::IdVersion` object for the nupkg
+  * *:nuget_source*: override for the nuget_source option specified above
+  * *:api_key*: override for the api_key option specified above
+  * *:clr_command*: override for the clr_command option specified above
 
 Will abort if:
 
