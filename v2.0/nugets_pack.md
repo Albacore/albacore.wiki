@@ -11,6 +11,8 @@ nugets_pack :create_nugets do |p|
   p.configuration = 'Release'
   p.files   = FileList['src/**/*.{csproj,fsproj,nuspec}'].
     exclude(/Tests/)
+  # This line will bypass creating a nuspec file and configure the task with a precompiled nuspec file
+  p.nuspec   = 'nuget/app.nuspec'
   p.out     = 'build/pkg'
   p.exe     = 'buildsupport/NuGet.exe'
   # This line will leave the nuspec so you can inspect and verify it, take it out if you don't want the nuspec file to
