@@ -1,11 +1,10 @@
 Run SQL scripts & commands using SQL Server's sqlcmd.exe application. This task only supports a subset of commonly used commands, please contribute more!
 
     desc "Create the initial database"
-    sqlcmd :create do |cmd|
+    sql_cmd :create do |cmd|
        cmd.server = "myserver"
        cmd.database = "somedatabase"
-       cmd.username = "username"
-       cmd.password = "password"
+       cmd.trusted_connection
        cmd.scripts = ["create.sql", "update.sql"]
     end
 
@@ -22,13 +21,14 @@ If you have to pass an instance name, it requires a backslash. So, it must be es
 server = "myserver\\myinstance"
 Username & Password OR Trusted Connection
 
-The username and password to connect as.
+##TODO The username and password to connect as.
 
 username = "Someone"
 password = "FooBar"
+
 Or, you can login with Windows integrated security. Without any authentication parameters, sqlcmd uses a trusted connection implicitly, so this is often not required at all.
 
-trusted_connection
+##trusted_connection
 
 ##Scripts
 
