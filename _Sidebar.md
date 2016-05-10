@@ -13,6 +13,8 @@
  * [[test_runner]]
  * [[nugets_authentication]]
  * [[appspecs]]
+ * [[sql_cmd]]
+ * [[sql_package]]
 
 #### Tasks
 
