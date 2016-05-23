@@ -6,9 +6,15 @@ Run SQL scripts & commands using SQL Server's sqlcmd.exe application. This task 
        cmd.database = "somedatabase"
        cmd.trusted_connection
        cmd.scripts = ["create.sql", "update.sql"]
+       cmd.exe = "path to sqlcmd"
     end
 
 ##Required Parameters
+1 server
+1 database
+1 scripts
+1 exe
+
 ##Optional Parameters
 ##Server & Database
 
