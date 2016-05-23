@@ -10,10 +10,10 @@ Run SQL scripts & commands using SQL Server's sqlcmd.exe application. This task 
     end
 
 ##Required Parameters
-#1 server
-#1 database
-#1 scripts
-#1 exe
+* server
+* database
+* scripts
+* exe
 
 ##Optional Parameters
 ##Server & Database
