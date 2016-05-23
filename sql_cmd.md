@@ -9,32 +9,30 @@ Run SQL scripts & commands using SQL Server's sqlcmd.exe application. This task 
        cmd.exe = "path to sqlcmd"
     end
 
-##Required Parameters
-* server
-* database
-* scripts
-* exe
-
-##Optional Parameters
 ##Server & Database
 
 The name of the server and database to connect to and use. By default, sqlcmd uses the default instance on localhost.
 
 server = "myserver"
 database = "somedatabase"
+
 If you have to pass an instance name, it requires a backslash. So, it must be escaped, by using a double-backslash.
 
 server = "myserver\\myinstance"
 Username & Password OR Trusted Connection
 
-##TODO The username and password to connect as.
+##The username and password to connect as.
 
 username = "Someone"
 password = "FooBar"
 
 Or, you can login with Windows integrated security. Without any authentication parameters, sqlcmd uses a trusted connection implicitly, so this is often not required at all.
 
-##trusted_connection
+##Trusted Authentication (Windows)
+
+This specifies to use a windows authenticated connection to the server & database, if set, the username and password parameters are removed.  
+
+trusted_connection
 
 ##Scripts
 
