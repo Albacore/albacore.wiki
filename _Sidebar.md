@@ -26,6 +26,7 @@
  * [[csprojfiles]]
  * [[zippy]]
  * [[Debugging Scripts]]
+ * [[Build-with-appveyor]]
 
 #### Miscellaneous
 
