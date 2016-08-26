@@ -28,6 +28,11 @@
  * [[Debugging Scripts]]
  * [[Build-with-appveyor]]
 
+#### Parsers
+
+ * [[Solution]]
+ * [[Project]]
+
 #### Miscellaneous
 
  * [[Project Ideas]]
