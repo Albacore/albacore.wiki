@@ -61,3 +61,9 @@ And in your gemfile add the line:
 gem 'nuget'
 ```
 in addition to albacore.
+
+#### Opting out of prefixing `mono` to your executable
+
+```
+  p.mono_opt_out
+```
