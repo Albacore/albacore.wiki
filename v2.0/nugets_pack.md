@@ -27,6 +27,7 @@ nugets_pack :create_nugets do |p|
   p.with_package do |p|
     p.add_file 'file/relative/to/proj', 'lib/net40'
   end
+  # p.mono_opt_out # you are calling your own wrapper
 end
 ```
 
@@ -37,6 +38,7 @@ The available metadata properties are [in the nuspec specification](http://docs.
 Cancel following of references between projects that cause nugets_pack to find and add as nuget dependencies, linked projects.
 
 #### building a nuget symbol package
+
 ``` ruby
 nugets_pack :create_nugets do |p|
   ...
