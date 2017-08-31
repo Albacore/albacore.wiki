@@ -9,7 +9,7 @@ Albacore::Tasks::Release.new
   nuget_exe: '.paket/paket.exe',
   api_key: ENV['NUGET_KEY'] do |package|
   package[:nuget_source] = "http://artifactory.example.com/api/nuget/local/#{package[:id_version].id}"
-                             end
+end
 ```
 
 Takes following options:
