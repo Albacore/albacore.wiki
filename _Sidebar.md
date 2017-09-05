@@ -1,3 +1,46 @@
+### Albacore 3.x
+
+ * [[Home]]
+ * [[Albacore DSL]]
+ * [[Albacore binary]]
+
+#### Task Types
+
+ * [[build]]
+ * [[nugets_pack_v3]]
+ * [[asmver and asmver_files]]
+ * [[sql_cmd]]
+ * [[sql_package]]
+
+#### Tasks
+
+ * [[Versionizer]]
+ * [[Release]]
+
+#### Tools
+
+ * [[csprojfiles]]
+ * [[zippy]]
+ * [[Debugging Scripts]]
+ * [[Build-with-appveyor]]
+
+#### Parsers
+
+ * [[Solution]]
+ * [[Project]]
+
+#### Miscellaneous
+
+ * [[Project Ideas]]
+ * [[Upgrading from v1.0]]
+ * [[Albacore Module API]]
+
+#### Wiki Editing
+
+ * [[Editing the Wiki|]]
+ * [[Who's Who|Who's Using Albacore]]
+
+
 ### Albacore 2.x
 
  * [[Home]]
