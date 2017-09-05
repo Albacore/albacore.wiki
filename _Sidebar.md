@@ -1,6 +1,6 @@
 ## Albacore 3.x
 
- * [[Home|Albacore]]
+ * [[Home]]
  * [[Albacore DSL]]
  * [[Albacore binary]]
 
