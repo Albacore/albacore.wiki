@@ -1,13 +1,13 @@
 ## Albacore 3.x
 
- * [[Home]]
+ * [[Home|Home_v3]]
  * [[Albacore DSL]]
  * [[Albacore binary]]
 
 #### Task Types
 
  * [[build]]
- * [[nugets_pack_v3]]
+ * [[nugets_pack|nugets_pack_v3]]
  * [[asmver and asmver_files]]
  * [[sql_cmd]]
  * [[sql_package]]
