@@ -1,4 +1,4 @@
-# Albacore v3
+# Albacore v3-alpha.4
 
 Albacore v3 brings support for packaging .Net Core projects.
 
