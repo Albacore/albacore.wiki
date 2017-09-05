@@ -1,4 +1,4 @@
-### Albacore 3.x
+## Albacore 3.x
 
  * [[Home]]
  * [[Albacore DSL]]
@@ -41,7 +41,7 @@
  * [[Who's Who|Who's Using Albacore]]
 
 
-### Albacore 2.x
+## Albacore 2.x
 
  * [[Home]]
  * [[Albacore DSL]]
