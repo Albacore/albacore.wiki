@@ -10,7 +10,6 @@
  * [[nugets_pack|nugets_pack_v3]]
  * [[asmver and asmver_files]]
  * [[sql_cmd]]
- * [[sql_package]]
 
 #### Tasks
 
