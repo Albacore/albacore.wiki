@@ -11,23 +11,13 @@ nugets_pack :create_nugets do |p|
   p.configuration = 'Release'
   p.files   = FileList['src/**/*.{csproj,fsproj,nuspec}'].
     exclude(/Tests/)
-  # This line will bypass creating a nuspec file and configure the task with a precompiled nuspec file
-  p.nuspec   = 'nuget/app.nuspec'
-  p.out     = 'build/pkg'
-  p.exe     = 'buildsupport/NuGet.exe'
-  # This line will leave the nuspec so you can inspect and verify it, take it out if you don't want the nuspec file to
-  # stay around.
-  p.leave_nuspec
-  p.with_metadata do |m|
-    m.description = 'A cool nuget'
-    m.authors = 'Henrik'
-    m.version = ENV['NUGET_VERSION']
-    m.add_dependency "NugetId", "[1.0.0)"
-  end
-  p.with_package do |p|
-    p.add_file 'file/relative/to/proj', 'lib/net40'
-  end
-  # p.mono_opt_out # you are calling your own wrapper
+  p.output = 'build/pkg'
+  p.exe     = '.paket/paket.exe'
+  m = p.metadata
+  m.description = 'A cool nuget'
+  m.authors = 'Henrik'
+  m.version = ENV['NUGET_VERSION']
+  m.add_dependency "NugetId", "[1.0.0)"
 end
 ```
 
