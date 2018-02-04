@@ -5,7 +5,7 @@ This a revamped version that generates [`paket.template`][paket-template] files.
     nugets_pack :create_nugets_quick => [:versioning] do |x|
       x.configuration = Configuration
       x.output  = 'build/pkg'
-      x.exe     = 'tools/paket.exe'
+      x.exe     = '.paket/paket.exe'
       x.version = ENV['NUGET_VERSION']
       x.files   = [ 'src/Suave.Locale/Suave.Locale.fsproj' ]
       x.authors = 'Henrik Feldt'
