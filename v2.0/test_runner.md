@@ -2,6 +2,8 @@
 
 Use `system` to run nunit-console, or even better, migrate to [Expecto — smooth testing][expecto]
 
+## v2 docs follow
+
 ``` ruby
 test_runner :tests do |tests|
   tests.files = FileList['**/*.Tests/bin/Release/*.Tests.dll'] # dll files with test
