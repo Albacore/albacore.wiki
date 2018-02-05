@@ -1,3 +1,7 @@
+# Deprecated!
+
+Use `system` to run nunit-console, or even better, migrate to [Expecto — smooth testing][expecto]
+
 ``` ruby
 test_runner :tests do |tests|
   tests.files = FileList['**/*.Tests/bin/Release/*.Tests.dll'] # dll files with test
@@ -35,3 +39,5 @@ This option is not compatible with either `copy_local` or `is_ms_test`.
 **#native_exe**
 
 When you don't want Albacore to use the 'mono' executable to run your passed exe. Usually, if you're using distribution-packages `nunit-console.exe`, wrappers around the CIL binary would be added by the package system. However, often you're using nugets ending with "Tools" and then you're just getting the CIL-binary into your packages/ folder and want Albacore to explicitly call the exe with mono.
+
+ [expecto]: https://github.com/haf/expecto
