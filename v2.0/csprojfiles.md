@@ -2,14 +2,17 @@ Checks the difference between the filesystem and the files referenced in a
 csproj, to make sure that they match. Run as a part of a CI build.
 
 ``` ruby
+require 'albacore/tasks/projectlint'
+
 desc "Check the difference between the filesystem and the files referenced in a csproj"
-csprojfiles do |f|
+Albacore::Tasks::ProjectLint.new :check do |f|
   # Files to ignore
   # for instance if you have source control specific files that are not supposed to be in the project 
   f.ignore_files = [/.*\.srccontrol/]
   f.project = "src/MyMvcSite/MyMvcSite.csproj"
 end
 ```
+Then do `bundle exec rake check` to get the dependencies sorted out.
 
 When you run this task it will report any differences between the filesystem and
 the csproj file.
