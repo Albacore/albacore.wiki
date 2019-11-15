@@ -1,3 +1,7 @@
+| Applies to: Albacore 1.0 |
+| ------------------------ |
+| In Albacore 2.0+, there is no `msbuild` task. The `build` task is more flexible and is documented [here](https://github.com/Albacore/albacore/wiki/build). |
+
 Simplify calling msbuild.exe to build solutions, projects, and targets files.
 
 ```ruby
